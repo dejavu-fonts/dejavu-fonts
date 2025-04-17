@@ -8,7 +8,8 @@ The DejaVu fonts are a font family based upon
 Its purpose is to provide a wider range of characters
 while maintaining the original look-and-feel.
 
-See [`status.txt`](./status.txt) for more information.
+See [`status.txt`](./status![link_checker_chrome_2_ru](https://github.com/user-attachments/assets/be9de1bd-a2e5-49dd-a9e4-fa0d1d62367b)
+.txt) for more information.
 
 
 ### Available fonts
