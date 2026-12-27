@@ -26,10 +26,6 @@ See [`status.txt`](./status.txt) for more information.
 | Densus Mono Italic      | 95%                      |
 | Densus Mono Bold Italic | 95%                      |
 
-### Variants and subsets
-All fonts are also available as subset forms called **Densus LGC**,
-which include only the Latin, Greek and Cyrillic scripts.
-
 For license information, see [`LICENSE`](./LICENSE).
 Latest changes are described in [`NEWS`](./NEWS).
 All authors are credited  in [`AUTHORS`](./AUTHORS).

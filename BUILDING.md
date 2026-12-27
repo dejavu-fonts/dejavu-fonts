@@ -44,16 +44,9 @@ To build these fonts, you will need:
 
 ### Generating TrueType files
 
-To generate each font without subsetting:
-
 ~~~console
-$ make  full-ttf
-~~~
-
-To generate each font with only a specific subset of glyphs:
-~~~console
-$ make  lgc-ttf    # LGC (Latin-Greek-Cyrillic) subset
-$ make  sans-ttf   # Generate DensusSans only (no serif fonts)
+$ make  full-ttf   # Generate all fonts
+$ make  sans-ttf   # Generate DensusSans only
 ~~~
 
 
@@ -94,15 +87,15 @@ To generate each TTF file from its source data:
 
 ### Automatic builds
 
-GitHub Actions builds all packages for every pull request and every push to
-`master`. They can be downloaded from the workflow run as `densus-fonts`.
+GitHub Actions builds the font package for every pull request and every push to
+`master`. It can be downloaded from the workflow run as `densus-fonts`.
 
 To make a release:
 
 1. Set the new version in the [`Makefile`](./Makefile) (`VERSION`) and in
    [`README.md`](./README.md), and list its changes at the top of
    [`NEWS`](./NEWS), under a line such as `Densus 1.1`.
-2. Once this is on `master`, a draft release with all packages shows up on the
+2. Once this is on `master`, a draft release with the package shows up on the
    GitHub releases page. Its notes come from `NEWS`. Every later push to
    `master` updates the draft, so change `NEWS` instead of editing the notes.
 3. Publish the draft. This also creates the tag, such as `v1.1`.

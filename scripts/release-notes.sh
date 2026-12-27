@@ -32,6 +32,5 @@ $changes
 
 ## Downloads
 
-* \`densus-fonts-ttf-$version.zip\`: all fonts, the one to get if unsure
-* \`densus-lgc-fonts-ttf-$version.zip\`: smaller fonts with only the Latin, Greek and Cyrillic scripts
+* \`densus-fonts-ttf-$version.zip\`: all fonts
 END

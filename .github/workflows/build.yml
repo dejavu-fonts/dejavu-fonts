@@ -46,7 +46,6 @@ jobs:
           for sfd in src/*.sfd; do
             name=$(basename "$sfd" .sfd)
             test -s "build/$name.ttf"
-            test -s "build/${name/Densus/DensusLGC}.ttf"
           done
 
       - uses: actions/upload-artifact@v7
