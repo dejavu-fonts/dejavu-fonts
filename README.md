@@ -17,19 +17,18 @@ of DejaVu, depending on the style.
 
 
 ### Available fonts
-Densus Sans, Densus Serif and Densus Mono (monospaced), each in Regular, Bold,
-Italic and Bold Italic.
+Densus Sans, Densus Serif and Densus Mono, each in Regular, Bold, Italic and
+Bold Italic.
 
 
 ### Installation
 Download the `densus-fonts-ttf` package from the
 [latest release](https://github.com/dumol/densus/releases/latest).
-On Linux, unpack it and copy the fonts to your home folder:
+On Linux, unpack the fonts to the fonts folder in your home:
 
 ~~~shell
-unzip densus-fonts-ttf-*.zip
 mkdir -p ~/.local/share/fonts
-cp densus-fonts-ttf-*/ttf/*.ttf ~/.local/share/fonts
+unzip -j densus-fonts-ttf-*.zip '*.ttf' -d ~/.local/share/fonts
 fc-cache -f
 ~~~
 
@@ -37,7 +36,7 @@ To use them for the interface and the terminal in GNOME and Phosh:
 
 ~~~shell
 gsettings set org.gnome.desktop.interface font-name 'Densus Sans 11'
-gsettings set org.gnome.desktop.interface monospace-font-name 'Densus Mono 11'
+gsettings set org.gnome.desktop.interface monospace-font-name 'Densus Mono 10.5'
 ~~~
 
 
