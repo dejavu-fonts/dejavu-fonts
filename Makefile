@@ -79,7 +79,7 @@ $(TMPDIR)/DensusLGC%.sfd: $(TMPDIR)/Densus%.sfd
 	sed -e 's,FontName: Densus,FontName: DensusLGC,'\
 	    -e 's,FullName: Densus,FullName: Densus LGC,'\
 	    -e 's,FamilyName: Densus,FamilyName: Densus LGC,'\
-	    -e 's,"Densus \(\(Sans\|Serif\|Mono\)\( Bold\)*\( Oblique\| Italic\)*\)","Densus LGC \1",g' < $< > $@
+	    -e 's,"Densus \(\(Sans\|Serif\|Mono\)\( Bold\)*\( Italic\)*\)","Densus LGC \1",g' < $< > $@
 	@echo "Stripping unwanted glyphs from $@"
 	$(LGC) $@
 	touch -r $< $@

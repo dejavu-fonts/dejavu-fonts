@@ -15,16 +15,16 @@ See [`status.txt`](./status.txt) for more information.
 | ------------------------ | ------------------------ |
 | Densus Sans              | 90%                      |
 | Densus Sans Bold         | 85%                      |
-| Densus Sans Oblique      | 90%                      |
-| Densus Sans Bold Oblique | 85%                      |
+| Densus Sans Italic      | 90%                      |
+| Densus Sans Bold Italic | 85%                      |
 | Densus Serif             | 95%                      |
 | Densus Serif Bold        | 90%                      |
 | Densus Serif Italic      | 95%                      |
 | Densus Serif Bold Italic | 90%                      |
 | Densus Mono              | 95%                      |
 | Densus Mono Bold         | 95%                      |
-| Densus Mono Oblique      | 95%                      |
-| Densus Mono Bold Oblique | 95%                      |
+| Densus Mono Italic      | 95%                      |
+| Densus Mono Bold Italic | 95%                      |
 
 ### Variants and subsets
 All fonts are also available as subset forms called **Densus LGC**,

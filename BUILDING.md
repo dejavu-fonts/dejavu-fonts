@@ -81,7 +81,7 @@ To generate each TTF file from its source data:
 
    ~~~shell
    git clone \
-     git://anongit.freedesktop.org/git/fontconfig \
+     https://gitlab.freedesktop.org/fontconfig/fontconfig.git \
      ~/repos/fontconfig
    ~~~
 
@@ -96,6 +96,18 @@ To generate each TTF file from its source data:
    ~~~shell
    make
    ~~~
+
+
+### Automatic builds
+
+GitHub Actions builds all packages for every pull request and every push to
+`master`. They can be downloaded from the workflow run as `densus-fonts`.
+
+To make a release:
+
+1. Set `VERSION` in the [`Makefile`](./Makefile) and update [`NEWS`](./NEWS).
+2. Publish a GitHub release with the same version as its tag, such as `1.0`
+   or `v1.0`. The packages are built and attached to it automatically.
 
 
 [1]: https://fontforge.github.io/en-US/

@@ -1,0 +1,79 @@
+name: Build fonts
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check that the release tag matches the version in Makefile
+        if: github.event_name == 'release'
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version=$(sed -n 's/^VERSION *= *//p' Makefile)
+          if [ "${TAG#v}" != "$version" ]; then
+            echo "::error::Release tag $TAG does not match version $version in Makefile"
+            exit 1
+          fi
+
+      - name: Install build tools
+        run: |
+          sudo sed -i 's/^Types: deb$/Types: deb deb-src/' /etc/apt/sources.list.d/ubuntu.sources
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            bzip2 fontforge-nox libfont-ttf-perl libio-string-perl unicode-data zip
+
+      - name: Get Unicode and language data
+        run: |
+          cp /usr/share/unicode/UnicodeData.txt /usr/share/unicode/Blocks.txt resources/
+          mkdir "$RUNNER_TEMP/fontconfig"
+          cd "$RUNNER_TEMP/fontconfig"
+          apt-get source --download-only fontconfig
+          tar -xf fontconfig_*.orig.tar.* --strip-components=1
+          cp -r fc-lang "$GITHUB_WORKSPACE/resources/fc-lang"
+
+      - name: Build
+        run: make -j"$(nproc)" dist
+
+      - name: Check that all fonts were built
+        run: |
+          for sfd in src/*.sfd; do
+            name=$(basename "$sfd" .sfd)
+            test -s "build/$name.ttf"
+            test -s "build/${name/Densus/DensusLGC}.ttf"
+          done
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: densus-fonts
+          path: dist/
+          if-no-files-found: error
+
+  release:
+    if: github.event_name == 'release'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: densus-fonts
+          path: dist
+
+      - name: Attach the packages to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" dist/* --repo "$GITHUB_REPOSITORY"
