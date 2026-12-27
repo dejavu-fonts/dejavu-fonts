@@ -105,9 +105,15 @@ GitHub Actions builds all packages for every pull request and every push to
 
 To make a release:
 
-1. Set `VERSION` in the [`Makefile`](./Makefile) and update [`NEWS`](./NEWS).
-2. Publish a GitHub release with the same version as its tag, such as `1.0`
-   or `v1.0`. The packages are built and attached to it automatically.
+1. Set the new version in the [`Makefile`](./Makefile) (`VERSION`) and in
+   [`README.md`](./README.md), and list its changes at the top of
+   [`NEWS`](./NEWS), under a line such as `Densus 1.1`.
+2. Once this is on `master`, a draft release with all packages shows up on the
+   GitHub releases page. Its notes come from `NEWS`. Every later push to
+   `master` updates the draft, so change `NEWS` instead of editing the notes.
+3. Publish the draft. This also creates the tag, such as `v1.1`.
+
+Pushes to `master` don't change a version that is already published.
 
 
 [1]: https://fontforge.github.io/en-US/

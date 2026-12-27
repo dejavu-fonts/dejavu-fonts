@@ -4,11 +4,14 @@ on:
   push:
     branches: [master]
   pull_request:
-  release:
-    types: [published]
 
 permissions:
   contents: read
+
+# Only the latest commit matters, and an older one must not update the draft last.
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -16,16 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Check that the release tag matches the version in Makefile
-        if: github.event_name == 'release'
-        env:
-          TAG: ${{ github.event.release.tag_name }}
-        run: |
-          version=$(sed -n 's/^VERSION *= *//p' Makefile)
-          if [ "${TAG#v}" != "$version" ]; then
-            echo "::error::Release tag $TAG does not match version $version in Makefile"
-            exit 1
-          fi
+      - name: Check that NEWS lists the changes of this version
+        run: scripts/release-notes.sh "$(sed -n 's/^VERSION *= *//p' Makefile)"
 
       - name: Install build tools
         run: |
@@ -60,20 +55,50 @@ jobs:
           path: dist/
           if-no-files-found: error
 
-  release:
-    if: github.event_name == 'release'
+  # Keep a draft release for the version in Makefile, until it gets published.
+  draft-release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v7
+
       - uses: actions/download-artifact@v8
         with:
           name: densus-fonts
           path: dist
 
-      - name: Attach the packages to the release
+      - name: Create or update the draft release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.event.release.tag_name }}
-        run: gh release upload "$TAG" dist/* --repo "$GITHUB_REPOSITORY"
+          GH_REPO: ${{ github.repository }}
+        run: |
+          version=$(sed -n 's/^VERSION *= *//p' Makefile)
+          tag="v$version"
+          scripts/release-notes.sh "$version" > "$RUNNER_TEMP/notes.md"
+
+          # Drafts are only listed, they can't be looked up by tag.
+          state=$(gh api --paginate "repos/$GH_REPO/releases" \
+            --jq ".[] | select(.tag_name == \"$tag\") | if .draft then \"draft\" else \"published\" end")
+
+          case "$state" in
+            published)
+              echo "::notice::Densus $version is already published, nothing to draft"
+              exit 0
+              ;;
+            draft)
+              gh release edit "$tag" --draft --target "$GITHUB_SHA" \
+                --title "Densus $version" --notes-file "$RUNNER_TEMP/notes.md"
+              ;;
+            "")
+              gh release create "$tag" --draft --target "$GITHUB_SHA" \
+                --title "Densus $version" --notes-file "$RUNNER_TEMP/notes.md"
+              ;;
+            *)
+              echo "::error::There is more than one release for $tag"
+              exit 1
+              ;;
+          esac
+          gh release upload "$tag" dist/* --clobber
