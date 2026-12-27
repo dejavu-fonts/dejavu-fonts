@@ -20,7 +20,11 @@ while (i < $argc)
   SelectAll()
   Scale(scale, 100, 0, 0)
   # Panose changes are valid only for DejaVu fonts (I guess)
-  SetPanose(3, 6)
+  # Monospaced fonts keep their Panose proportion (9), so that they are still
+  #   recognized as such
+  if (Strstr($fontname, "Mono") == -1)
+    SetPanose(3, 6)
+  endif
   new_fontname = $fontname
   old_familyname = $familyname
   j = Strstr(new_fontname, "-Roman")

@@ -288,6 +288,10 @@ condensed: $(NORMSFD)
 	$(NARROW) 90 $(TMPDIR)/DejaVuSans-Bold.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSans-Oblique.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm
+	$(NARROW) 90 $(TMPDIR)/DejaVuSansMono.sfd.norm
+	$(NARROW) 90 $(TMPDIR)/DejaVuSansMono-Bold.sfd.norm
+	$(NARROW) 90 $(TMPDIR)/DejaVuSansMono-Oblique.sfd.norm
+	$(NARROW) 90 $(TMPDIR)/DejaVuSansMono-BoldOblique.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSerif.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-Bold.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-Italic.sfd.norm
@@ -296,6 +300,10 @@ condensed: $(NORMSFD)
 	$(NORMALIZE) $(TMPDIR)/DejaVuSans-Bold.sfd.norm.narrow
 	$(NORMALIZE) $(TMPDIR)/DejaVuSans-Oblique.sfd.norm.narrow
 	$(NORMALIZE) $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm.narrow
+	$(NORMALIZE) $(TMPDIR)/DejaVuSansMono.sfd.norm.narrow
+	$(NORMALIZE) $(TMPDIR)/DejaVuSansMono-Bold.sfd.norm.narrow
+	$(NORMALIZE) $(TMPDIR)/DejaVuSansMono-Oblique.sfd.norm.narrow
+	$(NORMALIZE) $(TMPDIR)/DejaVuSansMono-BoldOblique.sfd.norm.narrow
 	$(NORMALIZE) $(TMPDIR)/DejaVuSerif.sfd.norm.narrow
 	$(NORMALIZE) $(TMPDIR)/DejaVuSerif-Bold.sfd.norm.narrow
 	$(NORMALIZE) $(TMPDIR)/DejaVuSerif-Italic.sfd.norm.narrow
@@ -304,6 +312,10 @@ condensed: $(NORMSFD)
 	cp $(TMPDIR)/DejaVuSans-Bold.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansCondensed-Bold.sfd.norm
 	cp $(TMPDIR)/DejaVuSans-Oblique.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansCondensed-Oblique.sfd.norm
 	cp $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansCondensed-BoldOblique.sfd.norm
+	cp $(TMPDIR)/DejaVuSansMono.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansMonoCondensed.sfd.norm
+	cp $(TMPDIR)/DejaVuSansMono-Bold.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansMonoCondensed-Bold.sfd.norm
+	cp $(TMPDIR)/DejaVuSansMono-Oblique.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansMonoCondensed-Oblique.sfd.norm
+	cp $(TMPDIR)/DejaVuSansMono-BoldOblique.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansMonoCondensed-BoldOblique.sfd.norm
 	cp $(TMPDIR)/DejaVuSerif.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSerifCondensed.sfd.norm
 	cp $(TMPDIR)/DejaVuSerif-Bold.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSerifCondensed-Bold.sfd.norm
 	cp $(TMPDIR)/DejaVuSerif-Italic.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSerifCondensed-Italic.sfd.norm

@@ -18,6 +18,10 @@ See [`status.txt`](./status.txt) for more information.
 * DejaVu Sans Mono Bold
 * DejaVu Sans Mono Bold Oblique
 * DejaVu Sans Mono Oblique
+* DejaVu Sans Mono Condensed              _(experimental)_
+* DejaVu Sans Mono Condensed Bold         _(experimental)_
+* DejaVu Sans Mono Condensed Bold Oblique _(experimental)_
+* DejaVu Sans Mono Condensed Oblique      _(experimental)_
 * DejaVu Sans
 * DejaVu Sans Bold
 * DejaVu Sans Bold Oblique
