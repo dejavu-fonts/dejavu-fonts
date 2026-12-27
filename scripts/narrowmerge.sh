@@ -17,14 +17,8 @@ for tofile in *Condensed*.sfd; do
 	
 	echo "Merging: $fromfile"
 	
-	# Sans Mono Condensed has scale 95, all other Condensed faces have scale 90
-	case $tofile in
-		*Mono*) scale=95 ;;
-		*) scale=90 ;;
-	esac
-	
 	# making new narrow font
-	./narrow.pe $scale $fromfile
+	./narrow.pe 95 $fromfile
 	
 	# normalizing the new narrow font
 	./sfdnormalize.pl $fromfile.narrow

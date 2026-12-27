@@ -5,7 +5,7 @@
 # usage: fontforge -script narrow.pe scale *.sfd
 #   created files have suffix .narrow
 
-# DejaVu Condensed have scale 90, except for Sans Mono Condensed with scale 95
+# DejaVu Condensed have scale 95
 
 if ($version < "20050209")
   Error("Your version of FontForge transforms glyphs w/o content");
