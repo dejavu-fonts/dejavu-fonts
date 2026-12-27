@@ -34,6 +34,4 @@ $changes
 
 * \`densus-fonts-ttf-$version.zip\`: all fonts, the one to get if unsure
 * \`densus-lgc-fonts-ttf-$version.zip\`: smaller fonts with only the Latin, Greek and Cyrillic scripts
-* \`densus-sans-ttf-$version.zip\`: only Densus Sans, in its regular style
-* \`densus-fonts-$version.tar.gz\`: source code, with the FontForge sources of the fonts
 END
