@@ -1,4 +1,4 @@
-.PHONY: all check munge full sans lgc ttf full-ttf sans-ttf lgc-ttf status dist src-dist full-dist sans-dist lgc-dist norm check-harder pre-patch clean
+.PHONY: all check munge full lgc ttf full-ttf sans-ttf lgc-ttf status dist full-dist lgc-dist norm check-harder pre-patch clean
 
 # Release version
 VERSION = 1.0
@@ -26,13 +26,8 @@ else
 ARCHIVEVER = $(VERSION)-$(SNAPSHOT)
 endif
 
-SRCARCHIVE  = densus-fonts-$(ARCHIVEVER)
 FULLARCHIVE = densus-fonts-ttf-$(ARCHIVEVER)
-SANSARCHIVE = densus-sans-ttf-$(ARCHIVEVER)
 LGCARCHIVE  = densus-lgc-fonts-ttf-$(ARCHIVEVER)
-
-ARCHIVEEXT = .zip .tar.bz2
-SUMEXT     = .zip.md5 .tar.bz2.md5 .tar.bz2.sha512
 
 OLDSTATUS   = $(DOCDIR)/status.txt
 BLOCKS      = $(RESOURCEDIR)/Blocks.txt
@@ -61,12 +56,10 @@ FONTCONFLGC  := $(wildcard $(FONTCONFDIR)/*lgc*.conf)
 FONTCONFFULL := $(filter-out $(FONTCONFLGC), $(FONTCONF))
 
 STATICDOC := $(addprefix $(DOCDIR)/, AUTHORS LICENSE NEWS README.md)
-STATICSRCDOC := $(addprefix $(DOCDIR)/, BUILDING.md)
 GENDOCFULL = unicover.txt langcover.txt status.txt
-GENDOCSANS = unicover-sans.txt langcover-sans.txt
 GENDOCLGC  = unicover-lgc.txt langcover-lgc.txt
 
-all : full sans lgc
+all : full lgc
 
 $(TMPDIR)/%.sfd: $(SRCDIR)/%.sfd
 	@echo "[1] $< => $@"
@@ -106,12 +99,6 @@ $(BUILDDIR)/unicover.txt: $(patsubst %, $(TMPDIR)/%.sfd, DensusSans DensusSerif 
 	            $(TMPDIR)/DensusSerif.sfd "Serif" \
 	            $(TMPDIR)/DensusMono.sfd "Mono" > $@
 
-$(BUILDDIR)/unicover-sans.txt: $(TMPDIR)/DensusSans.sfd
-	@echo "[5] => $@"
-	install -d $(dir $@)
-	$(UNICOVER) $(UNICODEDATA) $(BLOCKS) \
-	            $(TMPDIR)/DensusSans.sfd "Sans" > $@
-
 $(BUILDDIR)/unicover-lgc.txt: $(patsubst %, $(TMPDIR)/%.sfd, DensusLGCSans DensusLGCSerif DensusLGCMono)
 	@echo "[5] => $@"
 	install -d $(dir $@)
@@ -132,16 +119,6 @@ else
 	             $(TMPDIR)/DensusMono.sfd "Mono" > $@
 endif
 
-$(BUILDDIR)/langcover-sans.txt: $(TMPDIR)/DensusSans.sfd
-	@echo "[6] => $@"
-	install -d $(dir $@)
-ifeq "$(FC-LANG)" ""
-	touch $@
-else
-	$(LANGCOVER) $(FC-LANG) \
-	             $(TMPDIR)/DensusSans.sfd "Sans" > $@
-endif
-
 $(BUILDDIR)/langcover-lgc.txt: $(patsubst %, $(TMPDIR)/%.sfd, DensusLGCSans DensusLGCSerif DensusLGCMono)
 	@echo "[6] => $@"
 	install -d $(dir $@)
@@ -154,30 +131,8 @@ else
 	             $(TMPDIR)/DensusLGCMono.sfd "Mono" > $@
 endif
 
-$(BUILDDIR)/Makefile: Makefile
-	@echo "[7] => $@"
-	install -d $(dir $@)
-	sed -e "s+^VERSION\([[:space:]]*\)=\(.*\)+VERSION = $(VERSION)+g"\
-	    -e "s+^SNAPSHOT\([[:space:]]*\)=\(.*\)+SNAPSHOT = $(SNAPSHOT)+g" < $< > $@
-	touch -r $< $@
-
-$(TMPDIR)/$(SRCARCHIVE): $(addprefix $(BUILDDIR)/, $(GENDOCFULL) Makefile) $(FULLSFD)
-	@echo "[8] => $@"
-	install -d -m 0755 $@/$(SCRIPTSDIR)
-	install -d -m 0755 $@/$(SRCDIR)
-	install -d -m 0755 $@/$(FONTCONFDIR)
-	install -d -m 0755 $@/$(DOCDIR)
-	install -p -m 0644 $(BUILDDIR)/Makefile $@
-	install -p -m 0755 $(GENERATE) $(TTPOSTPROC) $(LGC) $(NORMALIZE) \
-	                   $(UNICOVER) $(LANGCOVER) $(STATUS) $(PROBLEMS) \
-	                   $@/$(SCRIPTSDIR)
-	install -p -m 0644 $(FULLSFD) $@/$(SRCDIR)
-	install -p -m 0644 $(FONTCONF) $@/$(FONTCONFDIR)
-	install -p -m 0644 $(addprefix $(BUILDDIR)/, $(GENDOCFULL)) \
-	                   $(STATICDOC) $(STATICSRCDOC) $@/$(DOCDIR)
-
 $(TMPDIR)/$(FULLARCHIVE): full
-	@echo "[8] => $@"
+	@echo "[7] => $@"
 	install -d -m 0755 $@/$(TTFDIR)
 	install -d -m 0755 $@/$(FONTCONFDIR)
 	install -d -m 0755 $@/$(DOCDIR)
@@ -186,16 +141,8 @@ $(TMPDIR)/$(FULLARCHIVE): full
 	install -p -m 0644 $(addprefix $(BUILDDIR)/, $(GENDOCFULL)) \
 	                   $(STATICDOC) $@/$(DOCDIR)
 
-$(TMPDIR)/$(SANSARCHIVE): sans
-	@echo "[8] => $@"
-	install -d -m 0755 $@/$(TTFDIR)
-	install -d -m 0755 $@/$(DOCDIR)
-	install -p -m 0644 $(BUILDDIR)/DensusSans.ttf $@/$(TTFDIR)
-	install -p -m 0644 $(addprefix $(BUILDDIR)/, $(GENDOCSANS)) \
-	                   $(STATICDOC) $@/$(DOCDIR)
-
 $(TMPDIR)/$(LGCARCHIVE): lgc
-	@echo "[8] => $@"
+	@echo "[7] => $@"
 	install -d -m 0755 $@/$(TTFDIR)
 	install -d -m 0755 $@/$(FONTCONFDIR)
 	install -d -m 0755 $@/$(DOCDIR)
@@ -205,43 +152,28 @@ $(TMPDIR)/$(LGCARCHIVE): lgc
 	                   $(STATICDOC) $@/$(DOCDIR)
 
 $(DISTDIR)/%.zip: $(TMPDIR)/%
-	@echo "[9] => $@"
+	@echo "[8] => $@"
 	install -d $(dir $@)
 	(cd $(TMPDIR); zip -rv $(abspath $@) $(notdir $<))
 
-$(DISTDIR)/%.tar.bz2: $(TMPDIR)/%
-	@echo "[9] => $@"
-	install -d $(dir $@)
-	(cd $(TMPDIR); tar cjvf $(abspath $@) $(notdir $<))
-
-%.md5: %
-	@echo "[10] => $@"
-	(cd $(dir $<); md5sum -b $(notdir $<) > $(abspath $@))
-
-%.sha512: %
-	@echo "[10] => $@"
-	(cd $(dir $<); sha512sum -b $(notdir $<) > $(abspath $@))
-
 %.sfd.norm: %.sfd
-	@echo "[11] $< => $@"
+	@echo "[9] $< => $@"
 	$(NORMALIZE) $<
 	touch -r $< $@
 
 check : $(NORMSFD)
 	for sfd in $^ ; do \
-	echo "[12] Checking $$sfd" ;\
+	echo "[10] Checking $$sfd" ;\
 	$(PROBLEMS)  $$sfd ;\
 	done
 
 munge: $(NORMSFD)
 	for sfd in $(SFDFILES) ; do \
-	echo "[13] $(TMPDIR)/$$sfd.norm => $(SRCDIR)/$$sfd" ;\
+	echo "[11] $(TMPDIR)/$$sfd.norm => $(SRCDIR)/$$sfd" ;\
 	cp $(TMPDIR)/$$sfd.norm $(SRCDIR)/$$sfd ;\
 	done
 
 full : $(FULLTTF) $(addprefix $(BUILDDIR)/, $(GENDOCFULL))
-
-sans : $(addprefix $(BUILDDIR)/, DensusSans.ttf $(GENDOCSANS))
 
 lgc : $(LGCTTF) $(addprefix $(BUILDDIR)/, $(GENDOCLGC))
 
@@ -255,15 +187,11 @@ lgc-ttf : $(LGCTTF)
 
 status : $(addprefix $(BUILDDIR)/, $(GENDOCFULL))
 
-dist : src-dist full-dist sans-dist lgc-dist
+dist : full-dist lgc-dist
 
-src-dist :  $(addprefix $(DISTDIR)/$(SRCARCHIVE),  $(ARCHIVEEXT) $(SUMEXT))
+full-dist : $(DISTDIR)/$(FULLARCHIVE).zip
 
-full-dist : $(addprefix $(DISTDIR)/$(FULLARCHIVE), $(ARCHIVEEXT) $(SUMEXT))
-
-sans-dist : $(addprefix $(DISTDIR)/$(SANSARCHIVE), $(ARCHIVEEXT) $(SUMEXT))
-
-lgc-dist :  $(addprefix $(DISTDIR)/$(LGCARCHIVE),  $(ARCHIVEEXT) $(SUMEXT))
+lgc-dist : $(DISTDIR)/$(LGCARCHIVE).zip
 
 norm : $(NORMSFD)
 

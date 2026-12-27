@@ -32,10 +32,6 @@ $changes
 
 ## Downloads
 
-Get the \`.zip\` or the \`.tar.bz2\` file of a package, they have the same content.
-
-* \`densus-fonts-ttf-$version\`: all fonts, the one to get if unsure
-* \`densus-lgc-fonts-ttf-$version\`: smaller fonts with only the Latin, Greek and Cyrillic scripts
-* \`densus-sans-ttf-$version\`: only Densus Sans, in its regular style
-* \`densus-fonts-$version\`: FontForge sources
+* \`densus-fonts-ttf-$version.zip\`: all fonts, the one to get if unsure
+* \`densus-lgc-fonts-ttf-$version.zip\`: smaller fonts with only the Latin, Greek and Cyrillic scripts
 END
