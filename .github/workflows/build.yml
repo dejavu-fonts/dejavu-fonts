@@ -41,12 +41,8 @@ jobs:
       - name: Build
         run: make -j"$(nproc)" dist
 
-      - name: Check that all fonts were built
-        run: |
-          for sfd in src/*.sfd; do
-            name=$(basename "$sfd" .sfd)
-            test -s "build/$name.ttf"
-          done
+      - name: Check the fonts
+        run: make test
 
       - uses: actions/upload-artifact@v7
         with:
