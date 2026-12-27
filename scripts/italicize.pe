@@ -2,7 +2,7 @@
 
 # script file for FontForge for font italicization
 # usage: fontforge -script italicize.pe angle *.sfd
-#   created files have suffix .oblique
+#   created files have suffix .italic
 
 if ($argc < 2)
   Error("usage: angle sfds...")
@@ -14,7 +14,7 @@ while (i < $argc)
   SelectAll()
   Skew(angle)
   SetItalicAngle(-angle)
-  # Panose changes are valid only for DejaVu fonts (I guess)
+  # Panose changes are valid only for Densus fonts (I guess)
   SetPanose(5, 3)
   SetPanose(7, 11)
   new_fontname = $fontname
@@ -23,13 +23,13 @@ while (i < $argc)
     new_fontname = Strsub(new_fontname, 0, j)
   endif
   if (Strstr(new_fontname, "-") > -1)
-    new_fontname = new_fontname + "Oblique"
+    new_fontname = new_fontname + "Italic"
   else
-    new_fontname = new_fontname + "-Oblique"
+    new_fontname = new_fontname + "-Italic"
   endif
-  new_fullname = $fullname + " Oblique"
+  new_fullname = $fullname + " Italic"
   SetFontNames(new_fontname, "", new_fullname)
   SetTTFName(1033, 3, new_fullname)
-  Save($argv[i] + ".oblique")
+  Save($argv[i] + ".italic")
   i++
 endloop

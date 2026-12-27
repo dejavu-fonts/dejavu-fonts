@@ -1,7 +1,7 @@
 .PHONY: all check munge full sans lgc ttf full-ttf sans-ttf lgc-ttf status dist src-dist full-dist sans-dist lgc-dist norm check-harder pre-patch clean
 
 # Release version
-VERSION = 2.37
+VERSION = 1.0
 # Snapshot version
 SNAPSHOT =
 # Initial source directory, assumed read-only
@@ -26,10 +26,10 @@ else
 ARCHIVEVER = $(VERSION)-$(SNAPSHOT)
 endif
 
-SRCARCHIVE  = dejavu-fonts-$(ARCHIVEVER)
-FULLARCHIVE = dejavu-fonts-ttf-$(ARCHIVEVER)
-SANSARCHIVE = dejavu-sans-ttf-$(ARCHIVEVER)
-LGCARCHIVE  = dejavu-lgc-fonts-ttf-$(ARCHIVEVER)
+SRCARCHIVE  = densus-fonts-$(ARCHIVEVER)
+FULLARCHIVE = densus-fonts-ttf-$(ARCHIVEVER)
+SANSARCHIVE = densus-sans-ttf-$(ARCHIVEVER)
+LGCARCHIVE  = densus-lgc-fonts-ttf-$(ARCHIVEVER)
 
 ARCHIVEEXT = .zip .tar.bz2
 SUMEXT     = .zip.md5 .tar.bz2.md5 .tar.bz2.sha512
@@ -47,15 +47,12 @@ LANGCOVER   = $(SCRIPTSDIR)/langcover.pl
 STATUS	    = $(SCRIPTSDIR)/status.pl
 PROBLEMS    = $(SCRIPTSDIR)/problems.pl
 NORMALIZE   = $(SCRIPTSDIR)/sfdnormalize.pl
-NARROW      = $(SCRIPTSDIR)/narrow.pe
 
 SRC      := $(wildcard $(SRCDIR)/*.sfd)
 SFDFILES := $(patsubst $(SRCDIR)/%, %, $(SRC))
 FULLSFD  := $(patsubst $(SRCDIR)/%.sfd, $(TMPDIR)/%.sfd, $(SRC))
 NORMSFD  := $(patsubst %, %.norm, $(FULLSFD))
-MATSHSFD := $(wildcard $(SRCDIR)/*Math*.sfd)
-LGCSRC   := $(filter-out $(MATSHSFD),$(SRC))
-LGCSFD   := $(patsubst $(SRCDIR)/DejaVu%.sfd, $(TMPDIR)/DejaVuLGC%.sfd, $(LGCSRC))
+LGCSFD   := $(patsubst $(SRCDIR)/Densus%.sfd, $(TMPDIR)/DensusLGC%.sfd, $(SRC))
 FULLTTF  := $(patsubst $(TMPDIR)/%.sfd, $(BUILDDIR)/%.ttf, $(FULLSFD))
 LGCTTF   := $(patsubst $(TMPDIR)/%.sfd, $(BUILDDIR)/%.ttf, $(LGCSFD))
 
@@ -77,21 +74,15 @@ $(TMPDIR)/%.sfd: $(SRCDIR)/%.sfd
 	sed "s@\(Version:\? \)\(0\.[0-9]\+\.[0-9]\+\|[1-9][0-9]*\.[0-9]\+\)@\1$(VERSION)@" $< > $@
 	touch -r $< $@
 
-$(TMPDIR)/DejaVuLGCMathTeXGyre.sfd: $(TMPDIR)/DejaVuMathTeXGyre.sfd
-	@echo "[2] skipping $<"
-
-$(TMPDIR)/DejaVuLGC%.sfd: $(TMPDIR)/DejaVu%.sfd
+$(TMPDIR)/DensusLGC%.sfd: $(TMPDIR)/Densus%.sfd
 	@echo "[2] $< => $@"
-	sed -e 's,FontName: DejaVu,FontName: DejaVuLGC,'\
-	    -e 's,FullName: DejaVu,FullName: DejaVu LGC,'\
-	    -e 's,FamilyName: DejaVu,FamilyName: DejaVu LGC,'\
-	    -e 's,"DejaVu \(\(Sans\|Serif\)*\( Condensed\| Mono\)*\( Bold\)*\( Oblique\|Italic\)*\)","DejaVu LGC \1",g' < $< > $@
+	sed -e 's,FontName: Densus,FontName: DensusLGC,'\
+	    -e 's,FullName: Densus,FullName: Densus LGC,'\
+	    -e 's,FamilyName: Densus,FamilyName: Densus LGC,'\
+	    -e 's,"Densus \(\(Sans\|Serif\|Mono\)\( Bold\)*\( Italic\)*\)","Densus LGC \1",g' < $< > $@
 	@echo "Stripping unwanted glyphs from $@"
 	$(LGC) $@
 	touch -r $< $@
-
-$(BUILDDIR)/DejaVuLGCMathTeXGyre.ttf: $(TMPDIR)/DejaVuLGCMathTeXGyre.sfd
-	@echo "[3] skipping $<"
 
 $(BUILDDIR)/%.ttf: $(TMPDIR)/%.sfd
 	@echo "[3] $< => $@"
@@ -107,60 +98,60 @@ $(BUILDDIR)/status.txt: $(FULLSFD)
 	install -d $(dir $@)
 	$(STATUS) $(VERSION) $(OLDSTATUS) $(FULLSFD) > $@
 
-$(BUILDDIR)/unicover.txt: $(patsubst %, $(TMPDIR)/%.sfd, DejaVuSans DejaVuSerif DejaVuSansMono)
+$(BUILDDIR)/unicover.txt: $(patsubst %, $(TMPDIR)/%.sfd, DensusSans DensusSerif DensusMono)
 	@echo "[5] => $@"
 	install -d $(dir $@)
 	$(UNICOVER) $(UNICODEDATA) $(BLOCKS) \
-	            $(TMPDIR)/DejaVuSans.sfd "Sans" \
-	            $(TMPDIR)/DejaVuSerif.sfd "Serif" \
-	            $(TMPDIR)/DejaVuSansMono.sfd "Sans Mono" > $@
+	            $(TMPDIR)/DensusSans.sfd "Sans" \
+	            $(TMPDIR)/DensusSerif.sfd "Serif" \
+	            $(TMPDIR)/DensusMono.sfd "Mono" > $@
 
-$(BUILDDIR)/unicover-sans.txt: $(TMPDIR)/DejaVuSans.sfd
+$(BUILDDIR)/unicover-sans.txt: $(TMPDIR)/DensusSans.sfd
 	@echo "[5] => $@"
 	install -d $(dir $@)
 	$(UNICOVER) $(UNICODEDATA) $(BLOCKS) \
-	            $(TMPDIR)/DejaVuSans.sfd "Sans" > $@
+	            $(TMPDIR)/DensusSans.sfd "Sans" > $@
 
-$(BUILDDIR)/unicover-lgc.txt: $(patsubst %, $(TMPDIR)/%.sfd, DejaVuLGCSans DejaVuLGCSerif DejaVuLGCSansMono)
+$(BUILDDIR)/unicover-lgc.txt: $(patsubst %, $(TMPDIR)/%.sfd, DensusLGCSans DensusLGCSerif DensusLGCMono)
 	@echo "[5] => $@"
 	install -d $(dir $@)
 	$(UNICOVER) $(UNICODEDATA) $(BLOCKS) \
-	            $(TMPDIR)/DejaVuLGCSans.sfd "Sans" \
-	            $(TMPDIR)/DejaVuLGCSerif.sfd "Serif" \
-	            $(TMPDIR)/DejaVuLGCSansMono.sfd "Sans Mono" > $@
+	            $(TMPDIR)/DensusLGCSans.sfd "Sans" \
+	            $(TMPDIR)/DensusLGCSerif.sfd "Serif" \
+	            $(TMPDIR)/DensusLGCMono.sfd "Mono" > $@
 
-$(BUILDDIR)/langcover.txt: $(patsubst %, $(TMPDIR)/%.sfd, DejaVuSans DejaVuSerif DejaVuSansMono)
+$(BUILDDIR)/langcover.txt: $(patsubst %, $(TMPDIR)/%.sfd, DensusSans DensusSerif DensusMono)
 	@echo "[6] => $@"
 	install -d $(dir $@)
 ifeq "$(FC-LANG)" ""
 	touch $@
 else
 	$(LANGCOVER) $(FC-LANG) \
-	             $(TMPDIR)/DejaVuSans.sfd "Sans" \
-	             $(TMPDIR)/DejaVuSerif.sfd "Serif" \
-	             $(TMPDIR)/DejaVuSansMono.sfd "Sans Mono" > $@
+	             $(TMPDIR)/DensusSans.sfd "Sans" \
+	             $(TMPDIR)/DensusSerif.sfd "Serif" \
+	             $(TMPDIR)/DensusMono.sfd "Mono" > $@
 endif
 
-$(BUILDDIR)/langcover-sans.txt: $(TMPDIR)/DejaVuSans.sfd
+$(BUILDDIR)/langcover-sans.txt: $(TMPDIR)/DensusSans.sfd
 	@echo "[6] => $@"
 	install -d $(dir $@)
 ifeq "$(FC-LANG)" ""
 	touch $@
 else
 	$(LANGCOVER) $(FC-LANG) \
-	             $(TMPDIR)/DejaVuSans.sfd "Sans" > $@
+	             $(TMPDIR)/DensusSans.sfd "Sans" > $@
 endif
 
-$(BUILDDIR)/langcover-lgc.txt: $(patsubst %, $(TMPDIR)/%.sfd, DejaVuLGCSans DejaVuLGCSerif DejaVuLGCSansMono)
+$(BUILDDIR)/langcover-lgc.txt: $(patsubst %, $(TMPDIR)/%.sfd, DensusLGCSans DensusLGCSerif DensusLGCMono)
 	@echo "[6] => $@"
 	install -d $(dir $@)
 ifeq "$(FC-LANG)" ""
 	touch $@
 else
 	$(LANGCOVER) $(FC-LANG) \
-	             $(TMPDIR)/DejaVuLGCSans.sfd "Sans" \
-	             $(TMPDIR)/DejaVuLGCSerif.sfd "Serif" \
-	             $(TMPDIR)/DejaVuLGCSansMono.sfd "Sans Mono" > $@
+	             $(TMPDIR)/DensusLGCSans.sfd "Sans" \
+	             $(TMPDIR)/DensusLGCSerif.sfd "Serif" \
+	             $(TMPDIR)/DensusLGCMono.sfd "Mono" > $@
 endif
 
 $(BUILDDIR)/Makefile: Makefile
@@ -199,7 +190,7 @@ $(TMPDIR)/$(SANSARCHIVE): sans
 	@echo "[8] => $@"
 	install -d -m 0755 $@/$(TTFDIR)
 	install -d -m 0755 $@/$(DOCDIR)
-	install -p -m 0644 $(BUILDDIR)/DejaVuSans.ttf $@/$(TTFDIR)
+	install -p -m 0644 $(BUILDDIR)/DensusSans.ttf $@/$(TTFDIR)
 	install -p -m 0644 $(addprefix $(BUILDDIR)/, $(GENDOCSANS)) \
 	                   $(STATICDOC) $@/$(DOCDIR)
 
@@ -250,7 +241,7 @@ munge: $(NORMSFD)
 
 full : $(FULLTTF) $(addprefix $(BUILDDIR)/, $(GENDOCFULL))
 
-sans : $(addprefix $(BUILDDIR)/, DejaVuSans.ttf $(GENDOCSANS))
+sans : $(addprefix $(BUILDDIR)/, DensusSans.ttf $(GENDOCSANS))
 
 lgc : $(LGCTTF) $(addprefix $(BUILDDIR)/, $(GENDOCLGC))
 
@@ -258,7 +249,7 @@ ttf : full-ttf sans-ttf lgc-ttf
 
 full-ttf : $(FULLTTF)
 
-sans-ttf: $(BUILDDIR)/DejaVuSans.ttf
+sans-ttf: $(BUILDDIR)/DensusSans.ttf
 
 lgc-ttf : $(LGCTTF)
 
@@ -282,29 +273,3 @@ pre-patch : munge clean
 
 clean :
 	$(RM) -r $(TMPDIR) $(BUILDDIR) $(DISTDIR)
-
-condensed: $(NORMSFD)
-	$(NARROW) 90 $(TMPDIR)/DejaVuSans.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSans-Bold.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSans-Oblique.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSerif.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-Bold.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-Italic.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-BoldItalic.sfd.norm
-	$(NORMALIZE) $(TMPDIR)/DejaVuSans.sfd.norm.narrow
-	$(NORMALIZE) $(TMPDIR)/DejaVuSans-Bold.sfd.norm.narrow
-	$(NORMALIZE) $(TMPDIR)/DejaVuSans-Oblique.sfd.norm.narrow
-	$(NORMALIZE) $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm.narrow
-	$(NORMALIZE) $(TMPDIR)/DejaVuSerif.sfd.norm.narrow
-	$(NORMALIZE) $(TMPDIR)/DejaVuSerif-Bold.sfd.norm.narrow
-	$(NORMALIZE) $(TMPDIR)/DejaVuSerif-Italic.sfd.norm.narrow
-	$(NORMALIZE) $(TMPDIR)/DejaVuSerif-BoldItalic.sfd.norm.narrow
-	cp $(TMPDIR)/DejaVuSans.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansCondensed.sfd.norm
-	cp $(TMPDIR)/DejaVuSans-Bold.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansCondensed-Bold.sfd.norm
-	cp $(TMPDIR)/DejaVuSans-Oblique.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansCondensed-Oblique.sfd.norm
-	cp $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSansCondensed-BoldOblique.sfd.norm
-	cp $(TMPDIR)/DejaVuSerif.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSerifCondensed.sfd.norm
-	cp $(TMPDIR)/DejaVuSerif-Bold.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSerifCondensed-Bold.sfd.norm
-	cp $(TMPDIR)/DejaVuSerif-Italic.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSerifCondensed-Italic.sfd.norm
-	cp $(TMPDIR)/DejaVuSerif-BoldItalic.sfd.norm.narrow.norm $(TMPDIR)/DejaVuSerifCondensed-BoldItalic.sfd.norm

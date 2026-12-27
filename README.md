@@ -1,12 +1,9 @@
-[![Build Status](https://travis-ci.org/dejavu-fonts/dejavu-fonts.svg)](https://travis-ci.org/dejavu-fonts/dejavu-fonts)
+Densus fonts 1.0
+----------------
 
-DejaVu fonts 2.37 (c)2004-2016 DejaVu fonts team
-------------------------------------------------
-
-The DejaVu fonts are a font family based upon
+Densus is a condensed font family based on
+[DejaVu fonts](https://dejavu-fonts.github.io/) 2.37, which are in turn based upon
 [Bitstream Vera](http://gnome.org/fonts/) v1.10.
-Its purpose is to provide a wider range of characters
-while maintaining the original look-and-feel.
 
 See [`status.txt`](./status.txt) for more information.
 
@@ -14,31 +11,23 @@ See [`status.txt`](./status.txt) for more information.
 ### Available fonts
 (Sans = sans serif, Mono = monospaced):
 
-* DejaVu Sans Mono
-* DejaVu Sans Mono Bold
-* DejaVu Sans Mono Bold Oblique
-* DejaVu Sans Mono Oblique
-* DejaVu Sans
-* DejaVu Sans Bold
-* DejaVu Sans Bold Oblique
-* DejaVu Sans Oblique
-* DejaVu Sans ExtraLight             _(experimental)_
-* DejaVu Sans Condensed              _(experimental)_
-* DejaVu Sans Condensed Bold         _(experimental)_
-* DejaVu Sans Condensed Bold Oblique _(experimental)_
-* DejaVu Sans Condensed Oblique      _(experimental)_
-* DejaVu Serif
-* DejaVu Serif Bold
-* DejaVu Serif Bold Italic           _(experimental)_
-* DejaVu Serif Italic                _(experimental)_
-* DejaVu Serif Condensed             _(experimental)_
-* DejaVu Serif Condensed Bold        _(experimental)_
-* DejaVu Serif Condensed Bold Italic _(experimental)_
-* DejaVu Serif Condensed Italic      _(experimental)_
-* DejaVu Math TeX Gyre
+| Font                     | Width compared to DejaVu |
+| ------------------------ | ------------------------ |
+| Densus Sans              | 90%                      |
+| Densus Sans Bold         | 85%                      |
+| Densus Sans Italic      | 90%                      |
+| Densus Sans Bold Italic | 85%                      |
+| Densus Serif             | 95%                      |
+| Densus Serif Bold        | 90%                      |
+| Densus Serif Italic      | 95%                      |
+| Densus Serif Bold Italic | 90%                      |
+| Densus Mono              | 95%                      |
+| Densus Mono Bold         | 95%                      |
+| Densus Mono Italic      | 95%                      |
+| Densus Mono Bold Italic | 95%                      |
 
 ### Variants and subsets
-All fonts are also available as subset forms called **DejaVu LGC**,
+All fonts are also available as subset forms called **Densus LGC**,
 which include only the Latin, Greek and Cyrillic scripts.
 
 For license information, see [`LICENSE`](./LICENSE).
@@ -48,8 +37,6 @@ All authors are credited  in [`AUTHORS`](./AUTHORS).
 Fonts are published in source form as SFD files
 (Spline Font Database from [FontForge](https://fontforge.github.io/))
 and in compiled form as TTF files (TrueType fonts).
-
-For more information, visit [dejavu-fonts.github.io](https://dejavu-fonts.github.io/).
 
 
 Characters from Arev fonts
@@ -65,10 +52,5 @@ __Copyright (c) 2006 by Tavmjong Bah__
     U+213C-U+2140, U+2295-U+2298, U+2308-U+230B, U+26A2-U+26B1, U+2701-U+2704,
     U+2706-U+2709, U+270C-U+274B, U+2758-U+275A, U+2761-U+2775, U+2780-U+2794,
     U+2798-U+27AF, U+27B1-U+27BE, U+FB05-U+FB06
-
-DejaVu Math TeX Gyre
---------------------
-TeX Gyre DJV Math by B. Jackowski, P. Strzelczyk and P. Pianowski
-(on behalf of TeX users groups).
 
 <!-- $Id$ -->
