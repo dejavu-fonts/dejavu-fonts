@@ -288,10 +288,10 @@ condensed: $(NORMSFD)
 	$(NARROW) 90 $(TMPDIR)/DejaVuSans-Bold.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSans-Oblique.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSansMono.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSansMono-Bold.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSansMono-Oblique.sfd.norm
-	$(NARROW) 90 $(TMPDIR)/DejaVuSansMono-BoldOblique.sfd.norm
+	$(NARROW) 95 $(TMPDIR)/DejaVuSansMono.sfd.norm
+	$(NARROW) 95 $(TMPDIR)/DejaVuSansMono-Bold.sfd.norm
+	$(NARROW) 95 $(TMPDIR)/DejaVuSansMono-Oblique.sfd.norm
+	$(NARROW) 95 $(TMPDIR)/DejaVuSansMono-BoldOblique.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSerif.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-Bold.sfd.norm
 	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-Italic.sfd.norm
