@@ -31,9 +31,6 @@ FULLARCHIVE = densus-fonts-ttf-$(ARCHIVEVER)
 SANSARCHIVE = densus-sans-ttf-$(ARCHIVEVER)
 LGCARCHIVE  = densus-lgc-fonts-ttf-$(ARCHIVEVER)
 
-ARCHIVEEXT = .zip .tar.bz2
-SUMEXT     = .zip.md5 .tar.bz2.md5 .tar.bz2.sha512
-
 OLDSTATUS   = $(DOCDIR)/status.txt
 BLOCKS      = $(RESOURCEDIR)/Blocks.txt
 UNICODEDATA = $(RESOURCEDIR)/UnicodeData.txt
@@ -209,33 +206,25 @@ $(DISTDIR)/%.zip: $(TMPDIR)/%
 	install -d $(dir $@)
 	(cd $(TMPDIR); zip -rv $(abspath $@) $(notdir $<))
 
-$(DISTDIR)/%.tar.bz2: $(TMPDIR)/%
+$(DISTDIR)/%.tar.gz: $(TMPDIR)/%
 	@echo "[9] => $@"
 	install -d $(dir $@)
-	(cd $(TMPDIR); tar cjvf $(abspath $@) $(notdir $<))
-
-%.md5: %
-	@echo "[10] => $@"
-	(cd $(dir $<); md5sum -b $(notdir $<) > $(abspath $@))
-
-%.sha512: %
-	@echo "[10] => $@"
-	(cd $(dir $<); sha512sum -b $(notdir $<) > $(abspath $@))
+	(cd $(TMPDIR); tar czvf $(abspath $@) $(notdir $<))
 
 %.sfd.norm: %.sfd
-	@echo "[11] $< => $@"
+	@echo "[10] $< => $@"
 	$(NORMALIZE) $<
 	touch -r $< $@
 
 check : $(NORMSFD)
 	for sfd in $^ ; do \
-	echo "[12] Checking $$sfd" ;\
+	echo "[11] Checking $$sfd" ;\
 	$(PROBLEMS)  $$sfd ;\
 	done
 
 munge: $(NORMSFD)
 	for sfd in $(SFDFILES) ; do \
-	echo "[13] $(TMPDIR)/$$sfd.norm => $(SRCDIR)/$$sfd" ;\
+	echo "[12] $(TMPDIR)/$$sfd.norm => $(SRCDIR)/$$sfd" ;\
 	cp $(TMPDIR)/$$sfd.norm $(SRCDIR)/$$sfd ;\
 	done
 
@@ -257,13 +246,13 @@ status : $(addprefix $(BUILDDIR)/, $(GENDOCFULL))
 
 dist : src-dist full-dist sans-dist lgc-dist
 
-src-dist :  $(addprefix $(DISTDIR)/$(SRCARCHIVE),  $(ARCHIVEEXT) $(SUMEXT))
+src-dist : $(DISTDIR)/$(SRCARCHIVE).tar.gz
 
-full-dist : $(addprefix $(DISTDIR)/$(FULLARCHIVE), $(ARCHIVEEXT) $(SUMEXT))
+full-dist : $(DISTDIR)/$(FULLARCHIVE).zip
 
-sans-dist : $(addprefix $(DISTDIR)/$(SANSARCHIVE), $(ARCHIVEEXT) $(SUMEXT))
+sans-dist : $(DISTDIR)/$(SANSARCHIVE).zip
 
-lgc-dist :  $(addprefix $(DISTDIR)/$(LGCARCHIVE),  $(ARCHIVEEXT) $(SUMEXT))
+lgc-dist : $(DISTDIR)/$(LGCARCHIVE).zip
 
 norm : $(NORMSFD)
 
