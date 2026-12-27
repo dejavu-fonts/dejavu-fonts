@@ -53,6 +53,7 @@ Lookup: 262 0 0 "'mkmk' Mark to Mark" { "'mkmk' Mark to Mark"  } ['mkmk' ('DFLT'
 Lookup: 260 0 0 "'mark' Mark Positioning" { "'mark' Mark Positioning"  } ['mark' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CRT ' 'GAG ' 'ISM ' 'KAZ ' 'KRK ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'TAT ' 'TRK ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Horizontal Kerning" { "'kern' Horizontal Kerning" [307,0,0] } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CRT ' 'GAG ' 'ISM ' 'KAZ ' 'KRK ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'TAT ' 'TRK ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Small letters around T and Y"  {"'kern' Small letters around T and Y after"  "'kern' Small letters around T and Y before"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CRT ' 'GAG ' 'ISM ' 'KAZ ' 'KRK ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'TAT ' 'TRK ' 'dflt' > ) ]
+Lookup: 258 0 0 "'kern' Characters after letters with a mark on the right"  {"'kern' Characters after letters with a mark on the right"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CRT ' 'GAG ' 'ISM ' 'KAZ ' 'KRK ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'TAT ' 'TRK ' 'dflt' > ) ]
 MarkAttachClasses: 1
 DEI: 91125
 KernClass2: 40 53 "'kern' Horizontal Kerning"
@@ -336,6 +337,55 @@ KernClass2: 76 3 "'kern' Small letters around T and Y before"
  29 T Tcommaaccent Tcaron uni021A
  37 Y Yacute Ycircumflex Ydieresis Ygrave
  0 {} 0 {} 0 {} 0 {} -40 {} -85 {} 0 {} -20 {} -80 {} 0 {} -50 {} -115 {} 0 {} 175 {} 215 {} 0 {} -35 {} -85 {} 0 {} -35 {} -80 {} 0 {} -60 {} -115 {} 0 {} -30 {} -80 {} 0 {} 0 {} -15 {} 0 {} -25 {} -75 {} 0 {} -20 {} -70 {} 0 {} 0 {} -55 {} 0 {} 0 {} -65 {} 0 {} 0 {} -40 {} 0 {} 0 {} -30 {} 0 {} -25 {} -55 {} 0 {} -20 {} -55 {} 0 {} -15 {} -40 {} 0 {} -20 {} -45 {} 0 {} -55 {} -115 {} 0 {} -20 {} -75 {} 0 {} -45 {} -105 {} 0 {} -20 {} -60 {} 0 {} 0 {} -50 {} 0 {} 20 {} 60 {} 0 {} 110 {} 85 {} 0 {} 105 {} 145 {} 0 {} -55 {} -105 {} 0 {} -25 {} -60 {} 0 {} -10 {} -50 {} 0 {} 0 {} -20 {} 0 {} -10 {} -55 {} 0 {} -20 {} -50 {} 0 {} 0 {} -35 {} 0 {} 0 {} -25 {} 0 {} -10 {} -40 {} 0 {} -45 {} -110 {} 0 {} -15 {} -50 {} 0 {} -30 {} -70 {} 0 {} -30 {} -75 {} 0 {} 65 {} 105 {} 0 {} 0 {} 40 {} 0 {} 60 {} 100 {} 0 {} -15 {} -60 {} 0 {} 65 {} 40 {} 0 {} -15 {} -55 {} 0 {} -15 {} -45 {} 0 {} 0 {} -10 {} 0 {} 0 {} -45 {} 0 {} -10 {} -60 {} 0 {} 75 {} 0 {} 0 {} 35 {} 75 {} 0 {} -10 {} -35 {} 0 {} -55 {} -110 {} 0 {} -60 {} -110 {} 0 {} 75 {} 115 {} 0 {} -25 {} -65 {} 0 {} -50 {} -110 {} 0 {} -15 {} -65 {} 0 {} 40 {} 5 {} 0 {} 60 {} 75 {} 0 {} 15 {} 50 {} 0 {} -35 {} -75 {} 0 {} -45 {} -85 {} 0 {} -30 {} -65 {} 0 {} -60 {} -125 {} 0 {} -20 {} -65 {} 0 {} 90 {} 130 {} 0 {} 0 {} 30 {} 0 {} -10 {} -45 {} 0 {} 0 {} 25 {} 0 {} 0 {} -60 {} 0 {} -10 {} -30 {} 0 {} 5 {} 45 {} 0 {} 0 {} 5 {}
+KernClass2: 6 43 "'kern' Characters after letters with a mark on the right"
+ 6 dcaron
+ 6 lcaron
+ 6 tcaron
+ 6 Lcaron
+ 4 ldot
+ 28 quotedbl quotesingle uni01AE
+ 7 percent
+ 57 parenright bracketright brokenbar Iogonek uni0191 uni01F7
+ 152 asterisk k l itilde kcommaaccent lacute lcommaaccent lcaron ldot uni019A uni01C9 uni01E9 uni1E31 uni1E33 uni1E35 uni1E37 uni1E39 uni1E3B uni1E3D uni1EFB
+ 37 two seven bracketleft uni018B uni01BB
+ 67 three i currency ij uni01C0 uni01C1 uni01C3 uni0215 uni1E2D uni1ECB
+ 16 five eth uni0205
+ 37 greater grave section uni020D uni0222
+ 23 question degree uni0224
+ 235 A Agrave Aacute Acircumflex Atilde Adieresis Amacron Abreve Aogonek uni01CD uni01DE uni01E0 uni0200 uni0202 uni0226 uni023A uni0245 uni1E00 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6
+ 846 B D E F H I K L P R Egrave Eacute Ecircumflex Edieresis Igrave Iacute Icircumflex Idieresis Thorn Dcaron Emacron Ebreve Edotaccent Eogonek Ecaron Hcircumflex Hbar Itilde Imacron Ibreve Idotaccent IJ Kcommaaccent Lacute Lcommaaccent Lcaron Ldot Racute Rcommaaccent Rcaron uni0182 uni0196 uni0197 uni0198 uni01B2 uni01BC uni01C4 uni01C5 uni01C7 uni01C8 uni01CF uni01E8 uni01F1 uni01F2 uni01F6 uni0204 uni0206 uni0208 uni020A uni0210 uni0212 uni021E uni0228 uni023D uni0243 uni0246 uni024C uni1E02 uni1E04 uni1E06 uni1E0A uni1E0C uni1E0E uni1E10 uni1E12 uni1E14 uni1E16 uni1E18 uni1E1A uni1E1C uni1E1E uni1E22 uni1E24 uni1E26 uni1E28 uni1E2A uni1E2C uni1E2E uni1E30 uni1E32 uni1E34 uni1E36 uni1E38 uni1E3A uni1E3C uni1E54 uni1E56 uni1E58 uni1E5A uni1E5C uni1E5E uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC2 uni1EC4 uni1EC6 uni1EC8 uni1ECA uni1EFA
+ 69 J icircumflex Jcircumflex napostrophe uni0185 uni019D uni01A6 uni0248
+ 333 M N U Ntilde Ugrave Uacute Ucircumflex Udieresis Nacute Ncommaaccent Ncaron Utilde Umacron Ubreve Uring Uhungarumlaut Uogonek uni01CA uni01CB uni01D3 uni01D5 uni01D7 uni01D9 uni01DB uni01F8 uni0214 uni0216 uni0241 uni0244 uni1E3E uni1E40 uni1E42 uni1E44 uni1E46 uni1E48 uni1E4A uni1E72 uni1E74 uni1E76 uni1E78 uni1E7A uni1EE4 uni1EE6
+ 76 T backslash Tcommaaccent Tcaron Tbar uni021A uni1E6A uni1E6C uni1E6E uni1E70
+ 111 V Y Yacute Ycircumflex Ydieresis uni01B3 uni0232 uni024E uni1E7C uni1E7E uni1E8E Ygrave uni1EF4 uni1EF6 uni1EF8
+ 53 W Wcircumflex Wgrave Wacute Wdieresis uni1E86 uni1E88
+ 17 X uni1E8A uni1E8C
+ 131 Z onesuperior onequarter onehalf Eth Dcroat Lslash Zacute Zdotaccent Zcaron uni0189 uni018E uni01B5 uni01F0 uni1E90 uni1E92 uni1E94
+ 56 b lslash uni0180 uni0183 uni0194 uni1E03 uni1E05 uni1E07
+ 102 h twosuperior hcircumflex hbar uni0195 uni021F uni0234 uni1E23 uni1E25 uni1E27 uni1E29 uni1E2B uni1E96
+ 11 bar uni2016
+ 3 yen
+ 28 dieresis Eng uni0186 uni0220
+ 60 ordfeminine uni01B8 uni0201 uni0211 quoteright quotedblright
+ 61 macron uni018C uni021C uni0223 uni1E67 quoteleft quotedblleft
+ 63 threesuperior threequarters thorn uni1E2F quotereversed uni201F
+ 52 ordmasculine uni019B uni01AC uni01B1 uni01B7 uni01EE
+ 16 Aring Aringacute
+ 18 AE uni01E2 AEacute
+ 6 igrave
+ 17 idieresis uni019C
+ 7 imacron
+ 6 ibreve
+ 35 jcircumflex uni01A9 uni01D0 uni020B
+ 23 uni0181 uni018A uni01A4
+ 7 uni01AA
+ 45 Uhorn uni1EE8 uni1EEA uni1EEC uni1EEE uni1EF0
+ 7 uni01C2
+ 7 uni0209
+ 7 uni023E
+ 7 uni1E9D
+ 9 daggerdbl
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 200 {} 60 {} 110 {} 230 {} 90 {} 50 {} 30 {} 20 {} 100 {} 0 {} 150 {} 120 {} 160 {} 240 {} 280 {} 250 {} 240 {} 140 {} 220 {} 210 {} 170 {} 270 {} 10 {} 70 {} 40 {} 190 {} 130 {} 0 {} 0 {} 200 {} 190 {} 290 {} 230 {} 180 {} 400 {} 380 {} 170 {} 0 {} 340 {} 240 {} 80 {} 0 {} 0 {} 40 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 120 {} 90 {} 80 {} 0 {} 60 {} 50 {} 10 {} 110 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 40 {} 20 {} 120 {} 70 {} 20 {} 240 {} 210 {} 0 {} 0 {} 180 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 10 {} 50 {} 20 {} 50 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 110 {} 100 {} 40 {} 0 {} 60 {} 30 {} 0 {} 220 {} 150 {} 0 {} 20 {} 190 {} 60 {} 0 {} 10 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
 ChainSub2: class "'ccmp' Contextual Chaining Substitution" 4 4 4 2
   Class: 67 i j iogonek uni0268 uni029D uni03F3 uni0456 uni0458 uni1E2D uni1ECB
   Class: 259 gravecomb acutecomb uni0302 tildecomb uni0304 uni0305 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni033D uni033E uni033F uni0343 uni1DC4 uni1DC5 uni1DC6 uni1DC7 uni1DC8 uni1DC9
