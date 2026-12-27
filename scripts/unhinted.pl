@@ -21,13 +21,11 @@ sub parse_sfd_file($$$) {
   my $hinted = 0;
   my $total = 0;
   my $unhinted = 0;
-  my $experimental = 0;
   my @unhinted = ();
   my $contours = 0;
   while (<SFD>) {
     if (/^FullName:\s+\S+\s+(.*?)\s*$/) {
       $typeface = $1;
-      $experimental = ($typeface =~ /Condensed|(Serif.*Oblique)/);
     } elsif (/^StartChar:\s*(\S+)\s*$/) {
       $curchar = $1;
       $hex_enc = '';
@@ -51,7 +49,6 @@ sub parse_sfd_file($$$) {
        }
     }
   }
-  print "[experimental] " if ($experimental);
   printf "%.0d%% (%d/%d)", $unhinted / $total * 100, $unhinted, $total;
   print "\n";
   print '   ', join (', ', @unhinted), "\n" if ($verbose);

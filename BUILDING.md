@@ -59,7 +59,7 @@ $ make  full-ttf
 To generate each font with only a specific subset of glyphs:
 ~~~console
 $ make  lgc-ttf    # LGC (Latin-Greek-Cyrillic) subset
-$ make  sans-ttf   # Generate DejaVuSans only (no serif fonts)
+$ make  sans-ttf   # Generate DensusSans only (no serif fonts)
 ~~~
 
 

@@ -1,3 +1,3 @@
-See http://dejavu-fonts.github.io/Bugs.html
+See https://github.com/dumol/densus/issues
 
 <!-- $Id$ -->
