@@ -17,8 +17,17 @@ for tofile in *Condensed*.sfd; do
 	
 	echo "Merging: $fromfile"
 	
+	# keep these scales in sync with the condensed target in Makefile
+	case $tofile in
+		*Mono*) scale=95 ;;
+		*Sans*Bold*) scale=85 ;;
+		*Sans*) scale=90 ;;
+		*Serif*Bold*) scale=90 ;;
+		*Serif*) scale=95 ;;
+	esac
+	
 	# making new narrow font
-	./narrow.pe 95 $fromfile
+	./narrow.pe $scale $fromfile
 	
 	# normalizing the new narrow font
 	./sfdnormalize.pl $fromfile.narrow

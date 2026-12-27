@@ -5,7 +5,10 @@
 # usage: fontforge -script narrowmerge.pe scale sfd glyph_codes*
 #   created file has suffix .narrow
 
-# DejaVu Condensed have scale 95
+# DejaVu Condensed scales:
+#   Sans: 90, bold faces 85
+#   Serif: 95, bold faces 90
+#   Sans Mono: 95 for all faces
 
 if ($version < "20050209")
   Error("Your version of FontForge transforms glyphs w/o content");

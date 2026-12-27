@@ -284,18 +284,18 @@ clean :
 	$(RM) -r $(TMPDIR) $(BUILDDIR) $(DISTDIR)
 
 condensed: $(NORMSFD)
-	$(NARROW) 95 $(TMPDIR)/DejaVuSans.sfd.norm
-	$(NARROW) 95 $(TMPDIR)/DejaVuSans-Bold.sfd.norm
-	$(NARROW) 95 $(TMPDIR)/DejaVuSans-Oblique.sfd.norm
-	$(NARROW) 95 $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm
+	$(NARROW) 90 $(TMPDIR)/DejaVuSans.sfd.norm
+	$(NARROW) 85 $(TMPDIR)/DejaVuSans-Bold.sfd.norm
+	$(NARROW) 90 $(TMPDIR)/DejaVuSans-Oblique.sfd.norm
+	$(NARROW) 85 $(TMPDIR)/DejaVuSans-BoldOblique.sfd.norm
 	$(NARROW) 95 $(TMPDIR)/DejaVuSansMono.sfd.norm
 	$(NARROW) 95 $(TMPDIR)/DejaVuSansMono-Bold.sfd.norm
 	$(NARROW) 95 $(TMPDIR)/DejaVuSansMono-Oblique.sfd.norm
 	$(NARROW) 95 $(TMPDIR)/DejaVuSansMono-BoldOblique.sfd.norm
 	$(NARROW) 95 $(TMPDIR)/DejaVuSerif.sfd.norm
-	$(NARROW) 95 $(TMPDIR)/DejaVuSerif-Bold.sfd.norm
+	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-Bold.sfd.norm
 	$(NARROW) 95 $(TMPDIR)/DejaVuSerif-Italic.sfd.norm
-	$(NARROW) 95 $(TMPDIR)/DejaVuSerif-BoldItalic.sfd.norm
+	$(NARROW) 90 $(TMPDIR)/DejaVuSerif-BoldItalic.sfd.norm
 	$(NORMALIZE) $(TMPDIR)/DejaVuSans.sfd.norm.narrow
 	$(NORMALIZE) $(TMPDIR)/DejaVuSans-Bold.sfd.norm.narrow
 	$(NORMALIZE) $(TMPDIR)/DejaVuSans-Oblique.sfd.norm.narrow
