@@ -9,8 +9,8 @@
 
 # font generation flags:
 #      8 => do not include TT instructions
-#           - this one is important because the outlines were narrowed after
-#             they were instructed, so the instructions do not fit them
+#           - this one is important because glyphs copied from DejaVu may have
+#             instructions, which do not fit the narrowed outlines
 #   0x20 => generate a 'PfEd' table and store glyph comments
 #   0x40 => generate a 'PfEd' table and store glyph colors
 #   0x800 => generate old fashioned kern tables.

@@ -11,8 +11,8 @@ required_version = "20080330"
 
 # font generation flags:
 #   omit-instructions => do not include TT instructions
-#   - this one is important because the outlines were narrowed after they were
-#     instructed, so the instructions do not fit them
+#   - this one is important because glyphs copied from DejaVu may have
+#     instructions, which do not fit the narrowed outlines
 #   opentype          => include OpenType tables
 #   glyph-comments    => generate a 'PfEd' table and store glyph comments
 #   glyph-colors      => generate a 'PfEd' table and store glyph colors
