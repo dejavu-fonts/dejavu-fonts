@@ -10,7 +10,7 @@ where horizontal space is at a premium.
 
 <p align="center">
   <img src="images/phone.png" width="396"
-       alt="A web page with text and terminal commands on a Linux phone running Phosh, set in Densus Sans and Densus Mono">
+       alt="A web page with text and terminal commands on a Linux phone running Phosh, set in Densus Sans, Serif and Mono">
 </p>
 
 See [`status.txt`](./status.txt) for more information.
