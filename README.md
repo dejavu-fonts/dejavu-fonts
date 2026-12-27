@@ -1,9 +1,17 @@
 Densus fonts 1.2
 ----------------
 
-Densus is a condensed font family based on
+Densus is a font family based on
 [DejaVu fonts](https://dejavu-fonts.github.io/) 2.37, which are in turn based upon
 [Bitstream Vera](http://gnome.org/fonts/) v1.10.
+
+It is geared towards vertically oriented screens, such as those of mobile phones,
+where horizontal space is at a premium.
+
+<p align="center">
+  <img src="images/phone.png" width="396"
+       alt="A web page with text and terminal commands on a Linux phone running Phosh, set in Densus Sans and Densus Mono">
+</p>
 
 See [`status.txt`](./status.txt) for more information.
 
