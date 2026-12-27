@@ -29,20 +29,14 @@ To build these fonts, you will need:
   See FontForge's [installation docs][3] for more info.
 
 
-* [Perl][4], with the [`Font::TTF`][5] and [`IO::String`][6] modules
-  installed:
-
-  ~~~shell
-  cpan Font::TTF IO::String
-  ~~~
-
-  Debian users can install this with the `libfont-ttf-perl` package.
-
-  macOS users may need to install as root if they encounter
-  permission problems.
+* [ttfautohint][4], installable through the `ttfautohint` package on Debian,
+  Fedora and Homebrew. It makes the text sharper on screen.
 
 
-* GNU-compatible [Make][7], installable through Debian package `make`.
+* [Perl][5].
+
+
+* GNU-compatible [Make][6], installable through Debian package `make`.
 
   macOS users who have installed XCode's CLI utils should already
   have `make` available.
@@ -50,16 +44,9 @@ To build these fonts, you will need:
 
 ### Generating TrueType files
 
-To generate each font without subsetting:
-
 ~~~console
-$ make  full-ttf
-~~~
-
-To generate each font with only a specific subset of glyphs:
-~~~console
-$ make  lgc-ttf    # LGC (Latin-Greek-Cyrillic) subset
-$ make  sans-ttf   # Generate DensusSans only (no serif fonts)
+$ make  full-ttf   # Generate all fonts
+$ make  sans-ttf   # Generate DensusSans only
 ~~~
 
 
@@ -77,7 +64,7 @@ To generate each TTF file from its source data:
    ~~~~
 
 2. Checkout the current fc-lang orthographies from the
-   [`fontconfig`][8] repository:
+   [`fontconfig`][7] repository:
 
    ~~~shell
    git clone \
@@ -100,15 +87,15 @@ To generate each TTF file from its source data:
 
 ### Automatic builds
 
-GitHub Actions builds all packages for every pull request and every push to
-`master`. They can be downloaded from the workflow run as `densus-fonts`.
+GitHub Actions builds the font package for every pull request and every push to
+`master`. It can be downloaded from the workflow run as `densus-fonts`.
 
 To make a release:
 
 1. Set the new version in the [`Makefile`](./Makefile) (`VERSION`) and in
    [`README.md`](./README.md), and list its changes at the top of
    [`NEWS`](./NEWS), under a line such as `Densus 1.1`.
-2. Once this is on `master`, a draft release with all packages shows up on the
+2. Once this is on `master`, a draft release with the package shows up on the
    GitHub releases page. Its notes come from `NEWS`. Every later push to
    `master` updates the draft, so change `NEWS` instead of editing the notes.
 3. Publish the draft. This also creates the tag, such as `v1.1`.
@@ -119,8 +106,7 @@ Pushes to `master` don't change a version that is already published.
 [1]: https://fontforge.github.io/en-US/
 [2]: https://brew.sh/
 [3]: http://designwithfontforge.com/en-US/Installing_Fontforge.html
-[4]: https://www.perl.org/
-[5]: https://metacpan.org/release/Font-TTF/
-[6]: https://metacpan.org/pod/IO::String
-[7]: http://www.gnu.org/software/make/manual/make.html
-[8]: https://wiki.freedesktop.org/www/Software/fontconfig/
+[4]: https://freetype.org/ttfautohint/
+[5]: https://www.perl.org/
+[6]: http://www.gnu.org/software/make/manual/make.html
+[7]: https://wiki.freedesktop.org/www/Software/fontconfig/

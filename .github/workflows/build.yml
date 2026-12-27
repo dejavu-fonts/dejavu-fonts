@@ -27,7 +27,7 @@ jobs:
           sudo sed -i 's/^Types: deb$/Types: deb deb-src/' /etc/apt/sources.list.d/ubuntu.sources
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            fontforge-nox libfont-ttf-perl libio-string-perl unicode-data zip
+            fontforge-nox ttfautohint unicode-data zip
 
       - name: Get Unicode and language data
         run: |
@@ -46,7 +46,6 @@ jobs:
           for sfd in src/*.sfd; do
             name=$(basename "$sfd" .sfd)
             test -s "build/$name.ttf"
-            test -s "build/${name/Densus/DensusLGC}.ttf"
           done
 
       - uses: actions/upload-artifact@v7
