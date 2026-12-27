@@ -68,6 +68,14 @@ def kerning_problems(font):
                 if gap(*pair) < 20:
                     yield "%s and %s are too close" % pair
 
+    # The caron of these letters looks like an apostrophe on their right.
+    for letter in "dcaron", "lcaron", "tcaron":
+        for glyph in font.glyphs():
+            if (0x20 < glyph.unicode < 0x180 and glyph.unicode != 0xAD
+                    and slices(letter).keys() & slices(glyph.glyphname).keys()
+                    and gap(letter, glyph.glyphname) < 20):
+                yield "%s and %s are too close" % (letter, glyph.glyphname)
+
 def problems(path, version):
     font = fontforge.open(path)
     names = {key: value for lang, key, value in font.sfnt_names
