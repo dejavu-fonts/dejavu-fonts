@@ -1,4 +1,4 @@
-.PHONY: all check munge full ttf full-ttf sans-ttf status dist full-dist norm check-harder pre-patch clean
+.PHONY: all check test munge full ttf full-ttf sans-ttf status dist full-dist norm check-harder pre-patch clean
 
 # Release version
 VERSION = 1.1
@@ -122,6 +122,9 @@ check : $(NORMSFD)
 	echo "[9] Checking $$sfd" ;\
 	$(PROBLEMS)  $$sfd ;\
 	done
+
+test : $(FULLTTF)
+	fontforge -lang=py -script $(SCRIPTSDIR)/check-ttf.py $(VERSION) $^
 
 munge: $(NORMSFD)
 	for sfd in $(SFDFILES) ; do \

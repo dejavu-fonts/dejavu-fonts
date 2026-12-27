@@ -47,6 +47,7 @@ To build these fonts, you will need:
 ~~~console
 $ make  full-ttf   # Generate all fonts
 $ make  sans-ttf   # Generate DensusSans only
+$ make  test       # Generate all fonts and check names, hinting and Mono's width
 ~~~
 
 
