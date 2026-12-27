@@ -1,5 +1,5 @@
-Densus fonts
-------------
+Densus fonts 1.0
+----------------
 
 Densus is a condensed font family based on
 [DejaVu fonts](https://dejavu-fonts.github.io/) 2.37, which are in turn based upon
