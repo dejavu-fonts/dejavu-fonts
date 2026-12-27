@@ -29,20 +29,14 @@ To build these fonts, you will need:
   See FontForge's [installation docs][3] for more info.
 
 
-* [Perl][4], with the [`Font::TTF`][5] and [`IO::String`][6] modules
-  installed:
-
-  ~~~shell
-  cpan Font::TTF IO::String
-  ~~~
-
-  Debian users can install this with the `libfont-ttf-perl` package.
-
-  macOS users may need to install as root if they encounter
-  permission problems.
+* [ttfautohint][4], installable through the `ttfautohint` package on Debian,
+  Fedora and Homebrew. It makes the text sharper on screen.
 
 
-* GNU-compatible [Make][7], installable through Debian package `make`.
+* [Perl][5].
+
+
+* GNU-compatible [Make][6], installable through Debian package `make`.
 
   macOS users who have installed XCode's CLI utils should already
   have `make` available.
@@ -77,7 +71,7 @@ To generate each TTF file from its source data:
    ~~~~
 
 2. Checkout the current fc-lang orthographies from the
-   [`fontconfig`][8] repository:
+   [`fontconfig`][7] repository:
 
    ~~~shell
    git clone \
@@ -119,8 +113,7 @@ Pushes to `master` don't change a version that is already published.
 [1]: https://fontforge.github.io/en-US/
 [2]: https://brew.sh/
 [3]: http://designwithfontforge.com/en-US/Installing_Fontforge.html
-[4]: https://www.perl.org/
-[5]: https://metacpan.org/release/Font-TTF/
-[6]: https://metacpan.org/pod/IO::String
-[7]: http://www.gnu.org/software/make/manual/make.html
-[8]: https://wiki.freedesktop.org/www/Software/fontconfig/
+[4]: https://freetype.org/ttfautohint/
+[5]: https://www.perl.org/
+[6]: http://www.gnu.org/software/make/manual/make.html
+[7]: https://wiki.freedesktop.org/www/Software/fontconfig/

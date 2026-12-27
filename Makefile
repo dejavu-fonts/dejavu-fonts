@@ -35,13 +35,17 @@ UNICODEDATA = $(RESOURCEDIR)/UnicodeData.txt
 FC-LANG     = $(RESOURCEDIR)/fc-lang
 
 GENERATE    = $(SCRIPTSDIR)/generate.pe
-TTPOSTPROC  = $(SCRIPTSDIR)/ttpostproc.pl
 LGC         = $(SCRIPTSDIR)/lgc.pe
 UNICOVER    = $(SCRIPTSDIR)/unicover.pl
 LANGCOVER   = $(SCRIPTSDIR)/langcover.pl
 STATUS	    = $(SCRIPTSDIR)/status.pl
 PROBLEMS    = $(SCRIPTSDIR)/problems.pl
 NORMALIZE   = $(SCRIPTSDIR)/sfdnormalize.pl
+
+# Symbols are not hinted, so that box drawing characters still join. Letters keep
+# their height and stroke thickness, as with FreeType's own light hinting.
+TTFAUTOHINT = ttfautohint --no-info --fallback-scaling --increase-x-height=0 \
+	--stem-width-mode=nsn
 
 SRC      := $(wildcard $(SRCDIR)/*.sfd)
 SFDFILES := $(patsubst $(SRCDIR)/%, %, $(SRC))
@@ -81,9 +85,8 @@ $(BUILDDIR)/%.ttf: $(TMPDIR)/%.sfd
 	@echo "[3] $< => $@"
 	install -d $(dir $@)
 	$(GENERATE) $<
-	mv $<.ttf $@
-	$(TTPOSTPROC) $@
-	$(RM) $@~
+	$(TTFAUTOHINT) $<.ttf $@
+	$(RM) $<.ttf
 	touch -r $< $@
 
 $(BUILDDIR)/status.txt: $(FULLSFD)
