@@ -1,7 +1,7 @@
 .PHONY: all check munge full ttf full-ttf sans-ttf status dist full-dist norm check-harder pre-patch clean
 
 # Release version
-VERSION = 1.0
+VERSION = 1.1
 # Snapshot version
 SNAPSHOT =
 # Initial source directory, assumed read-only

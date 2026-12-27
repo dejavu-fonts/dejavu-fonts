@@ -1,3 +1,15 @@
+Densus 1.1
+
+* Hinted all fonts with ttfautohint, for sharper text on screen. This replaces
+  the leftovers of DejaVu's hinting, which had no effect.
+* Scaled kerning to the width of each face. It was still DejaVu's, which put the
+  letters of pairs such as AV and LT too close together, mostly in Sans Bold.
+* Loosened T before small letters, as in YouTube.
+* Scaled math spacing in Sans and Serif to their widths.
+* Mono: fixed text that moved left after a few combining accents.
+* Sans: fixed the position of accents above the alternate form of y.
+* Removed the Densus LGC fonts, since they were not much smaller.
+
 Densus 1.0, based on DejaVu fonts 2.37
 
 * Renamed the condensed typefaces to Densus Sans and Densus Serif. Their width

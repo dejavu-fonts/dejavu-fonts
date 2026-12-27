@@ -1,4 +1,4 @@
-Densus fonts 1.0
+Densus fonts 1.1
 ----------------
 
 Densus is a condensed font family based on
