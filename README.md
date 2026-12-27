@@ -17,22 +17,8 @@ See [`status.txt`](./status.txt) for more information.
 
 
 ### Available fonts
-(Sans = sans serif, Mono = monospaced):
-
-| Font                     | Width compared to DejaVu |
-| ------------------------ | ------------------------ |
-| Densus Sans              | 90%                      |
-| Densus Sans Bold         | 85%                      |
-| Densus Sans Italic      | 90%                      |
-| Densus Sans Bold Italic | 85%                      |
-| Densus Serif             | 95%                      |
-| Densus Serif Bold        | 90%                      |
-| Densus Serif Italic      | 95%                      |
-| Densus Serif Bold Italic | 90%                      |
-| Densus Mono              | 95%                      |
-| Densus Mono Bold         | 95%                      |
-| Densus Mono Italic      | 95%                      |
-| Densus Mono Bold Italic | 95%                      |
+Densus Sans, Densus Serif and Densus Mono (monospaced), each in Regular, Bold,
+Italic and Bold Italic.
 
 For license information, see [`LICENSE`](./LICENSE).
 Latest changes are described in [`NEWS`](./NEWS).
