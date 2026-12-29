@@ -2,54 +2,81 @@
 # Checks the built TTF files for mistakes that don't break the build.
 # usage:
 #   fontforge -lang=py -script check-ttf.py VERSION *.ttf
-import fontforge, os, re, sys, unicodedata
+import bisect, fontforge, math, os, re, struct, sys, unicodedata
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(sys.argv[0])))
+from kerning import read_kerning
 
-def read_kerning(font):
-    """Returns a function that gives the kerning between two glyphs."""
-    lookups = []
-    for lookup in font.gpos_lookups:
-        kind, flags, features = font.getLookupInfo(lookup)
-        if kind == "gpos_pair" and "kern" in [feature[0] for feature in features]:
-            lookups.append([])
-            for subtable in font.getLookupSubtables(lookup):
-                firsts, seconds, offsets = font.getKerningClass(subtable)
-                lookups[-1].append((
-                    {name: i for i, names in enumerate(firsts) for name in names or ()},
-                    {name: i for i, names in enumerate(seconds) for name in names or ()},
-                    offsets, len(seconds)))
+# Common punctuation that isn't in ASCII, without dashes
+PUNCTUATION = {ord(sign) for sign in "«»‘’‚‛“”„‟†‡…‰′″‹›€"}
 
-    def kerning(first, second):
-        total = 0
-        for subtables in lookups:
-            for firsts, seconds, offsets, columns in subtables:
-                if first in firsts:
-                    # Only the first subtable that has the glyph counts.
-                    total += offsets[firsts[first] * columns + seconds.get(second, 0)]
-                    break
-        return total
-    return kerning
+def old_kerning(path):
+    """Reads the pairs of the old-style kern table, by glyph number."""
+    with open(path, "rb") as file:
+        data = file.read()
+    for i in range(struct.unpack_from(">H", data, 4)[0]):
+        tag, _, start, _ = struct.unpack_from(">4sLLL", data, 12 + 16 * i)
+        if tag == b"kern":
+            count = struct.unpack_from(">H", data, start + 10)[0]
+            pairs = struct.iter_unpack(">HHh", data[start + 18:start + 18 + 6 * count])
+            return {pair[:2]: pair[2] for pair in pairs}
+    return {}
 
-def kerning_problems(font):
-    """Checks T and Y next to small letters."""
-    kerning = read_kerning(font)
+def scripts(font):
+    """Lists the letters of each script, and what can be next to them."""
+    letters, others = {}, []
+    for glyph in font.glyphs():
+        category = unicodedata.category(chr(max(glyph.unicode, 0)))
+        if 0x20 < glyph.unicode < 0x7F and not chr(glyph.unicode).isalpha():
+            if glyph.unicode != 0x5F:
+                others.append(glyph.glyphname)
+        elif glyph.unicode in PUNCTUATION:
+            others.append(glyph.glyphname)
+        # Arabic, N'Ko and Ogham letters are joined, and so is Lao am.
+        # Math letters are spaced by the MATH table.
+        elif (glyph.unicode > 0 and category[0] in "LN" and glyph.unicode != 0xEB3
+                and glyph.script not in ("DFLT", "arab", "nko ", "ogam", "math")):
+            letters.setdefault(glyph.script, []).append(glyph.glyphname)
+    for script, names in letters.items():
+        # Numbers in Hebrew are written in the other direction, on their own.
+        yield names, [name for name in others if script != "hebr"
+                      or unicodedata.bidirectional(chr(font[name].unicode)) == "ON"]
+
+def kerning_problems(font, path):
+    """Checks pairs that are easy to get wrong."""
+    pairs = read_kerning(font)
+    kerning = lambda first, second: pairs.get((first, second), 0)
+
+    # Old apps only read the kern table, which has the common pairs.
+    ids = {glyph.glyphname: glyph.originalgid for glyph in font.glyphs()}
+    old = old_kerning(path)
+    new = {(ids[first], ids[second]): offset for (first, second), offset in pairs.items()}
+    firsts = {first for first, _ in old}
+    kerned = {glyph.script for glyph in font.glyphs() if glyph.originalgid in firsts}
+    if not old.items() <= new.items() or not {"latn", "grek", "cyrl"} <= kerned:
+        yield "the kern table doesn't match the GPOS table"
+
     font.selection.all()
     font.unlinkReferences()
+    slant = math.tan(math.radians(font.italicangle))
     bounds = {}
 
     def slices(name):
-        # Left and right edges of a glyph, in slices of 20 units
+        # Left and right edges of a glyph every 10 units, without the slant
         if name not in bounds:
             _, bottom, _, top = font[name].boundingBox()
-            edges = {y: font[name].foreground.xBoundsAtY(y, y + 20)
-                     for y in range(int(bottom) // 20 * 20, int(top) + 1, 20)}
-            bounds[name] = {y: edge for y, edge in edges.items() if edge}
+            edges = {y: font[name].foreground.xBoundsAtY(y)
+                     for y in range(int(bottom) // 10 * 10, int(top) + 1, 10)}
+            bounds[name] = {y: (edge[0] + y * slant, edge[1] + y * slant)
+                            for y, edge in edges.items() if edge}
         return bounds[name]
 
     def gap(first, second):
-        # The smallest distance at the same height, which slanting doesn't change
+        # The smallest distance at the same height
         left, right = slices(first), slices(second)
         return (font[first].width + kerning(first, second)
-                + min(right[y][0] - left[y][1] for y in left.keys() & right.keys()))
+                + min((right[y][0] - left[y][1] for y in left.keys() & right.keys()),
+                      default=math.inf))
 
     # Tall letters, such as d, aren't kerned with T and Y.
     accented = []
@@ -68,6 +95,10 @@ def kerning_problems(font):
                 if gap(*pair) < 20:
                     yield "%s and %s are too close" % pair
 
+    # To and Tu looked loose when T was further from o, compared to oo.
+    if gap("T", "o") > gap("o", "o") * (2.4 if "Serif" in path else 2):
+        yield "T is too far from o"
+
     # The caron of these letters looks like an apostrophe on their right.
     for letter in "dcaron", "lcaron", "tcaron", "Lcaron":
         for glyph in font.glyphs():
@@ -79,6 +110,24 @@ def kerning_problems(font):
     # Catalan always has another l after this one.
     if gap("ldot", "l") < 20:
         yield "ldot and l are too close"
+
+    # No other characters may touch. Most are too far apart to need a closer look.
+    touching = set()
+    for letters, others in scripts(font):
+        names = [name for name in letters + others if slices(name)]
+        left = {name: min(edge[0] for edge in slices(name).values()) for name in names}
+        right = {name: font[name].width - max(edge[1] for edge in slices(name).values())
+                 for name in names}
+        by_left = sorted(names, key=left.get)
+        lefts = [left[name] for name in by_left]
+        near = {(first, second) for first in names
+                for second in by_left[:bisect.bisect_right(lefts, -right[first])]}
+        near.update(pair for pair, offset in pairs.items()
+                    if offset < 0 and pair[0] in right and pair[1] in left)
+        touching.update(pair for pair in near if gap(*pair) <= 0)
+    if touching:
+        yield "%d pairs touch, such as %s" % (len(touching), ", ".join(
+            "%s and %s" % pair for pair in sorted(touching, key=lambda pair: gap(*pair))[:5]))
 
 def problems(path, version):
     font = fontforge.open(path)
@@ -105,7 +154,7 @@ def problems(path, version):
         if len(widths) != 1:
             yield "characters have different widths: %s" % sorted(widths)
     else:
-        yield from kerning_problems(font)
+        yield from kerning_problems(font, path)
 
     font.close()
 
