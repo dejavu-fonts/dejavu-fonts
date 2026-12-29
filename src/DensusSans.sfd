@@ -96,6 +96,8 @@ Lookup: 258 0 0 "'kern' Horizontal Kerning in Latin lookup 16"  {"'kern' Horizon
 Lookup: 258 0 0 "'kern' Small letters around T and Y"  {"'kern' Small letters around T and Y after"  "'kern' Small letters around T and Y before"  } ['kern' ('latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Characters after letters with a mark on the right"  {"'kern' Characters after letters with a mark on the right"  } ['kern' ('latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Characters that touch"  {"'kern' Characters that touch in Latin"  "'kern' Characters that touch in Greek"  "'kern' Characters that touch in Cyrillic"  } ['kern' ('cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 258 0 0 "'kern' Rare characters that touch"  {"'kern' Rare characters that touch-1"  "'kern' Rare characters that touch-2"  "'kern' Rare characters that touch-3"  "'kern' Rare characters that touch-4"  "'kern' Rare characters that touch-5"  "'kern' Rare characters that touch-6"  "'kern' Rare characters that touch-7"  "'kern' Rare characters that touch-8"  "'kern' Rare characters that touch-9"  "'kern' Rare characters that touch-10"  "'kern' Rare characters that touch-11"  "'kern' Rare characters that touch-12"  "'kern' Rare characters that touch-13"  "'kern' Rare characters that touch-14"  "'kern' Rare characters that touch-15"  "'kern' Rare characters that touch-16"  "'kern' Rare characters that touch-17"  "'kern' Rare characters that touch-18"  "'kern' Rare characters that touch-19"  "'kern' Rare characters that touch-20"  "'kern' Rare characters that touch-21"  "'kern' Rare characters that touch-22"  "'kern' Rare characters that touch-23"  "'kern' Rare characters that touch-24"  } ['kern' ('DFLT' <'dflt' > 'arab' <'KUR ' 'SND ' 'URD ' 'dflt' > 'armn' <'dflt' > 'brai' <'dflt' > 'cans' <'dflt' > 'cher' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'geor' <'dflt' > 'grek' <'dflt' > 'hani' <'dflt' > 'hebr' <'dflt' > 'kana' <'dflt' > 'lao ' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > 'math' <'dflt' > 'nko ' <'dflt' > 'ogam' <'dflt' > 'runr' <'dflt' > 'tfng' <'dflt' > 'thai' <'dflt' > ) ]
+Lookup: 258 1 0 "'kern' Characters that touch in Arabic"  {"'kern' Characters that touch in Arabic"  } ['kern' ('arab' <'KUR ' 'SND ' 'URD ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Tone Letters"  {"'kern' Tone Letters-1"  } ['kern' ('DFLT' <'dflt' > 'arab' <'KUR ' 'SND ' 'URD ' 'dflt' > 'armn' <'dflt' > 'brai' <'dflt' > 'cans' <'dflt' > 'cher' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'geor' <'dflt' > 'grek' <'dflt' > 'hani' <'dflt' > 'hebr' <'dflt' > 'kana' <'dflt' > 'lao ' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > 'math' <'dflt' > 'nko ' <'dflt' > 'ogam' <'dflt' > 'runr' <'dflt' > 'tfng' <'dflt' > 'thai' <'dflt' > ) ]
 MarkAttachClasses: 5
 "above" 307 gravecomb acutecomb uni0302 tildecomb uni0304 uni0305 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni0315 uni033D uni033E uni033F uni0340 uni0341 uni0342 uni0343 uni0344 uni0346 uni034A uni034B uni034C uni0351 uni0352 uni0357
@@ -615,6 +617,436 @@ KernClass2: 9 9 "'kern' Characters that touch in Cyrillic"
  7 uni042A
  7 uni0457
  0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 20 {} 0 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 40 {} 0 {} 80 {} 20 {} 50 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {}
+KernClass2: 23 40 "'kern' Rare characters that touch-1"
+ 7 uni1E9A
+ 6 dcaron
+ 7 uni0188
+ 108 longs florin uni023E uni0257 uni0260 uni0283 uni0284 uni029B uni02A0 uni02A7 uni1E9B uni1E9C uni1E9D uniFB00
+ 5 slash
+ 7 uni0286
+ 7 uni1E1F
+ 7 uni0209
+ 8 f itilde
+ 7 uni01AE
+ 7 uni024E
+ 7 uni1E2F
+ 44 Tbar uni01AC uni1E6A uni1E6C uni1E6E uni1E70
+ 7 imacron
+ 55 uni0232 uni023A uni1D40 uni1E8E uni1EF4 uni1EF6 uni1EF8
+ 9 idieresis
+ 6 ibreve
+ 15 uni0213 uni1E5D
+ 42 Ycircumflex uni0194 uni023B Ygrave uni2C7D
+ 29 T Tcommaaccent Tcaron uni021A
+ 7 uni020B
+ 26 Y Yacute Ydieresis uni1EC9
+ 7 uniA728
+ 52 Tbar uni01AE uni023E uni1E6A uni1E6C uni1E6E uni1E70
+ 7 uni01AA
+ 71 uni02AE uni02AF uni1D40 uni2164 uni2165 uni2166 uni2167 uni2C6F uni2C7D
+ 7 uni024E
+ 65 backslash uni0194 uni01B3 uni0232 uni1E8E uni1EF4 uni1EF6 uni1EF8
+ 7 uni1E2F
+ 7 uniA7AA
+ 23 uni0181 uni018A uni01A4
+ 23 uniA764 uniA765 uniA780
+ 24 idieresis itilde imacron
+ 14 ibreve uni0209
+ 7 uni020B
+ 18 Ycircumflex Ygrave
+ 29 T Tcommaaccent Tcaron uni021A
+ 18 Y Yacute Ydieresis
+ 23 icircumflex jcircumflex
+ 17 V uni1E7C uni1E7E
+ 15 uni0180 uni1EFB
+ 15 uni01D0 uni01F0
+ 7 uniA741
+ 6 igrave
+ 39 uni0294 uni02A1 uni1D42 uni2C72 uni2C79
+ 135 uni02AC uni02AD uni02B6 uni02B7 uni02B8 uni1D53 uni1D57 uni1D5B uni1D9B uni1DA0 uni1DB5 uni1DB7 uni1DBB uni1DBC uni1DBD uni1DBE uniA740
+ 81 W twosuperior Wcircumflex uni01B1 uni0241 Wgrave Wacute Wdieresis uni1E86 uni1E88
+ 39 uni0184 uni0185 uni1DB3 uni2C63 uniA7FC
+ 15 uni0286 uni029D
+ 23 uni02B0 uni1D32 uni1DA8
+ 24 asterisk uni01AC uni1E9D
+ 341 uni02B1 uni02B3 uni02E1 uni02E4 uni1D33 uni1D3C uni1D3D uni1D41 uni1D44 uni1D46 uni1D47 uni1D4A uni1D4C uni1D4F uni1D50 uni1D51 uni1D56 uni1D58 uni1D5A uni1D9F uni1DA3 uni1DA6 uni1DA7 uni1DA9 uni1DAA uni1DAB uni1DAC uni1DAD uni1DAF uni1DB0 uni1DB4 uni1DB8 minute second uni2071 uni207F uni2183 uni2C6B uni2C70 uni2C7F uniA73E uniA748 uniA7FB
+ 11 yen uni1E97
+ 604 Z f t v y ordmasculine yacute ydieresis hbar tcommaaccent tcaron tbar ycircumflex Zacute Zdotaccent Zcaron longs uni0186 florin uni01AB uni01AD uni01B4 uni01B5 uni021B uni0224 uni0233 uni0236 uni024F uni0284 uni0285 uni0287 uni0288 uni0295 uni0297 uni02A2 uni02A6 uni02A7 uni02A8 uni02A9 uni02E0 uni1D1A uni1D1B uni1D1F uni1D20 uni1D4E uni1D59 uni1DA5 uni1DB9 uni1E1F uni1E6B uni1E6D uni1E6F uni1E71 uni1E7D uni1E7F uni1E8F uni1E90 uni1E92 uni1E94 uni1E99 uni1E9B uni1E9C ygrave uni1EF5 uni1EF7 uni1EF9 uni2174 uni2175 uni2176 uni2177 uni2C66 uni2C71 uniA729 uniA749 uniFB00 fi fl uniFB03 uniFB04 uniFB05
+ 49 Idieresis Imacron uni0208 uni1E27 uni1E38 uni1E39
+ 7 uni020A
+ 335 uni0268 uni026D uni026E uni02AA uni02AB uni02B2 uni1D2E uni1D30 uni1D31 uni1D34 uni1D35 uni1D36 uni1D37 uni1D38 uni1D39 uni1D3A uni1D3B uni1D3E uni1D3F uni1D85 uni1D9E uni1DA4 uni1DB2 uni2169 uni216A uni216B uni2170 uni2171 uni2172 uni2173 uni2178 uni217C uni2C61 uni2C68 uni2C6A uniA722 uniA727 uniA747 uniA767 uniA78D uniA7A3 uniA7F8
+ 163 Tau Upsilon Upsilondieresis uni0402 uni040B uni0422 uni0457 uni04AC uni04AE uni04B0 uni04B4 uni050E uni0546 uni1FE8 uni1FE9 uni2D06 uniA4D4 uniA4EC uniA68A uniA68C
+ 31 uni0576 uni1F35 uni1FD1 uniA4D8
+ 7 uni1EC9
+ 15 uni1F32 uni1F33
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 150 {} 150 {} 380 {} 120 {} 150 {} 100 {} 150 {} 230 {} 230 {} 150 {} 180 {} 80 {} 170 {} 70 {} 150 {} 70 {} 170 {} 80 {} 120 {} 0 {} 130 {} 0 {} 70 {} 140 {} 70 {} 90 {} 0 {} 40 {} 110 {} 80 {} 50 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 200 {} 0 {} 0 {} 210 {} 0 {} 0 {} 0 {} 220 {} 0 {} 190 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 150 {} 0 {} 160 {} 130 {} 0 {} 30 {} 40 {} 110 {} 0 {} 100 {} 0 {} 0 {} 0 {} 0 {} 100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 130 {} 130 {} 360 {} 130 {} 130 {} 130 {} 140 {} 140 {} 140 {} 130 {} 160 {} 140 {} 140 {} 130 {} 130 {} 130 {} 70 {} 110 {} 100 {} 100 {} 0 {} 110 {} 90 {} 0 {} 70 {} 0 {} 0 {} 40 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 110 {} 110 {} 310 {} 110 {} 90 {} 100 {} 120 {} 120 {} 120 {} 100 {} 120 {} 100 {} 100 {} 90 {} 110 {} 90 {} 30 {} 80 {} 40 {} 50 {} 0 {} 50 {} 60 {} 0 {} 40 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 40 {} 250 {} 40 {} 40 {} 40 {} 50 {} 50 {} 50 {} 0 {} 50 {} 40 {} 0 {} 40 {} 40 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 80 {} 0 {} 110 {} 0 {} 70 {} 70 {} 300 {} 70 {} 70 {} 70 {} 80 {} 80 {} 80 {} 70 {} 100 {} 90 {} 80 {} 70 {} 70 {} 70 {} 0 {} 60 {} 40 {} 50 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 150 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 80 {} 310 {} 70 {} 70 {} 70 {} 80 {} 120 {} 120 {} 70 {} 100 {} 90 {} 80 {} 0 {} 0 {} 0 {} 0 {} 60 {} 40 {} 50 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 70 {} 330 {} 0 {} 110 {} 30 {} 80 {} 180 {} 180 {} 100 {} 110 {} 0 {} 100 {} 0 {} 0 {} 0 {} 120 {} 0 {} 60 {} 0 {} 90 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 80 {} 310 {} 70 {} 70 {} 70 {} 80 {} 120 {} 120 {} 70 {} 0 {} 100 {} 80 {} 0 {} 0 {} 0 {} 0 {} 60 {} 40 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 280 {} 40 {} 50 {} 50 {} 50 {} 110 {} 110 {} 40 {} 80 {} 50 {} 70 {} 50 {} 50 {} 50 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 40 {} 280 {} 40 {} 50 {} 40 {} 50 {} 140 {} 140 {} 50 {} 50 {} 40 {} 0 {} 40 {} 40 {} 40 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 290 {} 50 {} 50 {} 50 {} 60 {} 110 {} 110 {} 50 {} 90 {} 50 {} 70 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 280 {} 40 {} 50 {} 50 {} 50 {} 110 {} 110 {} 40 {} 80 {} 50 {} 70 {} 50 {} 50 {} 50 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 290 {} 50 {} 50 {} 50 {} 60 {} 80 {} 80 {} 50 {} 0 {} 60 {} 70 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 80 {} 270 {} 40 {} 40 {} 40 {} 50 {} 50 {} 50 {} 0 {} 70 {} 50 {} 50 {} 40 {} 40 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 290 {} 50 {} 50 {} 50 {} 60 {} 100 {} 100 {} 50 {} 0 {} 60 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 40 {} 240 {} 50 {} 40 {} 40 {} 60 {} 0 {} 0 {} 0 {} 60 {} 100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 60 {} 300 {} 40 {} 40 {} 0 {} 60 {} 130 {} 130 {} 60 {} 90 {} 40 {} 80 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 40 {} 230 {} 40 {} 40 {} 40 {} 40 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 40 {} 40 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 280 {} 40 {} 50 {} 50 {} 0 {} 110 {} 110 {} 40 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 70 {} 300 {} 50 {} 0 {} 0 {} 70 {} 120 {} 120 {} 60 {} 100 {} 0 {} 90 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 50 {} 230 {} 40 {} 40 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 6 12 "'kern' Rare characters that touch-2"
+ 15 uni1F34 uni1F35
+ 3 Tau
+ 55 uni1F59 uni1F5B uni1F5D uni1F5F uni1FE8 uni1FE9 uni1FEA
+ 15 uni1F32 uni1F33
+ 50 Upsilontonos Gamma Upsilon Upsilondieresis uni1FEB
+ 367 uni1F0A uni1F0B uni1F0C uni1F0D uni1F18 uni1F1A uni1F1B uni1F1C uni1F1D uni1F28 uni1F2A uni1F2B uni1F2C uni1F2D uni1F34 uni1F38 uni1F3A uni1F3B uni1F3C uni1F3D uni1F48 uni1F4A uni1F4B uni1F4C uni1F4D uni1F5B uni1F5D uni1F68 uni1F6A uni1F6B uni1F6C uni1F6D uni1F8A uni1F8B uni1F8C uni1F8D uni1F98 uni1F9A uni1F9B uni1F9C uni1F9D uni1FA8 uni1FAA uni1FAB uni1FAC uni1FAD
+ 7 uni1F32
+ 15 uni1F33 uni1F35
+ 79 uni1F19 uni1F29 uni1F39 uni1F49 uni1F59 uni1F69 uni1F99 uni1FA9 uni1FD0 uni1FEC
+ 33 backslash uni1FD2 uni1FD3 uni1FD6
+ 7 uni1FD1
+ 15 uni1FE8 uni1FE9
+ 124 Epsilontonos Etatonos Iotatonos Omicrontonos Upsilontonos Omegatonos uni03D3 uni1FC9 uni1FCB uni1FDB uni1FEB uni1FF9 uni1FFB
+ 58 iotadieresistonos Tau Upsilon Upsilondieresis iotadieresis
+ 7 uni1F76
+ 55 uni1FBA uni1FC8 uni1FCA uni1FDA uni1FEA uni1FF8 uni1FFA
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 150 {} 140 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 190 {} 90 {} 0 {} 40 {} 110 {} 100 {} 40 {} 70 {} 70 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 110 {} 100 {} 40 {} 40 {} 70 {} 40 {} 0 {} 40 {} 0 {} 0 {} 0 {} 40 {} 120 {} 50 {} 0 {} 40 {} 0 {} 0 {} 80 {} 0 {} 0 {} 0 {} 0 {} 40 {} 110 {} 100 {} 40 {} 50 {} 70 {} 40 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 33 19 "'kern' Rare characters that touch-3"
+ 7 uni2C68
+ 7 uni0290
+ 7 uni024A
+ 7 uni2C67
+ 23 uni1E2C uni1E2D uni1E3B
+ 15 uni1E6F uni2C6A
+ 23 uni01AA uni0256 uni026D
+ 31 uni024B uni0273 uni027B uni02AF
+ 7 uniA757
+ 7 uni0240
+ 7 Aogonek
+ 7 uni023F
+ 7 uni1E3D
+ 7 uni027D
+ 7 uni1E71
+ 7 uni01AB
+ 7 uni0288
+ 7 uni1D85
+ 7 uni2C7E
+ 15 iogonek uniA790
+ 15 uogonek uni0293
+ 23 uni0297 uni2185 uni2C7F
+ 31 aogonek uni01B9 uni0285 uniA791
+ 7 Iogonek
+ 7 uni01A6
+ 23 eogonek uni018D uni2C7C
+ 15 uni02A9 uni1D1F
+ 7 uni1E1B
+ 186 g q gcircumflex gbreve gdotaccent gcommaaccent eng uni019E uni01A3 gcaron uni01F5 uni0220 dotlessj uni0265 uni0267 uni0270 uni0271 uni029E uni02AE uni1D09 uni1D77 uniA727 uniA781 uniA78E
+ 63 uni01BD uni01EF uni026E uni0292 uni02A4 uniA728 uniA729 uniA72B
+ 7 uni01E5
+ 23 uni021D uni0261 uni1E21
+ 15 uni0286 uni029D
+ 35 Jcircumflex uni0191 uni019D uni0248
+ 6 florin
+ 1 J
+ 76 jcircumflex uni01F0 dotlessj uni0249 uni025F uni0272 uni0283 uni0284 uni1E2D
+ 1 j
+ 7 uni01AA
+ 31 uni1E29 uni1E3B uniA751 uniA767
+ 7 uni1E3D
+ 31 uni0181 uni018A uni01A4 uniA7AA
+ 7 uni023E
+ 15 uni1E28 uni1E2C
+ 7 uni2C7C
+ 7 uni1DA8
+ 13 slash uni2C66
+ 47 uni01BD uni01EF uni021D uni0292 uni1D1F uni1E5F
+ 74 AE uni01E2 AEacute uni023A uni0279 uni027A uni027B uni1D0A uni2C79 uniA766
+ 23 uni0184 uni0185 uni024E
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 290 {} 140 {} 160 {} 140 {} 80 {} 80 {} 0 {} 50 {} 0 {} 0 {} 110 {} 0 {} 60 {} 0 {} 60 {} 0 {} 40 {} 0 {} 0 {} 400 {} 260 {} 280 {} 260 {} 200 {} 190 {} 0 {} 170 {} 150 {} 50 {} 0 {} 160 {} 0 {} 0 {} 0 {} 120 {} 0 {} 0 {} 0 {} 380 {} 230 {} 250 {} 230 {} 180 {} 170 {} 100 {} 150 {} 110 {} 0 {} 0 {} 140 {} 40 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 280 {} 130 {} 150 {} 130 {} 70 {} 70 {} 100 {} 40 {} 0 {} 0 {} 100 {} 0 {} 60 {} 0 {} 50 {} 0 {} 30 {} 0 {} 0 {} 320 {} 160 {} 170 {} 160 {} 90 {} 90 {} 100 {} 90 {} 0 {} 0 {} 0 {} 50 {} 100 {} 0 {} 100 {} 0 {} 0 {} 0 {} 0 {} 270 {} 130 {} 150 {} 130 {} 70 {} 60 {} 0 {} 40 {} 0 {} 100 {} 100 {} 0 {} 50 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 310 {} 170 {} 190 {} 170 {} 110 {} 110 {} 160 {} 80 {} 60 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 310 {} 170 {} 190 {} 170 {} 110 {} 110 {} 0 {} 80 {} 60 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 280 {} 130 {} 150 {} 130 {} 70 {} 70 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 60 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 240 {} 130 {} 150 {} 130 {} 80 {} 70 {} 0 {} 0 {} 70 {} 50 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 320 {} 170 {} 190 {} 0 {} 110 {} 0 {} 0 {} 80 {} 0 {} 0 {} 80 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 220 {} 110 {} 130 {} 110 {} 60 {} 50 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 180 {} 110 {} 140 {} 110 {} 60 {} 60 {} 100 {} 0 {} 100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 220 {} 80 {} 100 {} 80 {} 0 {} 0 {} 110 {} 0 {} 0 {} 130 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 0 {} 160 {} 80 {} 110 {} 80 {} 0 {} 0 {} 0 {} 0 {} 70 {} 80 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 220 {} 60 {} 60 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 230 {} 90 {} 110 {} 90 {} 30 {} 0 {} 0 {} 0 {} 0 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 260 {} 90 {} 100 {} 90 {} 0 {} 0 {} 100 {} 0 {} 0 {} 0 {} 90 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 180 {} 60 {} 80 {} 60 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 230 {} 90 {} 110 {} 90 {} 0 {} 0 {} 100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 240 {} 90 {} 110 {} 90 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 180 {} 50 {} 70 {} 50 {} 0 {} 0 {} 180 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 190 {} 50 {} 70 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 230 {} 80 {} 100 {} 0 {} 0 {} 0 {} 100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 220 {} 80 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 140 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 180 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 110 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 120 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 170 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 240 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 3 4 "'kern' Rare characters that touch-4"
+ 20 Iotadieresis uni1FD9
+ 7 uni1FD8
+ 23 uni1F36 uni1F37 uni1FD7
+ 7 uni1FD8
+ 12 Iotadieresis
+ 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 40 {} 0 {} 0 {} 50 {} 50 {} 40 {}
+KernClass2: 3 5 "'kern' Rare characters that touch-5"
+ 7 uni056C
+ 23 uni0566 uni0572 uni057E
+ 7 uni0575
+ 7 uni0577
+ 7 uni0579
+ 7 uni0584
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 130 {} 90 {} 80 {} 60 {} 0 {} 110 {} 70 {} 60 {} 0 {}
+KernClass2: 2 3 "'kern' Rare characters that touch-6"
+ 15 uniA4D5 uniA4D7
+ 7 uniA4D5
+ 31 uniA4D8 uniA4D9 uniA4E5 uniA4EE
+ 0 {} 0 {} 0 {} 0 {} 70 {} 60 {}
+KernClass2: 7 4 "'kern' Rare characters that touch-7"
+ 15 uni049A uni04B6
+ 31 uni0496 uni04A2 uni04A3 uni04B7
+ 7 uni049B
+ 63 uni0446 uni0449 uni0495 uni04A7 uni0521 uni0523 uni0524 uniA68B
+ 39 uni0497 uni04B4 uni04B5 uni0506 uni0507
+ 23 uni04B2 uni04B3 uni0525
+ 7 uni0408
+ 7 uni0458
+ 5 slash
+ 0 {} 0 {} 0 {} 0 {} 0 {} 140 {} 70 {} 40 {} 0 {} 130 {} 70 {} 0 {} 0 {} 100 {} 40 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {}
+KernClass2: 8 11 "'kern' Rare characters that touch-8"
+ 7 uni0187
+ 7 uni0193
+ 7 uni1E39
+ 13 Itilde lacute
+ 14 Ibreve uni01CF
+ 17 Idieresis Imacron
+ 10 aringacute
+ 7 uni0208
+ 14 Ibreve uni1E27
+ 7 uni01AA
+ 39 uni01CF uni1E2E uni1E38 uni1E39 uni1E97
+ 15 uni01E9 uni021F
+ 24 Idieresis Itilde Imacron
+ 50 Igrave Icircumflex hcircumflex Jcircumflex uni020A
+ 15 uni0286 uni029D
+ 7 uni1DA8
+ 23 uni1E03 uni1E23 uni1E6B
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 280 {} 230 {} 180 {} 210 {} 220 {} 230 {} 170 {} 0 {} 0 {} 40 {} 0 {} 190 {} 140 {} 90 {} 130 {} 130 {} 150 {} 90 {} 0 {} 40 {} 0 {} 0 {} 70 {} 60 {} 100 {} 40 {} 0 {} 60 {} 0 {} 90 {} 0 {} 0 {} 0 {} 130 {} 80 {} 100 {} 60 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 120 {} 60 {} 100 {} 50 {} 70 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 50 {} 100 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 100 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 5 4 "'kern' Rare characters that touch-9"
+ 12 questiondown
+ 3 chi
+ 204 etatonos zeta eta xi uni03E1 uni03F1 uni1F20 uni1F21 uni1F22 uni1F23 uni1F24 uni1F25 uni1F26 uni1F27 uni1F74 uni1F90 uni1F91 uni1F92 uni1F93 uni1F94 uni1F95 uni1F96 uni1F97 uni1FC2 uni1FC3 uni1FC6 uni1FC7
+ 7 uni1D6A
+ 7 uni03DD
+ 15 uni0286 uni029D
+ 7 uni037F
+ 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 150 {} 0 {} 0 {} 150 {} 0 {} 80 {} 0 {} 110 {} 0 {} 0 {} 0 {} 170 {} 0 {} 0 {}
+KernClass2: 8 6 "'kern' Rare characters that touch-10"
+ 7 uni1D37
+ 7 uni0248
+ 15 uni0197 uni2C61
+ 7 uniA7A1
+ 23 uni019A uni0244 uni1D3F
+ 38 uni01B2 uni0242 uni2097 uniA74A hyphen
+ 55 uni01B4 uni1D2C uni1D38 uni2C71 uni2C73 uniA7A5 uniA7A9
+ 7 uni2C62
+ 7 uni01AA
+ 7 uni1DA8
+ 15 uni0286 uni029D
+ 96 idieresis imacron lslash uni0197 uni0248 uni024C uni1D2C uni1D2D uni1DA1 uni1E2F uni2C60 uni2C61
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 200 {} 0 {} 0 {} 50 {} 0 {} 60 {} 100 {} 150 {} 70 {} 0 {} 0 {} 60 {} 100 {} 180 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 70 {} 0 {} 0 {} 50 {} 130 {} 0 {} 0 {} 0 {} 0 {} 60 {} 0 {} 110 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 2 2 "'kern' Rare characters that touch-11"
+ 15 uni04A4 uni04C3
+ 7 uni0457
+ 0 {} 0 {} 0 {} 40 {}
+KernClass2: 3 4 "'kern' Rare characters that touch-12"
+ 7 uni0574
+ 7 uni055E
+ 7 uni0576
+ 17 backslash uni0546
+ 7 uni055E
+ 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 60 {} 40 {} 0 {} 60 {} 0 {} 0 {}
+KernClass2: 3 3 "'kern' Rare characters that touch-13"
+ 7 uni0ED6
+ 7 uni0ED3
+ 7 uni0EC2
+ 9 backslash
+ 0 {} 0 {} 0 {} 0 {} 110 {} 100 {} 0 {} 110 {} 0 {}
+KernClass2: 2 3 "'kern' Rare characters that touch-14"
+ 7 uni143B
+ 435 dollar ampersand parenleft zero four six nine at bracketleft cent sterling yen ordfeminine guillemotleft ordmasculine uni141E uni1422 uni1423 uni1426 uni144A uni144C uni144D uni144E uni144F uni1458 uni145A uni145C uni1467 uni1468 uni1483 uni14A1 uni14A2 uni14BB uni14BD uni14D1 uni1506 uni1507 uni1541 uni155E uni155F uni1560 uni1561 uni1562 uni1563 uni1575 uni1576 uni1579 uni157A uni157D uni158B uni158D uni1646 uni1647 guilsinglleft
+ 712 asterisk section uni140A uni140B uni1418 uni141A uni141B uni141F uni1425 uni142E uni1438 uni1439 uni1445 uni1447 uni1448 uni1455 uni1456 uni1462 uni1464 uni146A uni146B uni146F uni1470 uni1471 uni1475 uni147B uni147D uni1484 uni1485 uni1487 uni14C0 uni14C1 uni14C2 uni14C3 uni14C7 uni14C8 uni14CA uni14CC uni14CE uni14CF uni14D3 uni14D4 uni14D5 uni14D6 uni14DA uni14DB uni14DD uni14DF uni14E1 uni14E7 uni14E9 uni1513 uni1514 uni1515 uni1516 uni151E uni1520 uni1522 uni1524 uni1526 uni152A uni152B uni152C uni1530 uni1536 uni1538 uni1543 uni154B uni154C uni154D uni154F uni1552 uni1559 uni155A uni155C uni1566 uni1567 uni1569 uni1574 uni1577 uni1578 uni15A0 uni15A1 uni15A4 uni15A5 uni15A7 uni15AA uni15AB uni15E1
+ 0 {} 0 {} 0 {} 0 {} 80 {} 160 {}
+KernClass2: 4 4 "'kern' Rare characters that touch-15"
+ 31 uni04AC uni04AE uni04B0 uniA68C
+ 7 uni0457
+ 7 uni0422
+ 65 backslash uni04AC uni04AE uni04B0 uni04B4 uni050E uniA68A uniA68C
+ 23 uni0402 uni040B uni0422
+ 7 uni0457
+ 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 50 {} 0 {} 50 {} 50 {} 0 {} 0 {} 40 {} 0 {} 0 {}
+KernClass2: 10 16 "'kern' Rare characters that touch-16"
+ 7 uni2C6B
+ 7 uni2C6C
+ 7 uni2C69
+ 7 uniA740
+ 7 uni1E34
+ 7 uniA7A2
+ 31 uni01E8 uni1E30 uni1E32 uni212A
+ 7 uniA782
+ 14 K Kcommaaccent
+ 306 uni01CD uni01DE uni01E0 uni01E2 Aringacute AEacute uni0200 uni0202 uni0226 uni023A uni023B uni023C uni0245 uni0279 uni027A uni027B uni1D01 uni1E00 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni212B uni2C79 uniA732 uniA734 uniA736 uniA738 uniA73A uniA73C
+ 7 uni023E
+ 76 A Agrave Aacute Acircumflex Atilde Adieresis Aring AE Amacron Abreve Aogonek
+ 7 uni01AA
+ 7 uni1E2F
+ 36 Y Yacute idieresis imacron Ydieresis
+ 15 uni0286 uni029D
+ 23 uni1D0A uni2C66 uniA766
+ 140 slash j jcircumflex uni01F0 dotlessj uni0249 uni025F uni0272 uni0283 uni0284 uni1E28 uni1E29 uni1E2C uni1E2D uni1E3B uni2C7C uniA751 uniA767
+ 44 J Jcircumflex uni0191 florin uni019D uni0248
+ 444 X Z x z oslash Zacute zacute Zdotaccent zdotaccent Zcaron zcaron uni019B uni01B5 uni01B6 uni01BE uni01EF oslashacute uni0224 uni0225 uni0240 uni0287 uni028C uni028D uni028E uni0290 uni0291 uni0292 uni0296 uni0297 uni1D00 uni1D19 uni1D22 uni1E5F uni1E8A uni1E8B uni1E8C uni1E8D uni1E90 uni1E91 uni1E92 uni1E93 uni1E94 uni1E95 uni2090 uni2116 uni214E uni2169 uni216A uni216B uni2179 uni217A uni217B uni2C65 uni2C6B uni2C6C uni2C7F uniA753 uniA7FF
+ 8 T Tcaron
+ 74 Oslash uni0181 uni018A uni01A4 uni01B9 uni01BD Oslashacute uni2091 uniA7AA
+ 47 uni021D uni1D1F uni1E3D uni2092 uni2094 uni2C7B
+ 7 uni2C62
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 130 {} 200 {} 120 {} 170 {} 0 {} 0 {} 380 {} 150 {} 170 {} 250 {} 90 {} 0 {} 40 {} 90 {} 0 {} 0 {} 120 {} 190 {} 110 {} 0 {} 0 {} 0 {} 360 {} 140 {} 160 {} 240 {} 70 {} 0 {} 50 {} 0 {} 0 {} 0 {} 70 {} 140 {} 60 {} 210 {} 40 {} 40 {} 320 {} 90 {} 110 {} 190 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 130 {} 90 {} 210 {} 40 {} 100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 170 {} 0 {} 0 {} 0 {} 0 {} 70 {} 130 {} 60 {} 210 {} 40 {} 40 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 130 {} 60 {} 210 {} 40 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 0 {} 70 {} 130 {} 60 {} 210 {} 40 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 140 {} 70 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 130 {} 0 {} 210 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 12 14 "'kern' Rare characters that touch-17"
+ 6 racute
+ 6 rcaron
+ 7 uni020A
+ 7 uni01F0
+ 7 uni01D0
+ 6 iacute
+ 11 Jcircumflex
+ 7 uni1E2E
+ 7 uni0208
+ 15 uni1EC3 uni1ED5
+ 11 Icircumflex
+ 23 hcircumflex Jcircumflex
+ 7 uni01AA
+ 15 uni01D0 uni01F0
+ 27 Icircumflex uni020A uni1E2E
+ 6 igrave
+ 6 ibreve
+ 7 uni0209
+ 40 Idieresis Itilde Imacron uni1E27 uni1E39
+ 31 uni0181 uni018A uni01A4 uniA7AA
+ 23 uni0184 uni0185 uni024E
+ 15 uni0286 uni029D
+ 15 uni0208 uni1E97
+ 7 uni1DA8
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 120 {} 170 {} 120 {} 100 {} 0 {} 90 {} 140 {} 0 {} 130 {} 40 {} 0 {} 0 {} 0 {} 0 {} 70 {} 160 {} 80 {} 50 {} 0 {} 50 {} 100 {} 0 {} 130 {} 40 {} 0 {} 0 {} 0 {} 0 {} 80 {} 100 {} 80 {} 60 {} 110 {} 80 {} 110 {} 70 {} 0 {} 0 {} 0 {} 40 {} 0 {} 0 {} 100 {} 180 {} 100 {} 70 {} 120 {} 80 {} 120 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 90 {} 180 {} 90 {} 70 {} 120 {} 70 {} 110 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 110 {} 160 {} 110 {} 80 {} 0 {} 80 {} 130 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 100 {} 60 {} 40 {} 90 {} 0 {} 0 {} 40 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 60 {} 100 {} 60 {} 0 {} 80 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 60 {} 0 {} 0 {} 70 {} 100 {} 0 {} 50 {} 0 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 130 {} 40 {} 0 {} 60 {} 40 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 60 {} 100 {} 70 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 19 8 "'kern' Rare characters that touch-18"
+ 7 uni0249
+ 17 Q uniA756 section
+ 31 uni01C7 uni01C8 uni01CA uni01CC
+ 7 uni029D
+ 9 parenleft
+ 12 bracketright
+ 103 J j IJ ij uni01C0 uni01C1 uni01C9 uni01CB uni1E37 uni1ECA uni1ECB uni2C6E uniA726 bracketleft paragraph
+ 20 Eogonek lcommaaccent
+ 7 uni0224
+ 27 Eng braceleft bar brokenbar
+ 619 six eight nine B G O S Ograve Oacute Ocircumflex Otilde Odieresis germandbls eth Gcircumflex Gbreve Gdotaccent Gcommaaccent Omacron Obreve Ohungarumlaut Sacute Scircumflex scircumflex Scedilla Scaron uni0181 uni0182 uni018F uni019F uni01BC uni01D1 Gcaron uni01EA uni01EC uni01F4 uni020C uni020E Scommaaccent uni0223 uni022A uni022C uni022E uni0230 uni0243 uni0247 uni0298 uni1D51 uni1DA8 uni1DAA uni1DAC uni1E02 uni1E04 uni1E06 uni1E20 uni1E4C uni1E4E uni1E50 uni1E52 uni1E60 uni1E62 uni1E64 uni1E65 uni1E66 uni1E68 uni1E9F uni1EC1 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED3 uni1ED4 uni1ED6 uni1ED8 uniA734 uniA74E uniA7A8
+ 22 Iacute uni1EC2 uni1EC8
+ 68 R Racute Rcommaaccent Rcaron uni0196 uni019B uni0210 uni0212 uni024C
+ 127 uni019C uni01B7 uni01EE Oslashacute uni0222 uni02B2 uni1D36 uni1D4D uni1D4E uni1DA2 uni1DA3 uni1DAD uni1DB5 uni1DBE uni2132 yen
+ 13 E X Z uni028E
+ 873 two three seven H I M N d i l Igrave Ntilde Hcircumflex Hbar Idotaccent lslash Nacute Ncommaaccent Ncaron uni018C uni018E uni019D uni01A2 uni01BB uni01C3 uni01F8 uni021C uni021E uni027A uni02B0 uni02B1 uni1D43 uni1D44 uni1D46 uni1D47 uni1D49 uni1D4A uni1D4C uni1D50 uni1D52 uni1D53 uni1D54 uni1D56 uni1D9B uni1D9E uni1D9F uni1DA1 uni1DA4 uni1DAE uni1DB1 uni1DB2 uni1DB6 uni1E0B uni1E0D uni1E0F uni1E11 uni1E13 uni1E22 uni1E24 uni1E26 uni1E28 uni1E2A uni1E3E uni1E40 uni1E42 uni1E44 uni1E46 uni1E48 uni1E4A uni1EA9 uni207F uni2160 uni2161 uni2162 uni2165 uni2166 uni2167 uni216A uni216B uni216F uni2170 uni2171 uni2172 uni2175 uni2176 uni2177 uni217A uni217B uni217C uni217E uni2C6D uni2C79 uniA780 uniA78C uniA78D uniA7A4 uniA7AA uniA7FB uniA7FC uniA7FD uniA7FE fi fl uniFB03 uniFB04 quotedbl quotesingle quoteleft quotedblleft quotedblright degree sterling dieresis macron
+ 1131 twosuperior threesuperior AE Ccedilla Egrave Eacute Ecircumflex Edieresis Ugrave Uacute Ucircumflex Udieresis igrave Cacute Ccircumflex ccircumflex Cdotaccent Ccaron Emacron Ebreve Edotaccent Ecaron OE Utilde Umacron Ubreve Uring Uhungarumlaut Uogonek Zacute Zdotaccent Zcaron uni0190 uni0191 uni01A7 uni01A9 Uhorn uni01B5 uni01B8 uni01C4 uni01D3 uni01D5 uni01D7 uni01D9 uni01DB uni01E2 uni01F1 uni01F7 AEacute uni0204 uni0206 uni0214 uni0216 uni0228 uni0246 uni0294 uni0295 uni02A1 uni02A2 uni02B4 uni02B6 uni02E0 uni02E2 uni02E3 uni02E4 uni1D2D uni1D2E uni1D31 uni1D32 uni1D33 uni1D34 uni1D35 uni1D39 uni1D3A uni1D3B uni1D41 uni1D45 uni1D48 uni1D4B uni1D4F uni1D57 uni1D58 uni1D59 uni1D5A uni1D5B uni1D9C uni1D9D uni1DA0 uni1DA6 uni1DA7 uni1DB0 uni1DB3 uni1DB4 uni1DB7 uni1DBB uni1DBD uni1E08 uni1E14 uni1E16 uni1E18 uni1E1A uni1E1C uni1E1E uni1E72 uni1E74 uni1E76 uni1E78 uni1E7A uni1E8A uni1E8C uni1E90 uni1E92 uni1E94 uni1EB8 uni1EBA uni1EBC uni1EBE uni1EC0 uni1EC4 uni1EC6 uni1EE4 uni1EE6 uni1EE8 uni1EEA uni1EEC uni1EEE uni1EF0 uni2071 uni2168 uni2169 uni216D uniA724 uniA72A uniA736 uniA749 uniA7F8 question quoteright Euro
+ 21 uni201F quotereversed
+ 7 uni01AA
+ 15 uni0286 uni029D
+ 7 uni1DA8
+ 7 uni023E
+ 7 uni03DD
+ 7 uni0208
+ 7 uni1D36
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 110 {} 90 {} 160 {} 0 {} 0 {} 0 {} 70 {} 0 {} 100 {} 60 {} 100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 180 {} 170 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 230 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 50 {} 120 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 120 {} 120 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 120 {} 110 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 140 {} 160 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 170 {} 180 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 140 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 40 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 170 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 170 {} 0 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 110 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 180 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 11 8 "'kern' Rare characters that touch-19"
+ 12 tbar uniA7A3
+ 20 tcommaaccent uni021B
+ 15 uni01BA uni0225
+ 15 uni1E35 uni1E6D
+ 15 uni1E95 uni1EF5
+ 109 k t kcommaaccent kgreenlandic uni0199 uni01E9 uni1D0B uni1E31 uni1E33 uni1E6B uni1E97 uniA741 uniFB05 uniFB06
+ 77 w wcircumflex uni01B6 uni1D21 wgrave wacute wdieresis uni1E87 uni1E89 uni1E98
+ 7 uniA73B
+ 284 v x y z yacute ydieresis ycircumflex zacute zdotaccent zcaron uni0233 uni0263 uni0264 uni0281 uni0291 uni02A3 uni02A5 uni02AB uni1D1B uni1D20 uni1D22 uni1E7D uni1E7F uni1E8B uni1E8D uni1E8F uni1E93 uni1E99 ygrave uni1EF7 uni1EF9 uni2173 uni2174 uni2178 uni2179 uni2C74 uniA739 uniA73D
+ 13 lcaron tcaron
+ 7 uniA7AA
+ 23 uni0181 uni018A uni01A4
+ 7 uni023E
+ 15 uni0286 uni029D
+ 7 uni1DA8
+ 14 Lslash uni2C62
+ 6 florin
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 100 {} 100 {} 80 {} 0 {} 180 {} 50 {} 0 {} 0 {} 80 {} 80 {} 60 {} 160 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 0 {} 180 {} 0 {} 0 {} 50 {} 0 {} 100 {} 100 {} 80 {} 80 {} 0 {} 0 {} 0 {} 0 {} 70 {} 70 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 100 {} 100 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 50 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 70 {} 70 {} 0 {} 0 {} 130 {} 0 {} 0 {} 0 {} 70 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 8 8 "'kern' Rare characters that touch-20"
+ 7 uni03CF
+ 5 Kappa
+ 24 Upsilon1 uni03D3 uni03D4
+ 17 iotatonos uni1F77
+ 13 minute second
+ 23 uni1F14 uni1F15 uni1FD6
+ 15 uni1D5E uni1D61
+ 7 uni1F32
+ 15 uni1F33 uni1F35
+ 71 uni1F08 uni1F09 uni1F88 uni1F89 uni1FB8 uni1FB9 uni1FBB uni1FBC uni1FD1
+ 7 uni1F76
+ 7 uni01AA
+ 39 Alphatonos Alpha uni0394 Lambda uni03DD
+ 26 Omegatonos uni1FD6 uni1FFB
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 100 {} 90 {} 50 {} 0 {} 0 {} 80 {} 0 {} 0 {} 100 {} 90 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 50 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 70 {} 70 {} 0 {} 110 {} 0 {} 0 {} 0 {} 0 {} 60 {} 50 {} 0 {} 0 {} 180 {} 0 {} 0 {} 0 {} 50 {} 40 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 6 6 "'kern' Rare characters that touch-21"
+ 9 backslash
+ 171 A L Agrave Aacute Acircumflex Atilde Adieresis Aring Amacron Abreve Lacute Lcommaaccent Ldot Lslash uni01CD uni01DE uni01E0 uni0200 uni0202 uni0226 uni023D uni0245 uniA783
+ 15 uni0287 uni1E3A
+ 10 Aringacute
+ 271 uni0269 uni0280 uni028C uni029F uni1D00 uni1E00 uni1E36 uni1E38 uni1E3C uni1E58 uni1E5A uni1E5C uni1E5E uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni1EFA uni212B uni216C uni2C60 uni2C62 uni2C64 uniA732 uniA746 uniA748
+ 7 uni023E
+ 15 uni0286 uni029D
+ 7 uni0208
+ 47 uni023A uni0279 uni027A uni027B uni1D0A uni2C79
+ 39 uni1E3B uni2C66 uni2C7C uniA751 uniA767
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 280 {} 0 {} 0 {} 50 {} 0 {} 110 {} 0 {} 0 {} 40 {} 0 {} 0 {} 90 {} 110 {} 0 {} 0 {} 0 {} 0 {} 80 {} 0 {} 70 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 12 11 "'kern' Rare characters that touch-22"
+ 7 uni02B5
+ 7 uni024F
+ 23 uni025A uni025D uni0289
+ 23 uni01C2 uni1D7D uniA74B
+ 7 uniA73A
+ 7 uni1D63
+ 7 uni025F
+ 15 uni01E4 uni0268
+ 7 uni1EBF
+ 1314 four D b e o p s onehalf Eth Thorn ae egrave eacute ecircumflex edieresis ograve oacute ocircumflex otilde odieresis thorn Dcaron Dcroat emacron ebreve edotaccent ecaron omacron obreve ohungarumlaut oe sacute scedilla scaron uni0180 uni0183 uni0184 uni0185 uni0186 uni0189 uni018A uni0195 uni01A5 uni01BE uni01BF uni01D2 uni01DD uni01E3 uni01EB uni01ED aeacute uni0205 uni0207 uni020D uni020F scommaaccent uni0229 uni022B uni022D uni022F uni0231 uni0238 uni0239 uni0250 uni0252 uni0253 uni0254 uni0258 uni0259 uni0275 uni0277 uni0278 uni0282 uni028A uni028B uni0296 uni029A uni02A6 uni02AA uni1D01 uni1D02 uni1D05 uni1D06 uni1D07 uni1D0F uni1D10 uni1D11 uni1D12 uni1D13 uni1D14 uni1D16 uni1D17 uni1D18 uni1D1C uni1D62 uni1D64 uni1D65 uni1D7B uni1DA9 uni1DAF uni1DBC uni1E03 uni1E05 uni1E07 uni1E0A uni1E0C uni1E0E uni1E10 uni1E12 uni1E15 uni1E17 uni1E19 uni1E1D uni1E4D uni1E4F uni1E51 uni1E53 uni1E55 uni1E57 uni1E61 uni1E63 uni1E67 uni1E69 uni1E9E uni1EB9 uni1EBB uni1EBD uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED7 uni1ED9 uni2090 uni2093 uni2095 uni2098 uni2099 uni209B uni209C uni216E uni2180 uni2181 uni2182 uni2183 uni2184 uni2C77 uni2C7A uniA723 uniA730 uniA731 uniA735 uniA73E uniA73F uniA74F uniA751 uniA753 uniA764 uniA765 uniA766 uniA767 percent at guillemotright guilsinglright perthousand uni2116
+ 13 endash emdash
+ 7 uni1DA8
+ 7 uni1D36
+ 31 uni02B2 uni1DA1 uni1DAE uni1DB4
+ 14 Lslash uni0289
+ 7 uni01AA
+ 7 uni2C62
+ 14 Itilde uni1E27
+ 31 uni0181 uni018A uni01A4 uniA7AA
+ 111 uni01C2 uni0243 uni0249 uni024D uni024F uni025F uni0268 uni0284 uni1D0C uni1E9C uniA74B uniA7A2 uniA7A4 uniA7A9
+ 15 uni0286 uni029D
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 200 {} 110 {} 80 {} 60 {} 160 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 180 {} 90 {} 50 {} 40 {} 0 {} 60 {} 0 {} 70 {} 0 {} 0 {} 0 {} 190 {} 90 {} 50 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 170 {} 80 {} 40 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 170 {} 80 {} 40 {} 0 {} 230 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 190 {} 90 {} 0 {} 40 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 160 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 160 {} 70 {} 0 {} 0 {} 110 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 3 3 "'kern' Rare characters that touch-23"
+ 23 uniA4D4 uniA4E6 uniA4EC
+ 15 uniA4E9 uniA4EF
+ 25 backslash uniA4D4 uniA4EC
+ 7 uniA4D8
+ 0 {} 0 {} 0 {} 0 {} 50 {} 80 {} 0 {} 40 {} 60 {}
+KernClass2: 20 19 "'kern' Rare characters that touch-24"
+ 45 uhorn uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1
+ 11 jcircumflex
+ 11 icircumflex
+ 31 uni0198 uni01B3 uni0211 uni2C72
+ 7 uni1E5F
+ 7 uni2C66
+ 7 uniA7A7
+ 15 uni02B3 uni02B8
+ 54 r rcommaaccent uni023C uni024D uni027C uni1E59 uni1E5B
+ 53 ohorn uni02AD uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3
+ 22 dcroat uni01AD uniA7A6
+ 66 ordfeminine ordmasculine Oslash oslash uni018B oslashacute uniA722
+ 15 uni01B1 uni02AC
+ 15 uni1D3E uni1EFB
+ 7 uniA7A0
+ 8 asterisk
+ 237 C F P V W Wcircumflex uni01A4 uni0241 uni02B7 uni02E1 uni1D30 uni1D3C uni1D3D uni1D42 uni1DB8 uni1E54 uni1E56 uni1E7C uni1E7E Wgrave Wacute Wdieresis uni1E86 uni1E88 uni2163 uni2164 uni2C63 uni2C6F uniA738 uniA73C uniA750 uniA752 uniA7FF
+ 25 U uni1E91 uni2C65 uniA7F9
+ 13 zero currency
+ 31 uni0181 uni018A uni01A4 uniA7AA
+ 7 uni01AA
+ 7 uni024E
+ 7 uni1DA8
+ 15 uni0184 uni0185
+ 19 jcircumflex uniA765
+ 11 icircumflex
+ 6 itilde
+ 47 uni020B uni1E2F uni1E6A uni1E6C uni1E6E uni1E70
+ 23 uni1DA0 uniA740 uniA741
+ 7 uni023E
+ 15 uni0286 uni029D
+ 209 asterisk f t v w y yacute ydieresis tcommaaccent tcaron tbar wcircumflex ycircumflex longs florin uni01AB uni01AC uni01AD uni01B4 uni021B uni0233 uni0236 uni0242 uni024F uni0284 uni0285 uni0287 uni0288 uni2C63
+ 29 igrave Itilde uni0209 uni1E27
+ 728 uni0297 uni02A6 uni02A7 uni02A8 uni02A9 uni02AD uni02B6 uni02B7 uni02B8 uni1D13 uni1D1A uni1D1B uni1D1F uni1D20 uni1D21 uni1D33 uni1D3C uni1D44 uni1D45 uni1D48 uni1D49 uni1D4A uni1D4C uni1D4D uni1D52 uni1D53 uni1D54 uni1D57 uni1D5B uni1D9B uni1D9C uni1D9D uni1D9E uni1DA2 uni1DA4 uni1DA6 uni1DA7 uni1DB1 uni1DB2 uni1DB3 uni1DB5 uni1DB7 uni1DBB uni1DBC uni1DBD uni1DBE uni1E1F uni1E6B uni1E6D uni1E6F uni1E71 uni1E7D uni1E7F wgrave wacute wdieresis uni1E87 uni1E89 uni1E8F uni1E97 uni1E98 uni1E99 uni1E9B uni1E9C uni1E9D ygrave uni1EF5 uni1EF7 uni1EF9 dagger daggerdbl minute second Euro uni2174 uni2175 uni2176 uni2177 uni2C60 uni2C61 uni2C66 uni2C71 uni2C73 uniA729 uniA748 uniA7F9 uniA7FC uniFB00 fi fl uniFB03 uniFB04 uniFB05
+ 7 uni1D36
+ 7 uni1F32
+ 7 uni2C62
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 210 {} 330 {} 120 {} 0 {} 110 {} 0 {} 0 {} 0 {} 0 {} 100 {} 0 {} 0 {} 100 {} 0 {} 80 {} 0 {} 0 {} 0 {} 0 {} 140 {} 300 {} 70 {} 0 {} 0 {} 90 {} 90 {} 70 {} 60 {} 50 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 140 {} 300 {} 70 {} 0 {} 0 {} 90 {} 0 {} 0 {} 60 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 130 {} 270 {} 40 {} 0 {} 30 {} 60 {} 60 {} 60 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 130 {} 110 {} 40 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 130 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 170 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 130 {} 110 {} 40 {} 180 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 130 {} 270 {} 40 {} 0 {} 0 {} 60 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 130 {} 160 {} 40 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 110 {} 230 {} 0 {} 140 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 120 {} 250 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 160 {} 0 {} 110 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 230 {} 0 {} 130 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 250 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 120 {} 140 {} 0 {} 40 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 210 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 60 {} 230 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 120 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 40 {} 60 {} 0 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
 ChainSub2: class "Required Feature in N'Ko"  2 2 2 3
   Class: 1425 uni07CA uni07CB uni07CC uni07CD uni07CE uni07CF uni07D0 uni07D1 uni07D2 uni07D3 uni07D4 uni07D5 uni07D6 uni07D7 uni07D8 uni07D9 uni07DA uni07DB uni07DC uni07DD uni07DE uni07DF uni07E0 uni07E1 uni07E2 uni07E3 uni07E4 uni07E5 uni07E6 uni07E7 uni07FA uni200D uni07CA.fina uni07CA.medi uni07CA.init uni07CB.fina uni07CB.medi uni07CB.init uni07CC.fina uni07CC.medi uni07CC.init uni07CD.fina uni07CD.medi uni07CD.init uni07CE.fina uni07CE.medi uni07CE.init uni07CF.fina uni07CF.medi uni07CF.init uni07D0.fina uni07D0.medi uni07D0.init uni07D1.fina uni07D1.medi uni07D1.init uni07D2.fina uni07D2.medi uni07D2.init uni07D3.fina uni07D3.medi uni07D3.init uni07D4.fina uni07D4.medi uni07D4.init uni07D5.fina uni07D5.medi uni07D5.init uni07D6.fina uni07D6.medi uni07D6.init uni07D7.fina uni07D7.medi uni07D7.init uni07D8.fina uni07D8.medi uni07D8.init uni07D9.fina uni07D9.medi uni07D9.init uni07DA.fina uni07DA.medi uni07DA.init uni07DB.fina uni07DB.medi uni07DB.init uni07DC.fina uni07DC.medi uni07DC.init uni07DD.fina uni07DD.medi uni07DD.init uni07DE.fina uni07DE.medi uni07DE.init uni07DF.fina uni07DF.medi uni07DF.init uni07E0.fina uni07E0.medi uni07E0.init uni07E1.fina uni07E1.medi uni07E1.init uni07E2.fina uni07E2.medi uni07E2.init uni07E3.fina uni07E3.medi uni07E3.init uni07E4.fina uni07E4.medi uni07E4.init uni07E5.fina uni07E5.medi uni07E5.init uni07E6.fina uni07E6.medi uni07E6.init uni07E7.fina uni07E7.medi uni07E7.init
   BClass: 1425 uni07CA uni07CB uni07CC uni07CD uni07CE uni07CF uni07D0 uni07D1 uni07D2 uni07D3 uni07D4 uni07D5 uni07D6 uni07D7 uni07D8 uni07D9 uni07DA uni07DB uni07DC uni07DD uni07DE uni07DF uni07E0 uni07E1 uni07E2 uni07E3 uni07E4 uni07E5 uni07E6 uni07E7 uni07FA uni200D uni07CA.fina uni07CA.medi uni07CA.init uni07CB.fina uni07CB.medi uni07CB.init uni07CC.fina uni07CC.medi uni07CC.init uni07CD.fina uni07CD.medi uni07CD.init uni07CE.fina uni07CE.medi uni07CE.init uni07CF.fina uni07CF.medi uni07CF.init uni07D0.fina uni07D0.medi uni07D0.init uni07D1.fina uni07D1.medi uni07D1.init uni07D2.fina uni07D2.medi uni07D2.init uni07D3.fina uni07D3.medi uni07D3.init uni07D4.fina uni07D4.medi uni07D4.init uni07D5.fina uni07D5.medi uni07D5.init uni07D6.fina uni07D6.medi uni07D6.init uni07D7.fina uni07D7.medi uni07D7.init uni07D8.fina uni07D8.medi uni07D8.init uni07D9.fina uni07D9.medi uni07D9.init uni07DA.fina uni07DA.medi uni07DA.init uni07DB.fina uni07DB.medi uni07DB.init uni07DC.fina uni07DC.medi uni07DC.init uni07DD.fina uni07DD.medi uni07DD.init uni07DE.fina uni07DE.medi uni07DE.init uni07DF.fina uni07DF.medi uni07DF.init uni07E0.fina uni07E0.medi uni07E0.init uni07E1.fina uni07E1.medi uni07E1.init uni07E2.fina uni07E2.medi uni07E2.init uni07E3.fina uni07E3.medi uni07E3.init uni07E4.fina uni07E4.medi uni07E4.init uni07E5.fina uni07E5.medi uni07E5.init uni07E6.fina uni07E6.medi uni07E6.init uni07E7.fina uni07E7.medi uni07E7.init
@@ -1360,6 +1792,7 @@ SplineSet
  0 -190 l 1,3,-1
  468 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: zero
 Encoding: 48 48 48
@@ -2642,6 +3075,26 @@ SplineSet
  0 1493 l 1,3,-1
  153 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' Characters that touch in Arabic" uni06A9 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06AB dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06AB.init dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06AC.init dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06AE.init dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06AF dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B0 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B0.init dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B1 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B2 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B2.init dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B3 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B4 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B4.init dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB90 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB94 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB98 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB9C dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFBD5 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFEDB dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: bracketright
 Encoding: 93 93 93
@@ -31581,6 +32034,19 @@ Refer: 1619 1619 N 1 0 0 1 -204.3 450 2
 Refer: 1575 1575 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFE82
 Ligature2: "'liga' Standard Ligatures in Arabic lookup 13" uni0627 uni0653
+PairPos2: "'kern' Characters that touch in Arabic" uni0622 dx=150 dy=0 dh=150 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06AF dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B0 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B0.init dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B1 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B2 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B2.init dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B3 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B4 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B4.init dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB94 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB98 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB9C dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0623
 Encoding: 1571 1571 1571
@@ -31609,6 +32075,23 @@ Refer: 1608 1608 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFE86
 LCarets2: 1 0 
 Ligature2: "'liga' Standard Ligatures in Arabic lookup 13" uni0648 uni0654
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0625
 Encoding: 1573 1573 1573
@@ -31832,6 +32315,23 @@ SplineSet
  576 -50 576 -50 607.5 158 c 0,0,1
 EndSplineSet
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFEAE
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0632
 Encoding: 1586 1586 1586
@@ -31844,6 +32344,23 @@ Fore
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Refer: 1114125 -1 N 1 0 0 1 562.5 800 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFEB0
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0633
 Encoding: 1587 1587 1587
@@ -32321,6 +32838,23 @@ SplineSet
  748.8 260 748.8 260 748.8 184 c 0,12,13
 EndSplineSet
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFEEE
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0649
 Encoding: 1609 1609 1609
@@ -33491,6 +34025,23 @@ Fore
 Refer: 1557 1557 N 1 0 0 1 169.2 -450 2
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFB8D
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0692
 Encoding: 1682 1682 1682
@@ -33503,6 +34054,23 @@ Fore
 Refer: 1626 1626 N 1 0 0 1 169.2 -450 2
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uni0692.fina
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0693
 Encoding: 1683 1683 1683
@@ -33515,6 +34083,23 @@ Fore
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Refer: 1114142 -1 N 1 0 0 1 540 -500 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uni0693.fina
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0694
 Encoding: 1684 1684 1684
@@ -33527,6 +34112,23 @@ Fore
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Refer: 1114125 -1 N 1 0 0 1 738 -440 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uni0694.fina
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0695
 Encoding: 1685 1685 1685
@@ -33539,6 +34141,23 @@ Fore
 Refer: 1626 1626 N 1 0 0 1 466.2 -1762 2
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uni0695.fina
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0696
 Encoding: 1686 1686 1686
@@ -33552,6 +34171,23 @@ Refer: 1114125 -1 N 1 0 0 1 738 -440 2
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Refer: 1114125 -1 N 1 0 0 1 162 40 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uni0696.fina
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0697
 Encoding: 1687 1687 1687
@@ -33564,6 +34200,23 @@ Fore
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Refer: 1114126 -1 N 1 0 0 1 450 800 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uni0697.fina
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0698
 Encoding: 1688 1688 1688
@@ -33576,6 +34229,23 @@ Fore
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Refer: 1114127 -1 N 1 0 0 1 450 800 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFB8B
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0699
 Encoding: 1689 1689 1689
@@ -33588,6 +34258,23 @@ Fore
 Refer: 1585 1585 N 1 0 0 1 0 0 2
 Refer: 1114130 -1 N 1 0 0 1 450 1050 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uni0699.fina
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni069A
 Encoding: 1690 1690 1690
@@ -34285,6 +34972,23 @@ Fore
 Refer: 1626 1626 N 1 0 0 1 -10.8 -450 2
 Refer: 1608 1608 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFBDA
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni06C7
 Encoding: 1735 1735 1735
@@ -34297,6 +35001,23 @@ Fore
 Refer: 1615 1615 N 1 0 0 1 -82.8 -552 2
 Refer: 1608 1608 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFBD8
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni06C8
 Encoding: 1736 1736 1736
@@ -34309,6 +35030,23 @@ Fore
 Refer: 1648 1648 N 1 0 0 1 -18 -485 2
 Refer: 1608 1608 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFBDC
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni06CB
 Encoding: 1739 1739 1739
@@ -34321,6 +35059,23 @@ Fore
 Refer: 1114127 -1 N 1 0 0 1 270 800 2
 Refer: 1608 1608 N 1 0 0 1 0 0 2
 Substitution2: "'fina' Terminal Forms in Arabic lookup 5" uniFBDF
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni06CC
 Encoding: 1740 1740 1740
@@ -124013,6 +124768,23 @@ LayerCount: 2
 Fore
 Refer: 65198 65198 N 1 0 0 1 0 0 2
 Refer: 1114127 -1 N 1 0 0 1 450 800 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFB8C
 Encoding: 64396 64396 64396
@@ -124035,6 +124807,23 @@ LayerCount: 2
 Fore
 Refer: 65198 65198 N 1 0 0 1 0 0 2
 Refer: 1557 1557 N 1 0 0 1 169.2 -450 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFB8E
 Encoding: 64398 64398 64398
@@ -124474,6 +125263,23 @@ LayerCount: 2
 Fore
 Refer: 65262 65262 N 1 0 0 1 0 0 2
 Refer: 1615 1615 N 1 0 0 1 -82.8 -552 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFBD9
 Encoding: 64473 64473 64473
@@ -124496,6 +125302,23 @@ LayerCount: 2
 Fore
 Refer: 1626 1626 N 1 0 0 1 -10.8 -450 2
 Refer: 65262 65262 N 1 0 0 1 0 0 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFBDB
 Encoding: 64475 64475 64475
@@ -124518,6 +125341,23 @@ LayerCount: 2
 Fore
 Refer: 65262 65262 N 1 0 0 1 0 0 2
 Refer: 1648 1648 N 1 0 0 1 -18 -485 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFBDE
 Encoding: 64478 64478 64478
@@ -124540,6 +125380,23 @@ LayerCount: 2
 Fore
 Refer: 65262 65262 N 1 0 0 1 0 0 2
 Refer: 1114127 -1 N 1 0 0 1 270 800 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFBE4
 Encoding: 64484 64484 64484
@@ -125064,6 +125921,19 @@ LayerCount: 2
 Fore
 Refer: 65166 65166 N 1 0 0 1 0 0 2
 Refer: 1619 1619 N 1 0 0 1 -204.3 450 2
+PairPos2: "'kern' Characters that touch in Arabic" uni0622 dx=150 dy=0 dh=150 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06AF dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B0 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B0.init dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B1 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B2 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B2.init dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B3 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B4 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06B4.init dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB94 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB98 dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB9C dx=100 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFE83
 Encoding: 65155 65155 65155
@@ -125108,6 +125978,23 @@ LayerCount: 2
 Fore
 Refer: 65262 65262 N 1 0 0 1 0 0 2
 Refer: 1620 1620 N 1 0 0 1 -55.8 -450 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFE87
 Encoding: 65159 65159 65159
@@ -125665,6 +126552,23 @@ SplineSet
  616.5 216 616.5 216 616.5 288 c 0,23,24
  616.5 414 616.5 414 568.8 550 c 1,0,-1
 EndSplineSet
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFEAF
 Encoding: 65199 65199 65199
@@ -125687,6 +126591,23 @@ LayerCount: 2
 Fore
 Refer: 65198 65198 N 1 0 0 1 0 0 2
 Refer: 1114125 -1 N 1 0 0 1 562.5 800 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFEB1
 Encoding: 65201 65201 65201
@@ -127078,6 +127999,23 @@ SplineSet
  713.7 503 713.7 503 733.5 362 c 0,43,44
  745.2 279 745.2 279 748.8 184 c 1,12,-1
 EndSplineSet
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFEEF
 Encoding: 65263 65263 65263
@@ -153830,6 +154768,23 @@ LayerCount: 2
 Fore
 Refer: 1114189 -1 N 1 0 0 1 0 0 2
 Refer: 1626 1626 N 1 0 0 1 466.2 -1762 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniFEAE.fina.longstart
 Encoding: 1114189 -1 1114189
@@ -153936,6 +154891,23 @@ LayerCount: 2
 Fore
 Refer: 1626 1626 N 1 0 0 1 169.2 -450 2
 Refer: 65198 65198 N 1 0 0 1 0 0 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: l.alt
 Encoding: 1114197 -1 1114197
@@ -157242,6 +158214,23 @@ LayerCount: 2
 Fore
 Refer: 1114142 -1 N 1 0 0 1 540 -500 2
 Refer: 65198 65198 N 1 0 0 1 0 0 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0694.fina
 Encoding: 1114335 -1 1114335
@@ -157253,6 +158242,23 @@ LayerCount: 2
 Fore
 Refer: 1114125 -1 N 1 0 0 1 738 -440 2
 Refer: 65198 65198 N 1 0 0 1 0 0 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0696.fina
 Encoding: 1114336 -1 1114336
@@ -157265,6 +158271,23 @@ Fore
 Refer: 1114125 -1 N 1 0 0 1 162 40 2
 Refer: 1114125 -1 N 1 0 0 1 738 -440 2
 Refer: 65198 65198 N 1 0 0 1 0 0 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0697.fina
 Encoding: 1114337 -1 1114337
@@ -157276,6 +158299,23 @@ LayerCount: 2
 Fore
 Refer: 1114126 -1 N 1 0 0 1 450 800 2
 Refer: 65198 65198 N 1 0 0 1 0 0 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0699.fina
 Encoding: 1114338 -1 1114338
@@ -157287,6 +158327,23 @@ LayerCount: 2
 Fore
 Refer: 1114130 -1 N 1 0 0 1 450 1050 2
 Refer: 65198 65198 N 1 0 0 1 0 0 2
+PairPos2: "'kern' Characters that touch in Arabic" uni062C dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062D dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni062E dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0639 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni063A dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0681 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0682 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0683 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0684 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0685 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0686 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0687 dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0693 dx=120 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06A0 dx=90 dy=0 dh=90 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uni06BF dx=110 dy=0 dh=110 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' Characters that touch in Arabic" uniFB5C dx=50 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni069A.fina
 Encoding: 1114339 -1 1114339

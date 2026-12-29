@@ -12,6 +12,9 @@ def read_kerning(font):
         if kind == "gpos_pair" and "kern" in [feature[0] for feature in features]:
             lookups.append([])
             for subtable in font.getLookupSubtables(lookup):
+                # Hebrew and Arabic are kerned by pairs instead
+                if not font.isKerningClass(subtable):
+                    continue
                 firsts, seconds, offsets = font.getKerningClass(subtable)
                 lookups[-1].append((
                     {name: i for i, names in enumerate(firsts) for name in names or ()},
@@ -81,7 +84,7 @@ def kerning_problems(font):
         yield "ldot and l are too close"
 
     # These letters ran into each other, as in everywhere, KAYAK and MARKT.
-    for first, second in "ry", "rv", "yw", "vv", "KA", "KT", "TT", "VV":
+    for first, second in "ry", "rv", "yw", "vv", "KA", "KT", "TT", "VV", "fV", "qj":
         if gap(first, second) < 10:
             yield "%s and %s are too close" % (first, second)
 
