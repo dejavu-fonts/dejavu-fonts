@@ -27,10 +27,11 @@ def read_kerning(font):
         done = set()
         for subtable in font.getLookupSubtables(lookup):
             if not font.isKerningClass(subtable):
-                # Only Hebrew and Arabic, where the first letter is on the right
+                # In Hebrew and Arabic, the first letter is on the right.
+                step = -1 if "right_to_left" in flags else 1
                 for glyph in font.glyphs():
                     for pair in glyph.getPosSub(subtable):
-                        key = pair[2], glyph.glyphname
+                        key = (glyph.glyphname, pair[2])[::step]
                         kerning[key] = kerning.get(key, 0) + pair[5]
                 continue
             firsts, seconds, offsets = font.getKerningClass(subtable)

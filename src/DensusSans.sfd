@@ -97,6 +97,7 @@ Lookup: 258 0 0 "'kern' Small letters around T and Y"  {"'kern' Small letters ar
 Lookup: 258 0 0 "'kern' Characters after letters with a mark on the right"  {"'kern' Characters after letters with a mark on the right"  } ['kern' ('latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Characters that touch"  {"'kern' Characters that touch in Latin"  "'kern' Characters that touch in Greek"  "'kern' Characters that touch in Cyrillic"  } ['kern' ('cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Rare characters that touch"  {"'kern' Rare characters that touch-1"  "'kern' Rare characters that touch-2"  "'kern' Rare characters that touch-3"  "'kern' Rare characters that touch-4"  "'kern' Rare characters that touch-5"  "'kern' Rare characters that touch-6"  "'kern' Rare characters that touch-7"  "'kern' Rare characters that touch-8"  "'kern' Rare characters that touch-9"  "'kern' Rare characters that touch-10"  "'kern' Rare characters that touch-11"  "'kern' Rare characters that touch-12"  "'kern' Rare characters that touch-13"  "'kern' Rare characters that touch-14"  "'kern' Rare characters that touch-15"  "'kern' Rare characters that touch-16"  "'kern' Rare characters that touch-17"  "'kern' Rare characters that touch-18"  "'kern' Rare characters that touch-19"  "'kern' Rare characters that touch-20"  "'kern' Rare characters that touch-21"  "'kern' Rare characters that touch-22"  "'kern' Rare characters that touch-23"  "'kern' Rare characters that touch-24"  } ['kern' ('DFLT' <'dflt' > 'arab' <'KUR ' 'SND ' 'URD ' 'dflt' > 'armn' <'dflt' > 'brai' <'dflt' > 'cans' <'dflt' > 'cher' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'geor' <'dflt' > 'grek' <'dflt' > 'hani' <'dflt' > 'hebr' <'dflt' > 'kana' <'dflt' > 'lao ' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > 'math' <'dflt' > 'nko ' <'dflt' > 'ogam' <'dflt' > 'runr' <'dflt' > 'tfng' <'dflt' > 'thai' <'dflt' > ) ]
+Lookup: 258 0 0 "'kern' More characters that touch"  {"'kern' More characters that touch"  } ['kern' ('DFLT' <'dflt' > 'arab' <'KUR ' 'SND ' 'URD ' 'dflt' > 'armn' <'dflt' > 'brai' <'dflt' > 'cans' <'dflt' > 'cher' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'geor' <'dflt' > 'grek' <'dflt' > 'hani' <'dflt' > 'hebr' <'dflt' > 'kana' <'dflt' > 'lao ' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > 'math' <'dflt' > 'nko ' <'dflt' > 'ogam' <'dflt' > 'runr' <'dflt' > 'tfng' <'dflt' > 'thai' <'dflt' > ) ]
 Lookup: 258 1 0 "'kern' Characters that touch in Arabic"  {"'kern' Characters that touch in Arabic"  } ['kern' ('arab' <'KUR ' 'SND ' 'URD ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Tone Letters"  {"'kern' Tone Letters-1"  } ['kern' ('DFLT' <'dflt' > 'arab' <'KUR ' 'SND ' 'URD ' 'dflt' > 'armn' <'dflt' > 'brai' <'dflt' > 'cans' <'dflt' > 'cher' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'geor' <'dflt' > 'grek' <'dflt' > 'hani' <'dflt' > 'hebr' <'dflt' > 'kana' <'dflt' > 'lao ' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > 'math' <'dflt' > 'nko ' <'dflt' > 'ogam' <'dflt' > 'runr' <'dflt' > 'tfng' <'dflt' > 'thai' <'dflt' > ) ]
 MarkAttachClasses: 5
@@ -1532,6 +1533,7 @@ SplineSet
  853.2 450 853.2 450 797.85 502 c 128,-1,47
  742.5 554 742.5 554 622.8 578 c 1,41,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: percent
 Encoding: 37 37 37
@@ -1628,6 +1630,7 @@ SplineSet
  440.1 1112 440.1 1112 466.65 1060.5 c 128,-1,48
  493.2 1009 493.2 1009 575.1 915 c 2,10,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: quotesingle
 Encoding: 39 39 39
@@ -1793,6 +1796,17 @@ SplineSet
  468 1493 l 1,0,-1
 EndSplineSet
 PairPos2: "'kern' Characters that touch in Arabic" uni0695 dx=70 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F0D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F1D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F2D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F3D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F4D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F5D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F6D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F8D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1F9D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1FAD dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1FD0 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: zero
 Encoding: 48 48 48
@@ -2627,6 +2641,25 @@ SplineSet
  180.9 0 l 1,10,-1
  180.9 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: L
 Encoding: 76 76 76
@@ -2943,6 +2976,7 @@ SplineSet
  733.5 0 l 1,6,-1
  527.4 0 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: W
 Encoding: 87 87 87
@@ -3017,6 +3051,7 @@ SplineSet
  471.6 711 l 1,8,-1
  -3.59961 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uniA780 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Z
 Encoding: 90 90 90
@@ -3095,6 +3130,7 @@ PairPos2: "'kern' Characters that touch in Arabic" uniFB98 dx=30 dy=0 dh=30 dv=0
 PairPos2: "'kern' Characters that touch in Arabic" uniFB9C dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Characters that touch in Arabic" uniFBD5 dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
 PairPos2: "'kern' Characters that touch in Arabic" uniFEDB dx=30 dy=0 dh=30 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" slash dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: bracketright
 Encoding: 93 93 93
@@ -3376,6 +3412,7 @@ SplineSet
  357.3 1556 357.3 1556 527.4 1556 c 2,19,-1
  684 1556 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1D42 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: g
 Encoding: 103 103 103
@@ -3449,6 +3486,7 @@ SplineSet
  833.4 1147 833.4 1147 922.5 1027.5 c 128,-1,19
  1011.6 908 1011.6 908 1011.6 676 c 2,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: i
 Encoding: 105 105 105
@@ -3587,6 +3625,7 @@ SplineSet
  767.7 1147 767.7 1147 844.65 1085 c 128,-1,34
  921.6 1023 921.6 1023 958.5 905 c 1,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: n
 Encoding: 110 110 110
@@ -3617,6 +3656,7 @@ SplineSet
  833.4 1147 833.4 1147 922.5 1027.5 c 128,-1,19
  1011.6 908 1011.6 908 1011.6 676 c 2,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: o
 Encoding: 111 111 111
@@ -3922,6 +3962,7 @@ SplineSet
  816.3 1120 l 1,11,-1
  1011.6 1120 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: y
 Encoding: 121 121 121
@@ -4280,6 +4321,7 @@ SplineSet
  1048.5 578 l 1,24,-1
  1048.5 455 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1F32 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: brokenbar
 Encoding: 166 166 166
@@ -5193,6 +5235,10 @@ LayerCount: 2
 Fore
 Refer: 73 73 N 1 0 0 1 0 0 3
 Refer: 1114118 -1 N 1 0 0 1 733.5 373 2
+PairPos2: "'kern' More characters that touch" uni020A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E27 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0209 dx=0 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Idieresis
 Encoding: 207 207 207
@@ -5204,6 +5250,7 @@ LayerCount: 2
 Fore
 Refer: 73 73 N 1 0 0 1 0 0 3
 Refer: 1114114 -1 N 1 0 0 1 733.5 373 2
+PairPos2: "'kern' More characters that touch" hcircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Eth
 Encoding: 208 208 208
@@ -5673,6 +5720,15 @@ LayerCount: 2
 Fore
 Refer: 305 305 N 1 0 0 1 0 0 3
 Refer: 710 710 N 1 0 0 1 -204.3 0 2
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02B6 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D57 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DB5 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA764 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: idieresis
 Encoding: 239 239 239
@@ -5684,6 +5740,10 @@ LayerCount: 2
 Fore
 Refer: 305 305 N 1 0 0 1 0 0 3
 Refer: 168 168 N 1 0 0 1 -204.3 0 2
+PairPos2: "'kern' More characters that touch" V dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E7C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E7E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA741 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: eth
 Encoding: 240 240 240
@@ -5737,6 +5797,7 @@ LayerCount: 2
 Fore
 Refer: 110 110 N 1 0 0 1 0 0 3
 Refer: 732 732 N 1 0 0 1 136.8 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: ograve
 Encoding: 242 242 242
@@ -5994,6 +6055,8 @@ LayerCount: 2
 Fore
 Refer: 65 65 N 1 0 0 1 0 0 3
 Refer: 731 731 N 1 0 0 1 666 0 2
+PairPos2: "'kern' More characters that touch" uni1D1F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E3D dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: aogonek
 Encoding: 261 261 261
@@ -6103,6 +6166,11 @@ LayerCount: 2
 Fore
 Refer: 100 100 N 1 0 0 1 0 0 3
 Refer: 1114113 -1 N 1 0 0 1 1170 0 2
+PairPos2: "'kern' More characters that touch" uni02E0 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D4E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA5 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DB9 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA7FE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Dcroat
 Encoding: 272 272 272
@@ -6151,6 +6219,7 @@ SplineSet
  423 993 423 993 347.85 877.5 c 128,-1,36
  272.7 762 272.7 762 272.7 559 c 0,25,26
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni020B dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Emacron
 Encoding: 274 274 274
@@ -6217,6 +6286,7 @@ LayerCount: 2
 Fore
 Refer: 69 69 N 1 0 0 1 0 0 3
 Refer: 731 731 N 1 0 0 1 414 0 2
+PairPos2: "'kern' More characters that touch" florin dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: eogonek
 Encoding: 281 281 281
@@ -6334,6 +6404,7 @@ LayerCount: 2
 Fore
 Refer: 1114118 -1 N 1 0 0 1 711 373 2
 Refer: 104 104 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Hbar
 Encoding: 294 294 294
@@ -6429,6 +6500,7 @@ LayerCount: 2
 Fore
 Refer: 732 732 N 1 0 0 1 -204.3 0 2
 Refer: 305 305 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1D42 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Imacron
 Encoding: 298 298 298
@@ -6493,6 +6565,7 @@ Fore
 Refer: 731 731 N 1 0 0 1 -163.8 0 2
 Refer: 105 105 N 1 0 0 1 0 0 3
 Substitution2: "Single Substitution - Dotless Form" iogonek.dotless
+PairPos2: "'kern' More characters that touch" uni1E2D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Idotaccent
 Encoding: 304 304 304
@@ -6553,6 +6626,7 @@ LayerCount: 2
 Fore
 Refer: 1114118 -1 N 1 0 0 1 732.6 373 2
 Refer: 74 74 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni0209 dx=0 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: jcircumflex
 Encoding: 309 309 309
@@ -6562,6 +6636,15 @@ LayerCount: 2
 Fore
 Refer: 710 710 N 1 0 0 1 -204.3 0 2
 Refer: 567 567 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02B6 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D57 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DB5 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA764 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Kcommaaccent
 Encoding: 310 310 310
@@ -6571,6 +6654,25 @@ LayerCount: 2
 Fore
 Refer: 806 806 N 1 0 0 1 1176.3 10 2
 Refer: 75 75 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: kcommaaccent
 Encoding: 311 311 311
@@ -6657,6 +6759,8 @@ LayerCount: 2
 Fore
 Refer: 1114113 -1 N 1 0 0 1 512.1 2 2
 Refer: 108 108 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni02AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AF dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Ldot
 Encoding: 319 319 319
@@ -6739,6 +6843,7 @@ LayerCount: 2
 Fore
 Refer: 180 180 N 1 0 0 1 59.85 7 2
 Refer: 110 110 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Ncommaaccent
 Encoding: 325 325 325
@@ -6757,6 +6862,7 @@ LayerCount: 2
 Fore
 Refer: 806 806 N 1 0 0 1 1051.65 10 2
 Refer: 110 110 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Ncaron
 Encoding: 327 327 327
@@ -6775,6 +6881,7 @@ LayerCount: 2
 Fore
 Refer: 110 110 N 1 0 0 1 0 0 3
 Refer: 711 711 N 1 0 0 1 126.9 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: napostrophe
 Encoding: 329 329 329
@@ -6853,6 +6960,7 @@ SplineSet
  833.4 1147 833.4 1147 922.5 1028 c 0,30,31
  1011.6 908 1011.6 908 1011.6 676 c 2,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Omacron
 Encoding: 332 332 332
@@ -7011,6 +7119,8 @@ LayerCount: 2
 Fore
 Refer: 180 180 N 1 0 0 1 59.4 7 2
 Refer: 114 114 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni02AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AF dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Rcommaaccent
 Encoding: 342 342 342
@@ -7594,6 +7704,7 @@ SplineSet
  747 125 747 125 822.15 240.5 c 0,37,38
  897.3 356 897.3 356 897.3 559 c 0,23,24
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0184
 Encoding: 388 388 388
@@ -7726,6 +7837,7 @@ SplineSet
  1286.1 1722 1286.1 1722 1236.6 1647 c 128,-1,36
  1187.1 1572 1187.1 1572 1187.1 1378 c 2,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni0209 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0188
 Encoding: 392 392 392
@@ -7801,6 +7913,7 @@ SplineSet
  -94.5 1330.01 -94.5 1330.01 -8.09961 1411.5 c 128,-1,26
  78.3066 1493 78.3066 1493 270.9 1493 c 2,9,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni018B
 Encoding: 395 395 395
@@ -8137,6 +8250,7 @@ SplineSet
  207 1493 l 1,37,-1
  632.7 630.685 l 1,16,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0195
 Encoding: 405 405 405
@@ -8225,6 +8339,7 @@ SplineSet
  180.9 747 l 1,11,-1
  180.9 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Lslash dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0198
 Encoding: 408 408 408
@@ -8404,6 +8519,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 951 951 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni019F
 Encoding: 415 415 415
@@ -8888,6 +9004,10 @@ LayerCount: 2
 Fore
 Refer: 795 795 N 1 0 0 1 1135.8 11 2
 Refer: 117 117 N 1 0 0 1 1.8 0 2
+PairPos2: "'kern' More characters that touch" uni0295 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02A2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D46 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni01B1
 Encoding: 433 433 433
@@ -9017,6 +9137,7 @@ SplineSet
  955.827 902.025 955.827 902.025 946.8 877 c 2,31,-1
  593.1 -104 l 1,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Euro dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni01B5
 Encoding: 437 437 437
@@ -9515,6 +9636,7 @@ Fore
 Refer: 106 106 N 1 0 0 1 1207.8 0 2
 Refer: 78 78 N 1 0 0 1 0 0 2
 LCarets2: 1 0 
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni01CC
 Encoding: 460 460 460
@@ -9850,6 +9972,30 @@ LayerCount: 2
 Fore
 Refer: 1114119 -1 N 1 0 0 1 1067.4 373 2
 Refer: 75 75 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" T dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcaron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni021A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni01E9
 Encoding: 489 489 489
@@ -9923,6 +10069,7 @@ LayerCount: 2
 Fore
 Refer: 711 711 N 1 0 0 1 -197.1 0 2
 Refer: 567 567 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" idieresis dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni01F1
 Encoding: 497 497 497
@@ -10044,6 +10191,7 @@ LayerCount: 2
 Fore
 Refer: 110 110 N 1 0 0 1 0 0 3
 Refer: 96 96 N 1 0 0 1 252 -2 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Aringacute
 Encoding: 506 506 506
@@ -10170,6 +10318,7 @@ LayerCount: 2
 Fore
 Refer: 785 785 N 1 0 0 1 1073.7 0 2
 Refer: 101 101 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0208
 Encoding: 520 520 520
@@ -10181,6 +10330,7 @@ LayerCount: 2
 Fore
 Refer: 73 73 N 1 0 0 1 0 0 3
 Refer: 1114124 -1 N 1 0 0 1 771.3 378 2
+PairPos2: "'kern' More characters that touch" uni1E97 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0209
 Encoding: 521 521 521
@@ -10192,6 +10342,12 @@ LayerCount: 2
 Fore
 Refer: 783 783 N 1 0 0 1 783 -3 2
 Refer: 305 305 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni02AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AF dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D40 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D44 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni020A
 Encoding: 522 522 522
@@ -10214,6 +10370,8 @@ LayerCount: 2
 Fore
 Refer: 785 785 N 1 0 0 1 723.6 0 2
 Refer: 305 305 N 1 0 0 1 -0.45 0 3
+PairPos2: "'kern' More characters that touch" uni0180 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EFB dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni020C
 Encoding: 524 524 524
@@ -10474,6 +10632,7 @@ LayerCount: 2
 Fore
 Refer: 1114119 -1 N 1 0 0 1 720.9 373 2
 Refer: 104 104 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0220
 Encoding: 544 544 544
@@ -10500,6 +10659,7 @@ SplineSet
  993.6 -426 l 25,19,-1
  993.6 895 l 2,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0221
 Encoding: 545 545 545
@@ -11274,6 +11434,7 @@ SplineSet
  101.7 973 l 1,24,-1
  101.7 1120 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1E29 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0241
 Encoding: 577 577 577
@@ -11661,6 +11822,7 @@ SplineSet
  423 993 423 993 347.85 877.5 c 128,-1,36
  272.7 762 272.7 762 272.7 559 c 0,25,26
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1D1F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni024C
 Encoding: 588 588 588
@@ -11768,6 +11930,7 @@ SplineSet
  564.3 879 l 1,20,-1
  700.2 1105 l 1,18,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uniA741 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni024F
 Encoding: 591 591 591
@@ -12072,6 +12235,7 @@ SplineSet
  423 993 423 993 347.85 877.5 c 128,-1,36
  272.7 762 272.7 762 272.7 559 c 0,25,26
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1D1F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0257
 Encoding: 599 599 599
@@ -12225,6 +12389,7 @@ SplineSet
  1134 664 1134 664 1134.16 864 c 1,52,-1
  1008.16 783.111 l 1,11,12
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni2C62 dx=0 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni025B
 Encoding: 603 603 603
@@ -12298,6 +12463,7 @@ SplineSet
  793.8 698 l 17,61,62
  736.102 628 736.102 628 635.4 604 c 1,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni2C62 dx=0 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni025E
 Encoding: 606 606 606
@@ -12621,6 +12787,7 @@ SplineSet
  833.4 1147 833.4 1147 922.5 1027.5 c 128,-1,27
  1011.6 908 1011.6 908 1011.6 676 c 2,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0267
 Encoding: 615 615 615
@@ -12659,6 +12826,7 @@ SplineSet
  833.4 1147 833.4 1147 922.5 1027.5 c 128,-1,33
  1011.6 908 1011.6 908 1011.6 676 c 2,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0268
 Encoding: 616 616 616
@@ -12692,6 +12860,10 @@ SplineSet
  174.6 1556 l 1,12,-1
 EndSplineSet
 Substitution2: "Single Substitution - Dotless Form" uni0268.dotless
+PairPos2: "'kern' More characters that touch" uni02B2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA1 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DAE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DB4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0269
 Encoding: 617 617 617
@@ -12791,6 +12963,7 @@ SplineSet
  221.4 786 221.4 786 304.2 786 c 2,24,-1
  361.617 786 l 1,18,19
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni026D
 Encoding: 621 621 621
@@ -12890,6 +13063,7 @@ SplineSet
  1038.6 -26 1038.6 -26 961.2 36 c 0,37,38
  884.7 98 884.7 98 847.8 216 c 1,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0270
 Encoding: 624 624 624
@@ -12929,6 +13103,7 @@ SplineSet
  1038.6 -26 1038.6 -26 961.2 36 c 0,37,38
  884.7 98 884.7 98 847.8 216 c 1,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0271
 Encoding: 625 625 625
@@ -12974,6 +13149,7 @@ SplineSet
  767.702 1147 767.702 1147 844.2 1085 c 0,47,48
  921.6 1023 921.6 1023 958.5 905 c 1,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0272
 Encoding: 626 626 626
@@ -13064,6 +13240,7 @@ SplineSet
  161.1 0 l 1,9,-1
  161.1 1120 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0275
 Encoding: 629 629 629
@@ -13621,6 +13798,7 @@ SplineSet
  109.8 -270 109.8 -270 139.5 -222 c 0,30,31
  154.394 -197.93 154.394 -197.93 162 -154 c 1,23,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1D42 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0287
 Encoding: 647 647 647
@@ -13719,6 +13897,10 @@ SplineSet
  674.1 131 674.1 131 754.241 224 c 128,-1,30
  834.382 317 834.382 317 834.382 451 c 1,23,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Euro dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D0C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E9C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA7A4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni028A
 Encoding: 650 650 650
@@ -13907,6 +14089,8 @@ SplineSet
  101.7 973 l 1,19,-1
  101.7 1120 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" rcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D85 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0291
 Encoding: 657 657 657
@@ -15134,6 +15318,7 @@ SplineSet
  460.8 1308 460.8 1308 477 1305 c 1,17,-1
  477 1199 l 1,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni02B4
 Encoding: 692 692 692
@@ -18281,6 +18466,8 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 75 75 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1FE8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1FE9 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Lambda
 Encoding: 923 923 923
@@ -18392,6 +18579,8 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 84 84 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1FFB dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Upsilon
 Encoding: 933 933 933
@@ -18402,6 +18591,7 @@ Fore
 Refer: 89 89 N 1 0 0 1 0 0 3
 Substitution2: "'salt' Stylistic Alternatives in Greek lookup 26" Upsilon1
 Substitution2: "'aalt' Access All Alternates in Greek lookup 25" Upsilon1
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Phi
 Encoding: 934 934 934
@@ -18530,6 +18720,7 @@ Refer: 1114114 -1 N 1 0 0 1 1023.3 373 2
 Refer: 933 933 N 1 0 0 1 0 0 3
 Substitution2: "'salt' Stylistic Alternatives in Greek lookup 26" uni03D4
 Substitution2: "'aalt' Access All Alternates in Greek lookup 25" uni03D4
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: alphatonos
 Encoding: 940 940 940
@@ -19353,6 +19544,11 @@ SplineSet
  180.9 0 l 1,12,-1
  180.9 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Tau dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Upsilon dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Upsilondieresis dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1FE8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1FE9 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni03D0
 Encoding: 976 976 976
@@ -19463,6 +19659,9 @@ LayerCount: 2
 Fore
 Refer: 900 900 N 1 0 0 1 -361.8 0 2
 Refer: 978 978 N 1 0 0 1 302.4 0 2
+PairPos2: "'kern' More characters that touch" Upsilontonos dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni03D3 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1FEB dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni03D4
 Encoding: 980 980 980
@@ -19847,6 +20046,7 @@ SplineSet
  905.4 -18 905.4 -18 819 228 c 2,22,-1
  790.2 308 l 9,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni037F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni03E2
 Encoding: 994 994 994
@@ -21706,6 +21906,7 @@ SplineSet
  96.2998 147 l 1,22,-1
  158.4 147 l 17,7,8
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni0408 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0435
 Encoding: 1077 1077 1077
@@ -22422,6 +22623,9 @@ AnchorPoint: "above" 258.3 1583 basechar 0
 LayerCount: 2
 Fore
 Refer: 239 239 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni0470 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0474 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0476 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0458
 Encoding: 1112 1112 1112
@@ -24339,6 +24543,7 @@ SplineSet
  180.9 0 l 1,15,-1
  180.9 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni04D4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni049B
 Encoding: 1179 1179 1179
@@ -24567,6 +24772,7 @@ SplineSet
  180.9 0 l 1,15,-1
  180.9 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" slash dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni04A3
 Encoding: 1187 1187 1187
@@ -25170,6 +25376,7 @@ SplineSet
  921.6 1120 l 1,21,-1
  921.6 153 l 25,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" slash dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni04B8
 Encoding: 1208 1208 1208
@@ -25481,6 +25688,15 @@ SplineSet
  1199.7 1493 l 1,28,-1
  612.9 881 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni0402 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni040B dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0422 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni04AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni04AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni04B4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni050E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA68A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA68C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni04C4
 Encoding: 1220 1220 1220
@@ -29427,6 +29643,7 @@ SplineSet
  979.2 211 979.2 211 1009.8 263.5 c 128,-1,61
  1040.4 316 1040.4 316 1051.2 399 c 1,46,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Euro dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni056A
 Encoding: 1386 1386 1386
@@ -29732,6 +29949,7 @@ SplineSet
  1011.6 -266 l 1,21,-1
  1203.3 -266 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni0584 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0573
 Encoding: 1395 1395 1395
@@ -38862,6 +39080,7 @@ SplineSet
  819.9 -138 819.9 -138 892.8 -94 c 1,85,-1
  892.8 24 l 1,78,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" slash dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni0ED9
 Encoding: 3801 3801 3801
@@ -42715,6 +42934,10 @@ LayerCount: 2
 Fore
 Refer: 86 86 N 1 0 0 1 0 0 3
 Refer: 5159 5159 N 1 0 0 1 1066.5 0 2
+PairPos2: "'kern' More characters that touch" Euro dx=0 dy=0 dh=170 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" hyphen dx=0 dy=0 dh=120 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" percent dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" perthousand dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni143C
 Encoding: 5180 5180 5180
@@ -50763,6 +50986,7 @@ SplineSet
  198 -29 198 -29 133.65 -7 c 128,-1,20
  69.2998 15 69.2998 15 0 61 c 1,4,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1D0B
 Encoding: 7435 7435 7435
@@ -51616,6 +51840,10 @@ SplineSet
  558 745 558 745 605.7 755 c 128,-1,29
  653.4 765 653.4 765 691.2 787 c 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni0181 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni018A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01A4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA7AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1D34
 Encoding: 7476 7476 7476
@@ -51693,6 +51921,10 @@ SplineSet
  114.3 668 l 1,10,-1
  114.3 1504 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02B6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D40 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=70 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1D38
 Encoding: 7480 7480 7480
@@ -51923,6 +52155,8 @@ SplineSet
  -3.59961 1409 l 1,7,-1
  -3.59961 1504 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uniA764 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA765 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1D41
 Encoding: 7489 7489 7489
@@ -52918,6 +53152,9 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 691 691 N 1 0 0 1 0 -668 3
+PairPos2: "'kern' More characters that touch" uni1E9C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA7A4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA7A8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1D64
 Encoding: 7524 7524 7524
@@ -53144,6 +53381,7 @@ SplineSet
  339.3 154 l 1,17,-1
  503.1 154 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1D9B
 Encoding: 7579 7579 7579
@@ -53592,6 +53830,7 @@ SplineSet
  109.8 537 109.8 537 109.8 657 c 2,15,-1
  109.8 740 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1DAA
 Encoding: 7594 7594 7594
@@ -54707,6 +54946,7 @@ LayerCount: 2
 Fore
 Refer: 775 775 N 1 0 0 1 892.8 373 2
 Refer: 102 102 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1D42 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E20
 Encoding: 7712 7712 7712
@@ -54743,6 +54983,7 @@ LayerCount: 2
 Fore
 Refer: 775 775 N 1 0 0 1 711 318 2
 Refer: 104 104 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E24
 Encoding: 7716 7716 7716
@@ -54761,6 +55002,7 @@ LayerCount: 2
 Fore
 Refer: 803 803 N 1 0 0 1 1050.3 0 2
 Refer: 104 104 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E26
 Encoding: 7718 7718 7718
@@ -54779,6 +55021,7 @@ LayerCount: 2
 Fore
 Refer: 776 776 N 1 0 0 1 711 318 2
 Refer: 104 104 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E28
 Encoding: 7720 7720 7720
@@ -54797,6 +55040,7 @@ LayerCount: 2
 Fore
 Refer: 104 104 N 1 0 0 1 0 0 3
 Refer: 184 184 N 1 0 0 1 -260.1 -1 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E2A
 Encoding: 7722 7722 7722
@@ -54815,6 +55059,7 @@ LayerCount: 2
 Fore
 Refer: 104 104 N 1 0 0 1 0 0 3
 Refer: 814 814 N 1 0 0 1 1055.7 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E2C
 Encoding: 7724 7724 7724
@@ -54845,6 +55090,9 @@ LayerCount: 2
 Fore
 Refer: 73 73 N 1 0 0 1 0 0 3
 Refer: 1114168 -1 N 1 0 0 1 -356.4 0 2
+PairPos2: "'kern' More characters that touch" Ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Icircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0209 dx=0 dy=0 dh=100 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E2F
 Encoding: 7727 7727 7727
@@ -54856,6 +55104,12 @@ LayerCount: 2
 Fore
 Refer: 305 305 N 1 0 0 1 0 0 3
 Refer: 1114168 -1 N 1 0 0 1 -373.5 -324 2
+PairPos2: "'kern' More characters that touch" Ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" V dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E7C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E7E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA741 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E30
 Encoding: 7728 7728 7728
@@ -54865,6 +55119,30 @@ LayerCount: 2
 Fore
 Refer: 1114115 -1 N 1 0 0 1 1125 374 2
 Refer: 75 75 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" T dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcaron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni021A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E31
 Encoding: 7729 7729 7729
@@ -54883,6 +55161,30 @@ LayerCount: 2
 Fore
 Refer: 75 75 N 1 0 0 1 0 0 3
 Refer: 803 803 N 1 0 0 1 1119.6 0 2
+PairPos2: "'kern' More characters that touch" T dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcaron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni021A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E33
 Encoding: 7731 7731 7731
@@ -54901,6 +55203,30 @@ LayerCount: 2
 Fore
 Refer: 75 75 N 1 0 0 1 0 0 3
 Refer: 717 717 N 1 0 0 1 242.1 0 2
+PairPos2: "'kern' More characters that touch" T dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcaron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni021A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E35
 Encoding: 7733 7733 7733
@@ -55001,6 +55327,7 @@ LayerCount: 2
 Fore
 Refer: 109 109 N 1 0 0 1 0 0 3
 Refer: 180 180 N 1 0 0 1 363.6 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E40
 Encoding: 7744 7744 7744
@@ -55019,6 +55346,7 @@ LayerCount: 2
 Fore
 Refer: 775 775 N 1 0 0 1 1361.7 0 2
 Refer: 109 109 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E42
 Encoding: 7746 7746 7746
@@ -55037,6 +55365,7 @@ LayerCount: 2
 Fore
 Refer: 803 803 N 1 0 0 1 1358.55 0 2
 Refer: 109 109 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E44
 Encoding: 7748 7748 7748
@@ -55055,6 +55384,7 @@ LayerCount: 2
 Fore
 Refer: 775 775 N 1 0 0 1 1044.9 0 2
 Refer: 110 110 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E46
 Encoding: 7750 7750 7750
@@ -55073,6 +55403,7 @@ LayerCount: 2
 Fore
 Refer: 803 803 N 1 0 0 1 1050.3 0 2
 Refer: 110 110 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E48
 Encoding: 7752 7752 7752
@@ -55091,6 +55422,7 @@ LayerCount: 2
 Fore
 Refer: 110 110 N 1 0 0 1 0 0 3
 Refer: 717 717 N 1 0 0 1 126 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E4A
 Encoding: 7754 7754 7754
@@ -55109,6 +55441,7 @@ LayerCount: 2
 Fore
 Refer: 710 710 N 1 0 0 1 134.1 -1754 2
 Refer: 110 110 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E4C
 Encoding: 7756 7756 7756
@@ -55272,6 +55605,12 @@ LayerCount: 2
 Fore
 Refer: 175 175 N 1 0 0 1 21.15 -1 2
 Refer: 7771 7771 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni01B3 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E5E
 Encoding: 7774 7774 7774
@@ -55454,6 +55793,15 @@ LayerCount: 2
 Fore
 Refer: 710 710 N 1 0 0 1 -22.05 -1754 2
 Refer: 116 116 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" dotlessj dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" j dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" jcircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01F0 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0249 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni025F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0272 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0283 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0284 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E72
 Encoding: 7794 7794 7794
@@ -55553,6 +55901,9 @@ LayerCount: 2
 Fore
 Refer: 86 86 N 1 0 0 1 0 0 3
 Refer: 732 732 N 1 0 0 1 213.3 326 2
+PairPos2: "'kern' More characters that touch" idieresis dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" imacron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E7D
 Encoding: 7805 7805 7805
@@ -55571,6 +55922,9 @@ LayerCount: 2
 Fore
 Refer: 86 86 N 1 0 0 1 0 0 2
 Refer: 803 803 N 1 0 0 1 1090.8 0 2
+PairPos2: "'kern' More characters that touch" idieresis dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" imacron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E7F
 Encoding: 7807 7807 7807
@@ -55685,6 +56039,7 @@ LayerCount: 2
 Fore
 Refer: 1114122 -1 N 1 0 0 1 1103.4 371.012 2
 Refer: 88 88 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E8B
 Encoding: 7819 7819 7819
@@ -55694,6 +56049,7 @@ LayerCount: 2
 Fore
 Refer: 775 775 N 1 0 0 1 1009.8 0 2
 Refer: 120 120 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E8C
 Encoding: 7820 7820 7820
@@ -55703,6 +56059,7 @@ LayerCount: 2
 Fore
 Refer: 88 88 N 1 0 0 1 0 0 3
 Refer: 168 168 N 1 0 0 1 181.8 318 2
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E8D
 Encoding: 7821 7821 7821
@@ -55712,6 +56069,7 @@ LayerCount: 2
 Fore
 Refer: 120 120 N 1 0 0 1 0 0 3
 Refer: 168 168 N 1 0 0 1 91.8 0 2
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E8E
 Encoding: 7822 7822 7822
@@ -55793,6 +56151,7 @@ LayerCount: 2
 Fore
 Refer: 104 104 N 1 0 0 1 0 0 3
 Refer: 717 717 N 1 0 0 1 91.8 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E97
 Encoding: 7831 7831 7831
@@ -55829,6 +56188,22 @@ LayerCount: 2
 Fore
 Refer: 97 97 N 1 0 0 1 0 0 3
 Refer: 702 702 N 1 0 0 1 887.4 0 2
+PairPos2: "'kern' More characters that touch" uni02B2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D2E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D30 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D31 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D34 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D35 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D37 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D38 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D39 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D3A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D3B dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D3E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D3F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D4B dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA1 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DAE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1E9B
 Encoding: 7835 7835 7835
@@ -56034,6 +56409,7 @@ LayerCount: 2
 Fore
 Refer: 97 97 N 1 0 0 1 0 0 2
 Refer: 1114178 -1 N 1 0 0 1 -97.2 -372 2
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1EA8
 Encoding: 7848 7848 7848
@@ -56250,6 +56626,8 @@ LayerCount: 2
 Fore
 Refer: 1114177 -1 N 1 0 0 1 -43.4997 -373 2
 Refer: 101 101 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E39 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1EC0
 Encoding: 7872 7872 7872
@@ -56286,6 +56664,7 @@ LayerCount: 2
 Fore
 Refer: 101 101 N 1 0 0 1 0 0 2
 Refer: 1114184 -1 N 1 0 0 1 -43.2 -373 2
+PairPos2: "'kern' More characters that touch" Itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1EC4
 Encoding: 7876 7876 7876
@@ -56418,6 +56797,8 @@ LayerCount: 2
 Fore
 Refer: 1114177 -1 N 1 0 0 1 -66.8997 -373 2
 Refer: 111 111 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" Itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E27 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1ED2
 Encoding: 7890 7890 7890
@@ -56635,6 +57016,10 @@ LayerCount: 2
 Fore
 Refer: 180 180 N 1 0 0 1 110.7 0 2
 Refer: 432 432 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni0295 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02A2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D46 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1EEA
 Encoding: 7914 7914 7914
@@ -56653,6 +57038,10 @@ LayerCount: 2
 Fore
 Refer: 96 96 N 1 0 0 1 110.7 0 2
 Refer: 432 432 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni0295 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02A2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D46 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1EEC
 Encoding: 7916 7916 7916
@@ -56671,6 +57060,10 @@ LayerCount: 2
 Fore
 Refer: 432 432 N 1 0 0 1 0 0 3
 Refer: 777 777 N 1 0 0 1 1034.1 0 2
+PairPos2: "'kern' More characters that touch" uni0295 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02A2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D46 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1EEE
 Encoding: 7918 7918 7918
@@ -56689,6 +57082,10 @@ LayerCount: 2
 Fore
 Refer: 732 732 N 1 0 0 1 115.2 0 2
 Refer: 432 432 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uni0295 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02A2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D46 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1EF0
 Encoding: 7920 7920 7920
@@ -56707,6 +57104,10 @@ LayerCount: 2
 Fore
 Refer: 432 432 N 1 0 0 1 0 0 3
 Refer: 803 803 N 1 0 0 1 1032.3 0 2
+PairPos2: "'kern' More characters that touch" uni0295 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02A2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni02AC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D46 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: Ygrave
 Encoding: 7922 7922 7922
@@ -56835,6 +57236,7 @@ SplineSet
  173.7 1409 l 1,19,-1
  173.7 1556 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni020B dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1F00
 Encoding: 7936 7936 7936
@@ -57267,6 +57669,7 @@ LayerCount: 2
 Fore
 Refer: 953 953 N 1 0 0 1 0 0 2
 Refer: 8157 8157 N 1 0 0 1 -176.4 0 2
+PairPos2: "'kern' More characters that touch" uni1D5E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1F34
 Encoding: 7988 7988 7988
@@ -57564,6 +57967,7 @@ LayerCount: 2
 Fore
 Refer: 933 933 N 1 0 0 1 318.6 0 2
 Refer: 8190 8190 N 1 0 0 1 -344.7 0 2
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1F5B
 Encoding: 8027 8027 8027
@@ -57573,6 +57977,7 @@ LayerCount: 2
 Fore
 Refer: 933 933 N 1 0 0 1 712.8 0 2
 Refer: 8157 8157 N 1 0 0 1 -108 0 2
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1F5D
 Encoding: 8029 8029 8029
@@ -57582,6 +57987,7 @@ LayerCount: 2
 Fore
 Refer: 933 933 N 1 0 0 1 739.8 0 2
 Refer: 8158 8158 N 1 0 0 1 -130.5 0 2
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1F5F
 Encoding: 8031 8031 8031
@@ -57591,6 +57997,7 @@ LayerCount: 2
 Fore
 Refer: 933 933 N 1 0 0 1 529.2 0 2
 Refer: 8159 8159 N 1 0 0 1 -160.2 0 2
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1F60
 Encoding: 8032 8032 8032
@@ -58567,6 +58974,7 @@ LayerCount: 2
 Fore
 Refer: 953 953 N 1 0 0 1 0 0 2
 Refer: 728 728 N 1 0 0 1 -198 0 2
+PairPos2: "'kern' More characters that touch" uni1F76 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1FD1
 Encoding: 8145 8145 8145
@@ -58620,6 +59028,7 @@ LayerCount: 2
 Fore
 Refer: 921 921 N 1 0 0 1 0 0 2
 Refer: 1114121 -1 N 1 0 0 1 732.6 373 2
+PairPos2: "'kern' More characters that touch" uni1FD9 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1FD9
 Encoding: 8153 8153 8153
@@ -58753,6 +59162,7 @@ LayerCount: 2
 Fore
 Refer: 933 933 N 1 0 0 1 0 0 2
 Refer: 1114121 -1 N 1 0 0 1 1027.8 373 2
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1FE9
 Encoding: 8169 8169 8169
@@ -58762,6 +59172,7 @@ LayerCount: 2
 Fore
 Refer: 933 933 N 1 0 0 1 0 0 2
 Refer: 175 175 N 1 0 0 1 115.65 315 2
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1FEA
 Encoding: 8170 8170 8170
@@ -58771,6 +59182,7 @@ LayerCount: 2
 Fore
 Refer: 933 933 N 1 0 0 1 432 0 2
 Refer: 8175 8175 N 1 0 0 1 -156.6 0 2
+PairPos2: "'kern' More characters that touch" uni1FD7 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1FEB
 Encoding: 8171 8171 8171
@@ -58779,6 +59191,9 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 910 910 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" Tau dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Upsilon dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Upsilondieresis dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni1FEC
 Encoding: 8172 8172 8172
@@ -61051,6 +61466,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 7503 7503 N 1 0 0 1 0 -668 3
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2097
 Encoding: 8343 8343 8343
@@ -64032,6 +64448,30 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 75 75 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" T dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcaron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni021A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni212B
 Encoding: 8491 8491 8491
@@ -65202,6 +65642,7 @@ SplineSet
  648 1120 l 1,9,-1
  813.6 1120 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2150
 Encoding: 8528 8528 8528
@@ -65398,6 +65839,8 @@ LayerCount: 2
 Fore
 Refer: 73 73 N 1 0 0 1 0 0 2
 Refer: 86 86 N 1 0 0 1 440.1 0 2
+PairPos2: "'kern' More characters that touch" imacron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2164
 Encoding: 8548 8548 8548
@@ -65406,6 +65849,9 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 86 86 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" idieresis dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" imacron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2165
 Encoding: 8549 8549 8549
@@ -65445,6 +65891,7 @@ LayerCount: 2
 Fore
 Refer: 73 73 N 1 0 0 1 0 0 2
 Refer: 88 88 N 1 0 0 1 428.4 0 2
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2169
 Encoding: 8553 8553 8553
@@ -65453,6 +65900,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 88 88 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni216A
 Encoding: 8554 8554 8554
@@ -65587,6 +66035,7 @@ LayerCount: 2
 Fore
 Refer: 105 105 N 1 0 0 1 0 0 2
 Refer: 120 120 N 1 0 0 1 418.5 0 2
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2179
 Encoding: 8569 8569 8569
@@ -65595,6 +66044,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 120 120 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni217A
 Encoding: 8570 8570 8570
@@ -65646,6 +66096,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 109 109 N 1 0 0 1 0 0 2
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2180
 Encoding: 8576 8576 8576
@@ -111360,6 +111811,7 @@ SplineSet
  339.3 844 l 9,19,-1
  339.3 700 l 17,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Lslash dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C62
 Encoding: 11362 11362 11362
@@ -111567,6 +112019,7 @@ SplineSet
  171 1438 l 1,28,-1
  337.5 1438 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni01D0 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C67
 Encoding: 11367 11367 11367
@@ -111609,6 +112062,11 @@ SplineSet
  1011.6 -283 l 1,25,-1
  1011.6 0 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni023B dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni023C dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D01 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C69
 Encoding: 11369 11369 11369
@@ -111636,6 +112094,28 @@ SplineSet
  532.8 797 l 1,14,-1
  1095.3 170 l 9,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" T dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcaron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni021A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D1F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C6A
 Encoding: 11370 11370 11370
@@ -111663,6 +112143,7 @@ SplineSet
  167.4 0 l 1,14,-1
  167.4 1556 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni023A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C6B
 Encoding: 11371 11371 11371
@@ -111687,6 +112168,22 @@ SplineSet
  103.5 1323 l 1,11,-1
  103.5 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" s dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" sacute dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" scaron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" scedilla dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" scircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" scommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni023F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0282 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E61 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E63 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E65 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E67 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E69 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA731 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA7A9 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniFB06 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C6C
 Encoding: 11372 11372 11372
@@ -111711,6 +112208,8 @@ SplineSet
  101.7 973 l 1,11,-1
  101.7 1120 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni2094 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C7B dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C6D
 Encoding: 11373 11373 11373
@@ -111805,6 +112304,9 @@ SplineSet
  1245.6 1493 l 1,10,-1
  732.6 0 l 1,3,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" idieresis dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" imacron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C70
 Encoding: 11376 11376 11376
@@ -111867,6 +112369,8 @@ SplineSet
  1017.9 964 1017.9 964 981 922 c 0,19,20
  962.1 901 962.1 901 954 877 c 2,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Euro dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA7A6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C72
 Encoding: 11378 11378 11378
@@ -111939,6 +112443,7 @@ SplineSet
  1058.4 246 l 1,27,-1
  1215 904 l 2,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Euro dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C74
 Encoding: 11380 11380 11380
@@ -112165,6 +112670,7 @@ SplineSet
  461.7 668 l 1,6,-1
  332.1 668 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uni2C7E
 Encoding: 11390 11390 11390
@@ -115681,6 +116187,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 84 84 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uniA4F6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA4D5
 Encoding: 42197 42197 42197
@@ -115715,6 +116222,8 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 75 75 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uniA4D4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA4EC dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA4D8
 Encoding: 42200 42200 42200
@@ -115936,6 +116445,7 @@ Flags: W
 LayerCount: 2
 Fore
 Refer: 89 89 N 1 0 0 1 0 0 3
+PairPos2: "'kern' More characters that touch" uniA4F6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA4ED
 Encoding: 42221 42221 42221
@@ -117543,6 +118053,7 @@ SplineSet
  757.8 958 l 1,8,9
  270.9 958 270.9 958 270.9 600 c 0,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA726
 Encoding: 42790 42790 42790
@@ -117609,6 +118120,7 @@ SplineSet
  846 -166 846 -166 846 -20 c 2,28,-1
  846 670 l 2,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA728
 Encoding: 42792 42792 42792
@@ -118099,6 +118611,8 @@ SplineSet
  1262.7 0 l 1,13,-1
  1056.6 0 l 1,3,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" imacron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA739
 Encoding: 42809 42809 42809
@@ -118181,6 +118695,8 @@ SplineSet
  1161.9 244 l 1,21,-1
  1208.7 383 l 1,19,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" imacron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA73B
 Encoding: 42811 42811 42811
@@ -118269,6 +118785,8 @@ SplineSet
  1752.3 1493 l 1,24,-1
  1205.1 -104 l 2,3,4
 EndSplineSet
+PairPos2: "'kern' More characters that touch" imacron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E2F dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA73D
 Encoding: 42813 42813 42813
@@ -118370,6 +118888,29 @@ SplineSet
  180.9 1307.7 l 1,18,-1
  180.9 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" W dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni021A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA741
 Encoding: 42817 42817 42817
@@ -119153,6 +119694,9 @@ SplineSet
  964.8 1520 964.8 1520 1069.65 1360.5 c 128,-1,26
  1174.5 1201 1174.5 1201 1174.5 893 c 2,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni01AA dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA783
 Encoding: 42883 42883 42883
@@ -119186,6 +119730,15 @@ SplineSet
  833.4 1147 833.4 1147 922.5 1027.5 c 128,-1,25
  1011.6 908 1011.6 908 1011.6 676 c 2,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" AEacute dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01E2 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni023B dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1D01 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA766 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA789
 Encoding: 42889 42889 42889
@@ -119288,6 +119841,7 @@ SplineSet
  70.2676 1061 70.2676 1061 290.7 1061 c 0,30,31
  338.562 1061 338.562 1061 376.2 1036.1 c 1,7,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA790
 Encoding: 42896 42896 42896
@@ -119315,6 +119869,7 @@ SplineSet
  180.9 0 l 1,13,-1
  180.9 1493 l 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni023E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA791
 Encoding: 42897 42897 42897
@@ -119390,6 +119945,7 @@ SplineSet
  885.6 137 885.6 137 961.2 155.5 c 128,-1,40
  1036.8 174 1036.8 174 1097.1 213 c 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni2C63 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA7A1
 Encoding: 42913 42913 42913
@@ -119483,6 +120039,41 @@ SplineSet
  362.7 572 l 1,22,-1
  461.7 609 l 1,20,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Dcroat dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Eth dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" T dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tbar dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcaron dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Tcommaaccent dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ycircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" Ygrave dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" ibreve dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" itilde dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0189 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0197 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni019A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni01AE dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni021A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0232 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni023D dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0244 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0248 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni024E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1DA1 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6C dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E6E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E70 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1E8E dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF4 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF6 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni1EF8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni2C66 dx=0 dy=0 dh=50 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA728 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uniA74A dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0286 dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni029D dx=0 dy=0 dh=80 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA7A3
 Encoding: 42915 42915 42915
@@ -119520,6 +120111,7 @@ SplineSet
  333.9 411 l 1,22,-1
  428.4 446 l 1,20,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni0289 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA7A4
 Encoding: 42916 42916 42916
@@ -119604,6 +120196,7 @@ SplineSet
  333.9 538 l 1,32,-1
  844.2 727 l 1,24,25
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA7A6
 Encoding: 42918 42918 42918
@@ -119653,6 +120246,8 @@ SplineSet
  845.1 920 845.1 920 855 1019 c 1,43,-1
  362.7 837 l 1,37,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" icircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" jcircumflex dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA7A7
 Encoding: 42919 42919 42919
@@ -119688,6 +120283,8 @@ SplineSet
  731.7 1142 731.7 1142 756.9 1137 c 1,25,-1
  757.8 948 l 1,0,1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" Lslash dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
+PairPos2: "'kern' More characters that touch" uni0289 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA7A8
 Encoding: 42920 42920 42920
@@ -119784,6 +120381,7 @@ SplineSet
  585.9 1147 585.9 1147 666.9 1132 c 128,-1,47
  747.9 1117 747.9 1117 816.3 1087 c 1,0,-1
 EndSplineSet
+PairPos2: "'kern' More characters that touch" uni1DA8 dx=0 dy=0 dh=40 dv=0 dx=0 dy=0 dh=0 dv=0
 EndChar
 StartChar: uniA7AA
 Encoding: 42922 42922 42922
