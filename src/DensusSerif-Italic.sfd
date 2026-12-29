@@ -54,6 +54,7 @@ Lookup: 260 0 0 "'mark' Mark Positioning" { "'mark' Mark Positioning"  } ['mark'
 Lookup: 258 0 0 "'kern' Horizontal Kerning" { "'kern' Horizontal Kerning" [307,0,0] } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CRT ' 'GAG ' 'ISM ' 'KAZ ' 'KRK ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'TAT ' 'TRK ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Small letters around T and Y"  {"'kern' Small letters around T and Y after"  "'kern' Small letters around T and Y before"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CRT ' 'GAG ' 'ISM ' 'KAZ ' 'KRK ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'TAT ' 'TRK ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Characters after letters with a mark on the right"  {"'kern' Characters after letters with a mark on the right"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CRT ' 'GAG ' 'ISM ' 'KAZ ' 'KRK ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'TAT ' 'TRK ' 'dflt' > ) ]
+Lookup: 258 0 0 "'kern' Small letters that touch"  {"'kern' Small letters that touch"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CRT ' 'GAG ' 'ISM ' 'KAZ ' 'KRK ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'TAT ' 'TRK ' 'dflt' > ) ]
 MarkAttachClasses: 1
 DEI: 91125
 KernClass2: 40 53 "'kern' Horizontal Kerning"
@@ -395,6 +396,24 @@ KernClass2: 6 43 "'kern' Characters after letters with a mark on the right"
  7 uni1E9D
  9 daggerdbl
  0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 200 {} 60 {} 110 {} 230 {} 90 {} 50 {} 30 {} 20 {} 100 {} 0 {} 150 {} 120 {} 160 {} 240 {} 280 {} 250 {} 240 {} 140 {} 220 {} 210 {} 170 {} 270 {} 10 {} 70 {} 40 {} 190 {} 130 {} 0 {} 0 {} 200 {} 190 {} 290 {} 230 {} 180 {} 400 {} 380 {} 170 {} 0 {} 340 {} 240 {} 80 {} 0 {} 0 {} 40 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 120 {} 90 {} 80 {} 0 {} 60 {} 50 {} 10 {} 110 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 40 {} 20 {} 120 {} 70 {} 20 {} 240 {} 210 {} 0 {} 0 {} 180 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 70 {} 0 {} 0 {} 0 {} 10 {} 50 {} 20 {} 50 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 110 {} 100 {} 40 {} 0 {} 60 {} 30 {} 0 {} 220 {} 150 {} 0 {} 20 {} 190 {} 60 {} 0 {} 10 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 6 12 "'kern' Small letters that touch"
+ 9 f uni1E1F
+ 1 q
+ 76 r racute rcommaaccent rcaron uni0211 uni0213 uni1E59 uni1E5B uni1E5D uni1E5F
+ 85 y yacute ydieresis ycircumflex uni0233 uni1E8F uni1E99 ygrave uni1EF5 uni1EF7 uni1EF9
+ 50 z zacute zdotaccent zcaron uni1E91 uni1E93 uni1E95
+ 126 b uni1E03 uni1E05 uni1E07 k kcommaaccent uni01E9 uni1E31 uni1E33 uni1E35 l lacute lcommaaccent uni1E37 uni1E39 uni1E3B uni1E3D
+ 9 f uni1E1F
+ 69 h hcircumflex uni021F uni1E23 uni1E25 uni1E27 uni1E29 uni1E2B uni1E96
+ 186 i igrave iacute icircumflex idieresis itilde imacron ibreve iogonek uni01D0 uni0209 uni020B uni1E2D uni1E2F uni1EC9 uni1ECB t tcommaaccent uni021B uni1E6B uni1E6D uni1E6F uni1E71 uni1E97
+ 178 m uni1E3F uni1E41 uni1E43 n ntilde nacute ncommaaccent ncaron uni01F9 uni1E45 uni1E47 uni1E49 uni1E4B r racute rcommaaccent rcaron uni0211 uni0213 uni1E59 uni1E5B uni1E5D uni1E5F
+ 199 u ugrave uacute ucircumflex udieresis utilde umacron ubreve uring uhungarumlaut uogonek uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni0215 uni0217 uni1E73 uni1E75 uni1E77 uni1E79 uni1E7B uni1EE5 uni1EE7
+ 17 v uni1E7D uni1E7F
+ 61 w wcircumflex wgrave wacute wdieresis uni1E87 uni1E89 uni1E98
+ 17 x uni1E8B uni1E8D
+ 85 y yacute ydieresis ycircumflex uni0233 uni1E8F uni1E99 ygrave uni1EF5 uni1EF7 uni1EF9
+ 50 z zacute zdotaccent zcaron uni1E91 uni1E93 uni1E95
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 125 {} 0 {} 115 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 20 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 25 {} 0 {} 60 {} 20 {} 35 {} 95 {} 55 {} 65 {} 50 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 20 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 10 {} 0 {} 0 {} 0 {} 0 {}
 ChainSub2: class "'ccmp' Contextual Chaining Substitution" 4 4 4 2
   Class: 67 i j iogonek uni0268 uni029D uni03F3 uni0456 uni0458 uni1E2D uni1ECB
   Class: 259 gravecomb acutecomb uni0302 tildecomb uni0304 uni0305 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni033D uni033E uni033F uni0343 uni1DC4 uni1DC5 uni1DC6 uni1DC7 uni1DC8 uni1DC9

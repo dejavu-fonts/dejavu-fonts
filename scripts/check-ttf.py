@@ -80,6 +80,11 @@ def kerning_problems(font):
     if gap("ldot", "l") < 20:
         yield "ldot and l are too close"
 
+    # Serifs of these letters ran into each other, as in everywhere.
+    for first, second in "ry", "rv", "yw", "vv":
+        if gap(first, second) < 10:
+            yield "%s and %s are too close" % (first, second)
+
 def problems(path, version):
     font = fontforge.open(path)
     names = {key: value for lang, key, value in font.sfnt_names
