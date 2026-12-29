@@ -1,36 +1,36 @@
 #!/usr/bin/env fontforge
-# $Id: generate.py 1902 2007-06-21 23:44:12Z apanov $
-
-# script file for FontForge for TTF generation
+# Makes a TTF file, such as DensusSans.sfd.ttf, from each source file.
 # usage:
-#   mkdir generated
-#   chmod +x generate.pe
-#   ./generate.pe *.sfd
-import fontforge, sys;
-required_version = "20080330"
+#   fontforge -lang=py -script generate.py *.sfd
+import fontforge, os, sys
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(sys.argv[0])))
+import kerning
 
 # font generation flags:
 #   omit-instructions => do not include TT instructions
 #   - this one is important because glyphs copied from DejaVu may have
 #     instructions, which do not fit the narrowed outlines
 #   opentype          => include OpenType tables
-#   glyph-comments    => generate a 'PfEd' table and store glyph comments
-#   glyph-colors      => generate a 'PfEd' table and store glyph colors
-#   old-kern          => generate old fashioned kern tables.
-#   - this one is important because it generates correct kerning tables for legacy 
-#     applications
-gen_flags = ("omit-instructions", "opentype", "glyph-comments", "glyph-colors", "old-kern")
+#   PfEd-comments     => generate a 'PfEd' table and store glyph comments
+#   PfEd-colors       => generate a 'PfEd' table and store glyph colors
+# FontForge's own kern table (old-kern) isn't used, since it has all pairs, and
+# only one of the values of pairs that are in several lookups.
+gen_flags = ("omit-instructions", "opentype", "PfEd-comments", "PfEd-colors")
 
-if fontforge.version() < required_version:
-  print ("Your version of FontForge is too old - %s or newer is required" % (required_version));
 # FoundryName is not used in TTF generation
-fontforge.setPrefs("FoundryName", "Densus");
+fontforge.setPrefs("FoundryName", "Densus")
 # first 4 characters of TTFFoundry are used for achVendId
 fontforge.setPrefs("TTFFoundry", "Densus")
-i = 1
-while i < len(sys.argv):
-  font=fontforge.open(sys.argv[i]);
-  fontname = "generated/" + font.fontname + ".ttf";
-  font.generate(fontname,"",gen_flags);
-  font.close();
-  i += 1;
+
+for path in sys.argv[1:]:
+    font = fontforge.open(path)
+    output = path + ".ttf"
+    font.generate(output, "", gen_flags)
+    if any(font.getLookupInfo(lookup)[0] == "gpos_pair" for lookup in font.gpos_lookups):
+        # The table needs the glyph numbers, which are only known from the TTF file.
+        generated = fontforge.open(output)
+        font.setTableData("kern", kerning.kern_table(generated))
+        generated.close()
+        font.generate(output, "", gen_flags)
+    font.close()

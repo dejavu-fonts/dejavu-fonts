@@ -2,39 +2,36 @@
 # Checks the built TTF files for mistakes that don't break the build.
 # usage:
 #   fontforge -lang=py -script check-ttf.py VERSION *.ttf
-import fontforge, os, re, sys, unicodedata
+import fontforge, os, re, struct, sys, unicodedata
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(sys.argv[0])))
+from kerning import read_kerning
 
-def read_kerning(font):
-    """Returns a function that gives the kerning between two glyphs."""
-    lookups = []
-    for lookup in font.gpos_lookups:
-        kind, flags, features = font.getLookupInfo(lookup)
-        if kind == "gpos_pair" and "kern" in [feature[0] for feature in features]:
-            lookups.append([])
-            for subtable in font.getLookupSubtables(lookup):
-                # Hebrew and Arabic are kerned by pairs instead
-                if not font.isKerningClass(subtable):
-                    continue
-                firsts, seconds, offsets = font.getKerningClass(subtable)
-                lookups[-1].append((
-                    {name: i for i, names in enumerate(firsts) for name in names or ()},
-                    {name: i for i, names in enumerate(seconds) for name in names or ()},
-                    offsets, len(seconds)))
+def old_kerning(path):
+    """Reads the pairs of the old-style kern table, by glyph number."""
+    with open(path, "rb") as file:
+        data = file.read()
+    for i in range(struct.unpack_from(">H", data, 4)[0]):
+        tag, _, start, _ = struct.unpack_from(">4sLLL", data, 12 + 16 * i)
+        if tag == b"kern":
+            count = struct.unpack_from(">H", data, start + 10)[0]
+            pairs = struct.iter_unpack(">HHh", data[start + 18:start + 18 + 6 * count])
+            return {pair[:2]: pair[2] for pair in pairs}
+    return {}
 
-    def kerning(first, second):
-        total = 0
-        for subtables in lookups:
-            for firsts, seconds, offsets, columns in subtables:
-                if first in firsts:
-                    # Only the first subtable that has the glyph counts.
-                    total += offsets[firsts[first] * columns + seconds.get(second, 0)]
-                    break
-        return total
-    return kerning
+def kerning_problems(font, path):
+    """Checks pairs that are easy to get wrong."""
+    pairs = read_kerning(font)
+    kerning = lambda first, second: pairs.get((first, second), 0)
 
-def kerning_problems(font):
-    """Checks T and Y next to small letters."""
-    kerning = read_kerning(font)
+    # Old apps only read the kern table, which has the common pairs.
+    ids = {glyph.glyphname: glyph.originalgid for glyph in font.glyphs()}
+    old = old_kerning(path)
+    new = {(ids[first], ids[second]): offset for (first, second), offset in pairs.items()}
+    if (not old.items() <= new.items()
+            or any((ids[first], ids[second]) not in old for first, second in ("To", "KA"))):
+        yield "the kern table doesn't match the GPOS table"
+
     font.selection.all()
     font.unlinkReferences()
     bounds = {}
@@ -113,7 +110,7 @@ def problems(path, version):
         if len(widths) != 1:
             yield "characters have different widths: %s" % sorted(widths)
     else:
-        yield from kerning_problems(font)
+        yield from kerning_problems(font, path)
 
     font.close()
 

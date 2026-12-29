@@ -33,7 +33,7 @@ BLOCKS      = $(RESOURCEDIR)/Blocks.txt
 UNICODEDATA = $(RESOURCEDIR)/UnicodeData.txt
 FC-LANG     = $(RESOURCEDIR)/fc-lang
 
-GENERATE    = $(SCRIPTSDIR)/generate.pe
+GENERATE    = fontforge -lang=py -script $(SCRIPTSDIR)/generate.py
 UNICOVER    = $(SCRIPTSDIR)/unicover.pl
 LANGCOVER   = $(SCRIPTSDIR)/langcover.pl
 STATUS	    = $(SCRIPTSDIR)/status.pl
