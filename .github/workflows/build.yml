@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 
-# Only the latest commit matters, and an older one must not update the draft last.
+# Only the latest commit matters, and an older one must not be released last.
 concurrency:
   group: build-${{ github.ref }}
   cancel-in-progress: true
@@ -50,8 +50,8 @@ jobs:
           path: dist/
           if-no-files-found: error
 
-  # Keep a draft release for the version in Makefile, until it gets published.
-  draft-release:
+  # Publish the version in Makefile, unless it is already published.
+  release:
     if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     needs: build
     runs-on: ubuntu-24.04
@@ -65,7 +65,7 @@ jobs:
           name: densus-fonts
           path: dist
 
-      - name: Create or update the draft release
+      - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -74,13 +74,15 @@ jobs:
           tag="v$version"
           scripts/release-notes.sh "$version" > "$RUNNER_TEMP/notes.md"
 
+          # The release stays a draft until all its files are uploaded. A draft can
+          # be left over from a run that failed or was cancelled.
           # Drafts are only listed, they can't be looked up by tag.
           state=$(gh api --paginate "repos/$GH_REPO/releases" \
             --jq ".[] | select(.tag_name == \"$tag\") | if .draft then \"draft\" else \"published\" end")
 
           case "$state" in
             published)
-              echo "::notice::Densus $version is already published, nothing to draft"
+              echo "::notice::Densus $version is already published, nothing to release"
               exit 0
               ;;
             draft)
@@ -103,3 +105,7 @@ jobs:
             while read -r name; do
               [ -e "dist/$name" ] || gh release delete-asset "$tag" "$name" --yes < /dev/null
             done
+
+          # This also creates the tag.
+          gh release edit "$tag" --draft=false --latest
+          echo "::notice::Published Densus $version"

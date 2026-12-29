@@ -93,13 +93,13 @@ GitHub Actions builds the font package for every pull request and every push to
 
 To make a release:
 
-1. Set the new version in the [`Makefile`](./Makefile) (`VERSION`), and list its
-   changes at the top of [`NEWS`](./NEWS), under a line such as `Densus 1.1`.
-2. Once this is on `master`, a draft release with the package shows up on the
-   GitHub releases page. Its notes come from `NEWS`. Every later push to
-   `master` updates the draft, so change `NEWS` instead of editing the notes.
-3. Publish the draft. This also creates the tag, such as `v1.1`.
+1. In a pull request, set the new version in the [`Makefile`](./Makefile)
+   (`VERSION`), and list its changes at the top of [`NEWS`](./NEWS), under a line
+   such as `Densus 1.1`. The release notes come from there.
+2. Merge it to `master`. If the fonts build and pass their tests, the release is
+   published right away, together with its tag, such as `v1.1`.
 
+So change `VERSION` only when everything else for the release is ready.
 Pushes to `master` don't change a version that is already published.
 
 
