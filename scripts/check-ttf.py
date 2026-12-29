@@ -80,8 +80,8 @@ def kerning_problems(font):
     if gap("ldot", "l") < 20:
         yield "ldot and l are too close"
 
-    # Serifs of these letters ran into each other, as in everywhere.
-    for first, second in "ry", "rv", "yw", "vv":
+    # These letters ran into each other, as in everywhere, KAYAK and MARKT.
+    for first, second in "ry", "rv", "yw", "vv", "KA", "KT", "TT", "VV":
         if gap(first, second) < 10:
             yield "%s and %s are too close" % (first, second)
 
