@@ -42,17 +42,21 @@ def scripts(font):
         yield names, [name for name in others if script != "hebr"
                       or unicodedata.bidirectional(chr(font[name].unicode)) == "ON"]
 
+def script_problems(font):
+    """Checks that nothing is only listed under the scripts that Qt 5.6 ignores."""
+    # Qt 5.6, used by Sailfish OS, takes these scripts from DFLT. These features
+    # are always on, unless they are only for some languages.
+    for lookup in font.gsub_lookups + font.gpos_lookups:
+        for tag, scripts in font.getLookupInfo(lookup)[2]:
+            used = {script for script, languages in scripts if "dflt" in languages}
+            if (tag in ("ccmp", "liga", "kern", "mark", "mkmk")
+                    and used & {"latn", "grek", "cyrl"} and "DFLT" not in used):
+                yield "%s is not in the DFLT script" % lookup
+
 def kerning_problems(font, path):
     """Checks pairs that are easy to get wrong."""
     pairs = read_kerning(font)
     kerning = lambda first, second: pairs.get((first, second), 0)
-
-    # Qt 5.6, used by Sailfish OS, takes the kerning of these from DFLT.
-    for lookup in font.gpos_lookups:
-        for tag, languages in font.getLookupInfo(lookup)[2]:
-            used = {script for script, _ in languages}
-            if tag == "kern" and used & {"latn", "grek", "cyrl"} and "DFLT" not in used:
-                yield "%s is not in the DFLT script" % lookup
 
     # Old apps only read the kern table, which has the common pairs.
     ids = {glyph.glyphname: glyph.originalgid for glyph in font.glyphs()}
@@ -153,6 +157,8 @@ def problems(path, version):
     # Without ttfautohint's program, FreeType 2.14 changes shapes and widths.
     if not font.getTableData("fpgm"):
         yield "not hinted by ttfautohint"
+
+    yield from script_problems(font)
 
     # FontForge adds .null, a glyph without a width, which is never shown.
     if family == "DensusMono":
