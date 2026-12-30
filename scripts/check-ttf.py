@@ -47,6 +47,13 @@ def kerning_problems(font, path):
     pairs = read_kerning(font)
     kerning = lambda first, second: pairs.get((first, second), 0)
 
+    # Qt 5.6, used by Sailfish OS, takes the kerning of these from DFLT.
+    for lookup in font.gpos_lookups:
+        for tag, languages in font.getLookupInfo(lookup)[2]:
+            used = {script for script, _ in languages}
+            if tag == "kern" and used & {"latn", "grek", "cyrl"} and "DFLT" not in used:
+                yield "%s is not in the DFLT script" % lookup
+
     # Old apps only read the kern table, which has the common pairs.
     ids = {glyph.glyphname: glyph.originalgid for glyph in font.glyphs()}
     old = old_kerning(path)
