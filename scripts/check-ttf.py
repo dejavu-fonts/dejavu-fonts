@@ -106,9 +106,25 @@ def kerning_problems(font, path):
                 if gap(*pair) < 20:
                     yield "%s and %s are too close" % pair
 
-    # To and Tu looked loose when T was further from o, compared to oo.
-    if gap("T", "o") > gap("o", "o") * (2.4 if "Serif" in path else 2):
-        yield "T is too far from o"
+    # V and W are kerned with all small letters of about the same shape.
+    for capital in "VW":
+        for like, letters in ("o", "cegq"), ("r", "mnp"):
+            for letter in letters:
+                if abs(kerning(capital, letter) - kerning(capital, like)) > 30:
+                    yield "%s%s isn't kerned like %s%s" % (capital, letter, capital, like)
+
+    # Greek and Cyrillic capitals are kerned like Latin ones of the same shape.
+    for capital, others in ("T", (0x3A4, 0x422)), ("Y", (0x3A5, 0x423)):
+        for other in others:
+            letter = font[0x3BF if other < 0x400 else 0x43E].glyphname
+            other = font[other].glyphname
+            if (kerning(other, letter), kerning(letter, other)) != (
+                    kerning(capital, "o"), kerning("o", capital)):
+                yield "%s isn't kerned like %s" % (other, capital)
+
+    # The bars of r and t almost touched in Kart.
+    if gap("r", "t") < 65:
+        yield "r and t are too close"
 
     # The caron of these letters looks like an apostrophe on their right.
     for letter in "dcaron", "lcaron", "tcaron", "Lcaron":
