@@ -113,6 +113,24 @@ def kerning_problems(font, path):
                 if abs(kerning(capital, letter) - kerning(capital, like)) > 30:
                     yield "%s%s isn't kerned like %s%s" % (capital, letter, capital, like)
 
+    # So are these capitals in Sans. Not all of them are kerned with e and o.
+    if "Sans" in path:
+        for capital in "KRX":
+            for like, letters in ("o", "cdegq"), ("y", "vw"):
+                for letter in letters:
+                    if (not kerning(capital, letter)
+                            or abs(kerning(capital, letter) - kerning(capital, like)) > 100):
+                        yield "%s%s isn't kerned like %s%s" % (capital, letter, capital, like)
+        for pair in "Av", "Aw", "Ay", "Lt", "Lv", "Lw", "Ly":
+            if kerning(*pair) >= 0:
+                yield "%s%s isn't kerned" % tuple(pair)
+        for like, others in ("A", (0x391, 0x410)), ("K", (0x39A, 0x41A)), ("X", (0x3A7, 0x425)):
+            for other in others:
+                letter = font[0x3BF if other < 0x400 else 0x43E].glyphname
+                other = font[other].glyphname
+                if abs(kerning(other, letter) - kerning(like, "o")) > 30:
+                    yield "%s isn't kerned like %s" % (other, like)
+
     # Greek and Cyrillic capitals are kerned like Latin ones of the same shape.
     for capital, others in ("T", (0x3A4, 0x422)), ("Y", (0x3A5, 0x423)):
         for other in others:
