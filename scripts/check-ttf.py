@@ -121,9 +121,13 @@ def kerning_problems(font, path):
                     if (not kerning(capital, letter)
                             or abs(kerning(capital, letter) - kerning(capital, like)) > 100):
                         yield "%s%s isn't kerned like %s%s" % (capital, letter, capital, like)
-        for pair in "Av", "Aw", "Ay", "Lt", "Lv", "Lw", "Ly":
+        for pair in "Av", "Aw", "Ay", "Cv", "Cw", "Cy", "Lt", "Lv", "Lw", "Ly":
             if kerning(*pair) >= 0:
                 yield "%s%s isn't kerned" % tuple(pair)
+        # Ky and Ly looked tighter than Kv and Lv.
+        for capital in "CKL":
+            if abs(kerning(capital, "v") - kerning(capital, "y")) > 10:
+                yield "%sv and %sy aren't kerned alike" % (capital, capital)
         for like, others in ("A", (0x391, 0x410)), ("K", (0x39A, 0x41A)), ("X", (0x3A7, 0x425)):
             for other in others:
                 letter = font[0x3BF if other < 0x400 else 0x43E].glyphname
