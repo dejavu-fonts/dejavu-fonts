@@ -38,12 +38,12 @@ HheadDescent: -483
 HheadDOffset: 0
 OS2Vendor: 'PfEd'
 Lookup: 6 1 0 "'ccmp' in RTL"  {"'ccmp' in RTL"  } ['ccmp' ('arab' <'dflt' > 'hebr' <'dflt' > 'nko ' <'dflt' > ) ]
-Lookup: 6 0 0 "'ccmp' in Basic"  {"'ccmp' in Basic"  } ['ccmp' ('cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 6 0 0 "'ccmp' in Basic"  {"'ccmp' in Basic"  } ['ccmp' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
 Lookup: 6 0 0 "'ccmp' Tone Bars"  {"'ccmp' Tone Bars-5"  "'ccmp' Tone Bars-4"  "'ccmp' Tone Bars-3"  "'ccmp' Tone Bars-2"  "'ccmp' Tone Bars-1"  "'ccmp' Tone Bars-Stem-5"  "'ccmp' Tone Bars-Stem-4"  "'ccmp' Tone Bars-Stem-3"  "'ccmp' Tone Bars-Stem-2"  "'ccmp' Tone Bars-Stem-1"  } ['ccmp' ('DFLT' <'dflt' > 'arab' <'KUR ' 'SND ' 'URD ' 'dflt' > 'armn' <'dflt' > 'brai' <'dflt' > 'cans' <'dflt' > 'cher' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'geor' <'dflt' > 'grek' <'dflt' > 'hani' <'dflt' > 'hebr' <'dflt' > 'kana' <'dflt' > 'lao ' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > 'math' <'dflt' > 'nko ' <'dflt' > 'ogam' <'dflt' > 'runr' <'dflt' > 'tfng' <'dflt' > 'thai' <'dflt' > ) ]
 Lookup: 4 1 0 "'ccmp' Glyph Composition/Decomposition in Hebrew lookup 2"  {"'ccmp' Glyph Composition/Decomposition in Hebrew lookup 2"  } ['ccmp' ('hebr' <'dflt' > ) ]
 Lookup: 1 0 0 "'locl' Localized Forms in Cyrillic lookup 3"  {"'locl' Localized Forms in Cyrillic lookup 3"  } ['locl' ('cyrl' <'MKD ' 'SRB ' > ) ]
 Lookup: 1 0 0 "'locl' Localized Forms in Latin lookup 4"  {"'locl' Localized Forms in Latin lookup 4"  } ['locl' ('latn' <'ISM ' 'KSM ' 'LSM ' 'NSM ' 'SKS ' 'SSM ' > ) ]
-Lookup: 4 0 1 "'liga' Standard Ligatures in Latin"  {"'liga' Standard Ligatures in Latin"  } ['liga' ('latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 4 0 1 "'liga' Standard Ligatures in Latin"  {"'liga' Standard Ligatures in Latin"  } ['liga' ('DFLT' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
 Lookup: 4 1 0 "'hlig' Historic Ligatures in Hebrew lookup 8"  {"'hlig' Historic Ligatures in Hebrew lookup 8"  } ['hlig' ('hebr' <'dflt' > ) ]
 Lookup: 4 0 0 "'dlig' Discretionary Ligatures in Armenian lookup 9"  {"'dlig' Discretionary Ligatures in Armenian lookup 9"  } ['dlig' ('armn' <'dflt' > ) ]
 Lookup: 4 0 0 "'dlig' Discretionary Ligatures in Latin lookup 10"  {"'dlig' Discretionary Ligatures in Latin lookup 10"  } ['dlig' ('latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
@@ -67,18 +67,19 @@ Lookup: 1 0 0 "Single Substitution - Stem"  {"Single Substitution - Stem"  } []
 Lookup: 1 0 0 "'case' Case-Sensitive Forms"  {"'case' Case-Sensitive Forms" ("case" ) } ['case' ('DFLT' <'dflt' > 'latn' <'CAT ' 'ESP ' 'GAL ' 'dflt' > ) ]
 Lookup: 262 0 0 "'mkmk' Mark to Mark in Lao lookup 0"  {"'mkmk' Mark to Mark in Lao lookup 0"  } ['mkmk' ('lao ' <'dflt' > ) ]
 Lookup: 262 0 0 "'mkmk' Mark to Mark in Lao lookup 1"  {"'mkmk' Mark to Mark in Lao lookup 1"  } ['mkmk' ('lao ' <'dflt' > ) ]
-Lookup: 262 0 0 "'mkmk' Mark to Mark in Basic"  {"'mkmk' below-mark"  "'mkmk' above-mark"  } ['mkmk' ('cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 262 0 0 "'mkmk' Mark to Mark in Basic"  {"'mkmk' below-mark"  "'mkmk' above-mark"  } ['mkmk' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
 Lookup: 260 1 0 "'mark' Mark Positioning lookup 4"  {"'mark' Mark Positioning lookup 4"  } ['mark' ('arab' <'dflt' > 'hebr' <'dflt' > 'nko ' <'dflt' > ) ]
 Lookup: 260 1 0 "'mark' Mark Positioning lookup 5"  {"'mark' Mark Positioning lookup 5"  } ['mark' ('arab' <'dflt' > 'hebr' <'dflt' > 'nko ' <'dflt' > ) ]
 Lookup: 260 1 0 "'mark' Mark Positioning lookup 6"  {"'mark' Mark Positioning lookup 6"  } ['mark' ('arab' <'dflt' > 'hebr' <'dflt' > 'nko ' <'dflt' > ) ]
 Lookup: 260 0 0 "'mark' Mark Positioning in Lao lookup 7"  {"'mark' Mark Positioning in Lao lookup 7"  } ['mark' ('lao ' <'dflt' > ) ]
 Lookup: 260 0 0 "'mark' Mark Positioning in Lao lookup 8"  {"'mark' Mark Positioning in Lao lookup 8"  } ['mark' ('lao ' <'dflt' > ) ]
-Lookup: 261 0 0 "'mark' Mark Positioning lookup 9"  {"'mark' Mark Positioning lookup 9"  } ['mark' ('cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
-Lookup: 260 0 0 "'mark' Mark to Base in Basic"  {"'mark' ogonek"  "'mark' half"  "'mark' above-legacy"  "'mark' cedilla"  "'mark' below"  "'mark' above"  } ['mark' ('cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
-Lookup: 258 0 0 "'kern' Horizontal Kerning in Latin lookup 12"  {"'kern' Horizontal Kerning in Latin lookup 12" [307,0,0] } ['kern' ('latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
-Lookup: 258 0 0 "'kern' Small letters around T and Y"  {"'kern' Small letters around T and Y after"  "'kern' Small letters around T and Y before"  } ['kern' ('latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
-Lookup: 258 0 0 "'kern' Characters after letters with a mark on the right"  {"'kern' Characters after letters with a mark on the right"  } ['kern' ('latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
-Lookup: 258 0 0 "'kern' Characters that touch"  {"'kern' Characters that touch in Latin"  "'kern' Characters that touch in Greek"  "'kern' Characters that touch in Cyrillic"  } ['kern' ('cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 261 0 0 "'mark' Mark Positioning lookup 9"  {"'mark' Mark Positioning lookup 9"  } ['mark' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 260 0 0 "'mark' Mark to Base in Basic"  {"'mark' ogonek"  "'mark' half"  "'mark' above-legacy"  "'mark' cedilla"  "'mark' below"  "'mark' above"  } ['mark' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 258 0 0 "'kern' Horizontal Kerning in Latin lookup 12"  {"'kern' Horizontal Kerning in Latin lookup 12" [307,0,0] } ['kern' ('DFLT' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 258 0 0 "'kern' Small letters around T and Y"  {"'kern' Small letters around T and Y after"  "'kern' Small letters around T and Y before"  } ['kern' ('DFLT' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 258 0 0 "'kern' Characters after letters with a mark on the right"  {"'kern' Characters after letters with a mark on the right"  } ['kern' ('DFLT' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 258 0 0 "'kern' More small letters"  {"'kern' Small letters after A, C, K, L, R and X"  "'kern' Small letters after V and W"  "'kern' Bars of r, f and t"  "'kern' Small letters around Greek capitals"  "'kern' Small letters around Cyrillic capitals"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
+Lookup: 258 0 0 "'kern' Characters that touch"  {"'kern' Characters that touch in Latin"  "'kern' Characters that touch in Greek"  "'kern' Characters that touch in Cyrillic"  } ['kern' ('DFLT' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > ) ]
 Lookup: 258 0 0 "'kern' Rare characters that touch"  {"'kern' Rare characters that touch-1"  "'kern' Rare characters that touch-2"  "'kern' Rare characters that touch-3"  "'kern' Rare characters that touch-4"  "'kern' Rare characters that touch-5"  "'kern' Rare characters that touch-6"  "'kern' Rare characters that touch-7"  "'kern' Rare characters that touch-8"  "'kern' Rare characters that touch-9"  "'kern' Rare characters that touch-10"  "'kern' Rare characters that touch-11"  "'kern' Rare characters that touch-12"  "'kern' Rare characters that touch-13"  "'kern' Rare characters that touch-14"  "'kern' Rare characters that touch-15"  "'kern' Rare characters that touch-16"  "'kern' Rare characters that touch-17"  "'kern' Rare characters that touch-18"  "'kern' Rare characters that touch-19"  "'kern' Rare characters that touch-20"  "'kern' Rare characters that touch-21"  "'kern' Rare characters that touch-22"  "'kern' Rare characters that touch-23"  "'kern' Rare characters that touch-24"  } ['kern' ('DFLT' <'dflt' > 'arab' <'KUR ' 'SND ' 'URD ' 'dflt' > 'armn' <'dflt' > 'brai' <'dflt' > 'cans' <'dflt' > 'cher' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'geor' <'dflt' > 'grek' <'dflt' > 'hani' <'dflt' > 'hebr' <'dflt' > 'kana' <'dflt' > 'lao ' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > 'math' <'dflt' > 'nko ' <'dflt' > 'ogam' <'dflt' > 'runr' <'dflt' > 'tfng' <'dflt' > 'thai' <'dflt' > ) ]
 Lookup: 258 0 0 "'kern' More characters that touch"  {"'kern' More characters that touch"  } ['kern' ('DFLT' <'dflt' > 'arab' <'KUR ' 'SND ' 'URD ' 'dflt' > 'armn' <'dflt' > 'brai' <'dflt' > 'cans' <'dflt' > 'cher' <'dflt' > 'cyrl' <'MKD ' 'SRB ' 'dflt' > 'geor' <'dflt' > 'grek' <'dflt' > 'hani' <'dflt' > 'hebr' <'dflt' > 'kana' <'dflt' > 'lao ' <'dflt' > 'latn' <'ISM ' 'KSM ' 'LSM ' 'MOL ' 'NSM ' 'ROM ' 'SKS ' 'SSM ' 'dflt' > 'math' <'dflt' > 'nko ' <'dflt' > 'ogam' <'dflt' > 'runr' <'dflt' > 'tfng' <'dflt' > 'thai' <'dflt' > ) ]
 Lookup: 258 1 0 "'kern' Characters that touch in Hebrew"  {"'kern' Characters that touch in Hebrew"  } ['kern' ('hebr' <'dflt' > ) ]
@@ -161,7 +162,7 @@ KernClass2: 31 38 "'kern' Horizontal Kerning in Latin lookup 12"
  22 quoteleft quotedblleft
  24 quoteright quotedblright
  0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -134 {} 0 {} -75 {} -32 {} -66 {} -134 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 34 {} 0 {} 34 {} 0 {} 0 {} 0 {} 0 {} 0 {} -134 {} 0 {} -92 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -134 {} 0 {} -32 {} 0 {} 0 {} -245 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 34 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 34 {} 0 {} 0 {} 0 {} 0 {} 0 {} -40 {} 0 {} -238 {} -101 {} -66 {} -108 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -75 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -108 {} 0 {} 0 {} 0 {} -75 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -185 {} 0 {} 0 {} -50 {} -50 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} -66 {} 0 {} -66 {} 0 {} 0 {} 0 {} -50 {} 0 {} 0 {} -50 {} 0 {} -50 {} -32 {} -83 {} 0 {} -50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -143 {} 0 {} 0 {} 0 {} -57 {} 0 {} 0 {} -125 {} 0 {} -134 {} -75 {} 0 {} -176 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -66 {} 0 {} -57 {} 0 {} 0 {} 0 {} -57 {} 0 {} 0 {} 0 {} 0 {} 0 {} -169 {} -331 {} 0 {} -75 {} 0 {} 34 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -254 {} -101 {} -32 {} -92 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 34 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -66 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -219 {} -263 {} -169 {} -169 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -212 {} -160 {} -50 {} -125 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -118 {} 0 {} -108 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} -134 {} -108 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -150 {} -143 {} 0 {} -92 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -101 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -101 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} -169 {} 0 {} 0 {} -32 {} -66 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} -50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -238 {} -254 {} -160 {} -143 {} -32 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} -40 {} 0 {} 0 {} 0 {} -92 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 127 {} 85 {} 0 {} -169 {} -101 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -150 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -118 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -143 {} -66 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 34 {} 0 {} 34 {} 0 {} 0 {} 0 {} 0 {} 0 {} -134 {} 0 {} -92 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} 0 {} -32 {} 0 {} 0 {} -245 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -75 {} 34 {} 34 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -134 {} 68 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -219 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 68 {} 0 {} 0 {} 42 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -271 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -66 {} -66 {} -66 {} 0 {} -202 {} 0 {} -238 {} -134 {} 0 {} -305 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -101 {} -66 {} -83 {} 0 {} -50 {} 0 {} 0 {} 0 {} -66 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -66 {} -66 {} -66 {} 0 {} -202 {} 0 {} -238 {} -134 {} 0 {} -305 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -134 {} -66 {} -101 {} 0 {} -50 {} 0 {} 0 {} 0 {} -66 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -219 {} -263 {} -169 {} -169 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -194 {} -228 {} -228 {} 0 {} -143 {} -219 {} -185 {} 0 {} -150 {} -160 {} 0 {} 0 {} -228 {} -228 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
-KernClass2: 3 110 "'kern' Small letters around T and Y after"
+KernClass2: 3 85 "'kern' Small letters around T and Y after"
  29 T Tcommaaccent Tcaron uni021A
  37 Y Yacute Ycircumflex Ydieresis Ygrave
  44 a ae aogonek uni01E3 aeacute uni1E01 uni1EA1
@@ -175,45 +176,29 @@ KernClass2: 3 110 "'kern' Small letters around T and Y after"
  22 r ccaron racute gcaron
  47 s scedilla uni01DD scommaaccent uni0259 uni1E63
  54 u uacute uogonek uhorn uni1E77 uni1EE5 uni1EE9 uni1EF1
- 65 v y yacute uni01DC uni1E7F wgrave uni1E8F uni1E98 uni1EF5 uni1EF7
- 14 utilde uni1E21
- 5 uring
- 64 w udieresis wcircumflex uni01D8 wacute wdieresis uni1E87 uni1E89
- 22 ubreve uni1E59 uni1E8D
+ 78 v y yacute utilde uring uni01DC uni1E7F wgrave uni1E8F uni1E98 uni1EF5 uni1EF7
+ 71 w udieresis ubreve wcircumflex uni01D8 wacute wdieresis uni1E87 uni1E89
  50 x z zacute uni1E5B uni1E65 uni1E8B uni1E93 uni1E95
  44 agrave egrave ecaron uni1E1D uni1E61 uni1E69
- 19 acircumflex uni1EAD
- 11 ccircumflex
- 7 uni1EA9
- 6 atilde
- 6 otilde
- 9 adieresis
- 17 edieresis uni1EB5
- 55 aring obreve aringacute uni1EB1 omacron uni01ED uni1E51
- 14 ebreve uni1ED7
- 15 uni1EB3 uni1EDD
- 19 ecircumflex uni1EC7
- 39 uni0203 uni0207 uni020F uni1E17 uni1E53
- 7 uni1EAF
- 7 uni1ED9
+ 31 acircumflex ccircumflex uni1EA9
+ 13 atilde otilde
+ 19 adieresis edieresis
+ 54 aring ebreve obreve aringacute uni1EB1 uni1EB3 uni1EDD
+ 75 ecircumflex uni0203 uni0207 uni020F uni1E17 uni1E53 uni1EAF uni1EC7 uni1ED9
  14 igrave uni1E2F
  11 icircumflex
  9 idieresis
- 6 ntilde
- 15 uni0217 uni028A
+ 22 ntilde uni0217 uni028A
  14 ograve uni0263
- 11 ocircumflex
- 16 odieresis gbreve
- 6 ugrave
- 7 uni01F9
- 11 ucircumflex
- 34 rcommaaccent uhungarumlaut uni1E67
+ 19 ocircumflex uni1EAD
+ 24 odieresis gbreve uni1EB5
+ 14 ugrave uni01F9
+ 46 ucircumflex rcommaaccent uhungarumlaut uni1E67
  9 ydieresis
  7 amacron
- 22 abreve uni1E4D uni1EB7
- 15 emacron uni01CE
+ 22 abreve emacron uni01CE
  37 cdotaccent edotaccent uni022F uni1EA3
- 27 gcircumflex uni1E15 uni1EC5
+ 43 gcircumflex uni1E15 uni1E4D uni1EB7 uni1EC5
  20 gcommaaccent uni028B
  6 itilde
  7 imacron
@@ -221,19 +206,15 @@ KernClass2: 3 110 "'kern' Small letters around T and Y after"
  16 dotlessi uni1E45
  11 jcircumflex
  6 ncaron
+ 31 omacron uni01ED uni1E51 uni1ED7
  21 ohungarumlaut uni1E09
  6 rcaron
  11 scircumflex
- 6 scaron
- 11 ycircumflex
- 7 uni01D6
- 7 uni1EEB
- 18 umacron zdotaccent
- 7 uni1E79
+ 34 scaron ycircumflex uni01D6 uni1EEB
+ 26 umacron zdotaccent uni1E79
  6 zcaron
  7 uni01D0
- 7 uni01D2
- 7 uni1ED5
+ 15 uni01D2 uni1ED5
  7 uni01D4
  15 uni01DA uni1E7B
  7 uni01DF
@@ -241,102 +222,78 @@ KernClass2: 3 110 "'kern' Small letters around T and Y after"
  7 uni01F0
  7 uni01F5
  7 uni0201
- 7 uni0205
- 7 uni1EC1
- 7 uni1ED3
+ 23 uni0205 uni1EC1 uni1ED3
  7 uni0209
  7 uni020B
  7 uni020D
  7 uni0211
- 7 uni0213
- 7 uni1E5D
- 7 uni1EA7
- 15 uni0215 uni1EEF
- 7 uni1E7D
+ 23 uni0213 uni1E5D uni1EA7
+ 15 uni0215 uni1E7D
  15 uni0227 uni1EDB
- 15 uni022B uni1E4F
- 7 uni022D
- 7 uni1EAB
+ 31 uni022B uni022D uni1E4F uni1EAB
  15 uni0231 uni0254
  7 uni0233
  7 uni0269
  31 uni0289 uni1E75 uni1EE7 uni1EED
+ 7 uni1E21
+ 15 uni1E59 uni1E8D
  7 uni1E5F
  7 uni1E73
  7 uni1E91
  7 uni1E99
  7 uni1EA5
  7 uni1EBD
- 15 uni1EBF uni1EC3
- 7 uni1ED1
+ 23 uni1EBF uni1EC3 uni1ED1
  7 uni1EC9
  7 uni1EE1
+ 7 uni1EEF
  6 ygrave
  7 uni1EF9
- 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -270 {} -275 {} -280 {} -265 {} 0 {} -250 {} -250 {} -270 {} -230 {} -260 {} -240 {} -210 {} -185 {} -200 {} -215 {} -210 {} -225 {} -235 {} -195 {} -235 {} -185 {} -180 {} -195 {} -210 {} -215 {} -220 {} -215 {} -210 {} -205 {} -230 {} -225 {} -210 {} 15 {} 80 {} 75 {} -215 {} -225 {} -235 {} -210 {} -220 {} -220 {} -190 {} -200 {} -230 {} -200 {} -185 {} -220 {} -230 {} -260 {} -225 {} -255 {} 105 {} 50 {} 60 {} -245 {} 60 {} -230 {} -240 {} -115 {} -145 {} -170 {} -160 {} -205 {} -165 {} -220 {} -205 {} -175 {} 0 {} -245 {} -230 {} -225 {} -210 {} -210 {} -240 {} 10 {} -190 {} -105 {} -115 {} -145 {} -140 {} 90 {} 60 {} -95 {} -45 {} -115 {} -140 {} -90 {} -110 {} -125 {} -255 {} -210 {} -200 {} -170 {} -240 {} -200 {} -260 {} -235 {} -220 {} -240 {} -180 {} -175 {} -195 {} -65 {} -245 {} -235 {} 0 {} -140 {} -155 {} -80 {} 0 {} -200 {} -200 {} -205 {} -190 {} -60 {} -175 {} -170 {} -195 {} -155 {} -180 {} -160 {} -130 {} -130 {} -130 {} -135 {} -135 {} -150 {} -160 {} -170 {} -170 {} -170 {} -150 {} -150 {} -150 {} -150 {} -155 {} -155 {} -155 {} -165 {} -165 {} -165 {} -165 {} 15 {} -20 {} 75 {} -145 {} -145 {} -165 {} -170 {} -150 {} -135 {} -135 {} -150 {} -150 {} -115 {} -145 {} -160 {} -160 {} -185 {} -160 {} -180 {} 80 {} 45 {} 60 {} -165 {} 0 {} -145 {} -175 {} -100 {} -140 {} -125 {} -125 {} -125 {} -125 {} -140 {} -140 {} -115 {} -10 {} -175 {} -175 {} -140 {} -125 {} -140 {} -170 {} 10 {} -155 {} -110 {} -120 {} -120 {} -120 {} 90 {} 30 {} -90 {} -25 {} -105 {} -105 {} -90 {} -110 {} -110 {} -185 {} -145 {} -145 {} -145 {} -165 {} -120 {} -190 {} -155 {} -145 {} -155 {} -140 {} -110 {} -175 {} -70 {} -180 {} -180 {} -20 {} -130 {} -105 {} -70 {}
-KernClass2: 105 3 "'kern' Small letters around T and Y before"
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -180 {} -185 {} -190 {} -175 {} 0 {} -160 {} -160 {} -180 {} -140 {} -170 {} -150 {} -120 {} -125 {} -135 {} -145 {} -145 {} -120 {} -125 {} -135 {} -140 {} 15 {} 80 {} 75 {} -135 {} -145 {} -140 {} -130 {} -130 {} -140 {} -110 {} -125 {} -140 {} -170 {} -135 {} -165 {} 105 {} 50 {} 60 {} -155 {} 60 {} -140 {} -130 {} -150 {} -85 {} -115 {} -115 {} -130 {} -105 {} 0 {} -155 {} -135 {} -120 {} -120 {} -150 {} 10 {} -125 {} -105 {} -100 {} 90 {} 60 {} -95 {} -45 {} -85 {} -100 {} -165 {} -120 {} -150 {} -110 {} -170 {} -145 {} -110 {} -120 {} -130 {} -150 {} -125 {} -105 {} -145 {} -65 {} -155 {} 0 {} -100 {} -95 {} -100 {} -80 {} 0 {} -170 {} -170 {} -175 {} -160 {} -60 {} -145 {} -140 {} -165 {} -125 {} -150 {} -130 {} -100 {} -105 {} -120 {} -130 {} -140 {} -120 {} -120 {} -125 {} -135 {} 15 {} -20 {} 75 {} -115 {} -135 {} -140 {} -120 {} -105 {} -120 {} -85 {} -115 {} -130 {} -155 {} -130 {} -150 {} 80 {} 45 {} 60 {} -135 {} 0 {} -115 {} -125 {} -145 {} -70 {} -110 {} -95 {} -110 {} -85 {} -10 {} -145 {} -110 {} -95 {} -110 {} -140 {} 10 {} -125 {} -95 {} -90 {} 90 {} 30 {} -85 {} -25 {} -75 {} -80 {} -155 {} -115 {} -135 {} -90 {} -160 {} -125 {} -100 {} -105 {} -115 {} -125 {} -110 {} -80 {} -145 {} -65 {} -150 {} -20 {} -100 {} -80 {} -75 {} -60 {}
+KernClass2: 81 3 "'kern' Small letters around T and Y before"
  41 a uni01DD uni0254 uni0259 uni1E01 uni1EA1
  98 c g q u ccedilla ugrave gdotaccent dotlessi nacute uni0231 uni1E55 uni1E73 uni1E75 uni1E77 uni1EE5
  38 e o oe uni01EB uni0229 uni1EB9 uni1ECD
  17 f imacron uni1E1F
  81 m n p egrave ncommaaccent uni01F9 uni1E3F uni1E41 uni1E43 uni1E47 uni1E49 uni1E4B
- 30 r rcommaaccent uni1E5B uni1E5F
- 13 cacute ccaron
- 17 uni0233 ydieresis
+ 52 r cacute ccaron rcommaaccent uni0233 uni1E5B uni1E5F
  68 s gcommaaccent scedilla uogonek uni01F5 uni0215 scommaaccent uni1E63
- 73 v y uni01D6 uni01D8 uni01DA uni0263 uni1E7B uni1E7F wacute uni1E8F ygrave
- 25 ycircumflex ntilde oslash
- 7 uni01D2
- 90 w x udieresis wcircumflex uni01DC uni1E09 wgrave wdieresis uni1E87 uni1E89 uni1E8B uni1E98
- 21 obreve atilde uni1EB3
- 28 z zdotaccent uni1E93 uni1E95
- 13 uhungarumlaut
- 7 uni1E79
+ 93 v y ycircumflex uni01D2 uni01D6 uni01D8 uni01DA uni0263 uni1E7B uni1E7F wacute uni1E8F ygrave
+ 97 w x udieresis obreve wcircumflex uni01DC uni1E09 wgrave wdieresis uni1E87 uni1E89 uni1E8B uni1E98
+ 50 z uhungarumlaut zdotaccent uni1E79 uni1E93 uni1E95
  13 agrave ograve
  28 aacute oacute ecaron uni01E1
  19 acircumflex uni1EAD
- 17 odieresis uni0217
- 22 abreve uni1EB1 uni1EB7
- 7 uni01DF
- 7 uni1E51
- 7 uni1EA3
+ 71 atilde odieresis abreve uni01DF uni1E51 uni1EA3 uni1EB1 uni1EB3 uni1EB7
  27 adieresis edieresis uni1EAB
  5 aring
  50 ae eogonek uni01E3 aeacute uni028B uni1E19 uni1E1B
- 25 eacute ucircumflex ncaron
- 11 gcircumflex
- 19 ecircumflex uni1EC7
- 7 uni01CE
+ 37 eacute ucircumflex gcircumflex ncaron
+ 27 ecircumflex uni01CE uni1EC7
  6 iacute
  11 icircumflex
  9 idieresis
- 14 otilde emacron
+ 13 ntilde otilde
  19 ocircumflex uni1ED9
- 7 uni020F
+ 14 oslash uni020F
  22 uacute uni0289 uni1E69
  14 yacute uni1E7D
- 6 sacute
- 7 uni1E8D
- 7 amacron
- 7 uni1EC1
- 7 uni1ED3
+ 24 ydieresis sacute uni1E8D
+ 23 amacron uni1EC1 uni1ED3
  7 aogonek
  18 cdotaccent uni01D4
- 7 uni1ED7
+ 15 emacron uni1ED7
  6 ebreve
  14 edotaccent eng
  29 gbreve utilde umacron uni028A
  6 itilde
  6 ibreve
  11 jcircumflex
- 15 omacron uni01ED
- 13 ohungarumlaut
- 7 uni022D
- 7 uni1EBB
+ 23 omacron uni01ED uni0217
+ 29 ohungarumlaut uni022D uni1EBB
  6 racute
  6 rcaron
- 11 scircumflex
- 7 uni1E4F
+ 19 scircumflex uni1E4F
  6 scaron
  13 ubreve gcaron
  21 uring uni1E21 uni1E61
@@ -345,25 +302,21 @@ KernClass2: 105 3 "'kern' Small letters around T and Y before"
  7 uni01D0
  7 uni01F0
  7 uni0201
- 15 uni0203 uni1E15
+ 7 uni0203
  7 uni0205
- 7 uni0207
+ 15 uni0207 uni1E15
  7 uni0209
  7 uni020B
  15 uni020D uni1E57
  7 uni0211
  7 uni0213
  7 uni0227
- 7 uni022B
- 15 uni1E1D uni1EC5
+ 15 uni022B uni1E1D
  15 uni022F uni1E45
  15 uni0251 uni1EBD
  7 uni025B
  7 uni0269
- 7 uni1E17
- 15 uni1E53 uni1EAF
- 7 uni1EB5
- 7 uni1ECF
+ 47 uni1E17 uni1E53 uni1EAF uni1EB5 uni1EC5 uni1ECF
  7 uni1E2F
  7 uni1E4D
  7 uni1E5D
@@ -376,12 +329,11 @@ KernClass2: 105 3 "'kern' Small letters around T and Y before"
  7 uni1EC9
  7 uni1ED5
  7 uni1EDF
- 7 uni1EE7
- 7 uni1EF9
+ 15 uni1EE7 uni1EF9
  7 uni1EF5
  29 T Tcommaaccent Tcaron uni021A
  37 Y Yacute Ycircumflex Ydieresis Ygrave
- 0 {} 0 {} 0 {} 0 {} -180 {} -120 {} 0 {} -150 {} -85 {} 0 {} -185 {} -120 {} 0 {} 160 {} 155 {} 0 {} -175 {} -110 {} 0 {} -105 {} -30 {} 0 {} -25 {} -30 {} 0 {} -90 {} -30 {} 0 {} -145 {} -80 {} 0 {} -120 {} -55 {} 0 {} -105 {} -55 {} 0 {} -90 {} -55 {} 0 {} -125 {} -60 {} 0 {} -100 {} -60 {} 0 {} -115 {} -45 {} 0 {} -95 {} -45 {} 0 {} -105 {} -45 {} 0 {} -170 {} -110 {} 0 {} -135 {} -75 {} 0 {} -110 {} -80 {} 0 {} -110 {} -60 {} 0 {} -90 {} -60 {} 0 {} -115 {} -60 {} 0 {} -85 {} -60 {} 0 {} -95 {} -60 {} 0 {} -120 {} -65 {} 0 {} -125 {} -70 {} 0 {} -180 {} -115 {} 0 {} -140 {} -75 {} 0 {} -115 {} -75 {} 0 {} -105 {} -80 {} 0 {} -135 {} -80 {} 0 {} 85 {} 80 {} 0 {} 120 {} 15 {} 0 {} 130 {} 125 {} 0 {} -85 {} -55 {} 0 {} -95 {} -75 {} 0 {} -60 {} -55 {} 0 {} -135 {} -65 {} 0 {} -105 {} -40 {} 0 {} -35 {} -30 {} 0 {} -65 {} -30 {} 0 {} -125 {} -75 {} 0 {} -65 {} -75 {} 0 {} -60 {} -75 {} 0 {} -175 {} -115 {} 0 {} -130 {} -65 {} 0 {} -75 {} -55 {} 0 {} -115 {} -65 {} 0 {} -170 {} -105 {} 0 {} -125 {} -55 {} 0 {} 155 {} 150 {} 0 {} 135 {} 125 {} 0 {} 140 {} 30 {} 0 {} -105 {} -60 {} 0 {} -45 {} -45 {} 0 {} -65 {} -45 {} 0 {} -50 {} -45 {} 0 {} 115 {} 110 {} 0 {} 35 {} 25 {} 0 {} -10 {} -40 {} 0 {} -55 {} -40 {} 0 {} -60 {} -40 {} 0 {} -130 {} -60 {} 0 {} -135 {} -70 {} 0 {} -50 {} 0 {} 0 {} 45 {} 30 {} 0 {} 110 {} 105 {} 0 {} 105 {} 100 {} 0 {} -140 {} -90 {} 0 {} -75 {} -60 {} 0 {} -135 {} -90 {} 0 {} -70 {} -60 {} 0 {} 145 {} 35 {} 0 {} 175 {} 120 {} 0 {} -150 {} -90 {} 0 {} 50 {} 0 {} 0 {} 145 {} 85 {} 0 {} -165 {} -105 {} 0 {} -110 {} -50 {} 0 {} -65 {} -50 {} 0 {} -165 {} -100 {} 0 {} -155 {} -90 {} 0 {} -160 {} -100 {} 0 {} -205 {} -155 {} 0 {} -75 {} -50 {} 0 {} -85 {} -50 {} 0 {} -90 {} -50 {} 0 {} -55 {} -50 {} 0 {} 190 {} 180 {} 0 {} -45 {} -40 {} 0 {} 140 {} 135 {} 0 {} 90 {} 85 {} 0 {} 65 {} 55 {} 0 {} -110 {} -45 {} 0 {} -115 {} -85 {} 0 {} 100 {} 95 {} 0 {} 160 {} 150 {} 0 {} 80 {} 75 {} 0 {} 145 {} 140 {} 0 {} 40 {} 15 {} 0 {} -100 {} -50 {} 0 {} -115 {} -50 {} 0 {} -120 {} -50 {}
+ 0 {} 0 {} 0 {} 0 {} -90 {} -90 {} 0 {} -60 {} -55 {} 0 {} -95 {} -90 {} 0 {} 160 {} 155 {} 0 {} -85 {} -80 {} 0 {} -15 {} 0 {} 0 {} -55 {} -50 {} 0 {} -30 {} -25 {} 0 {} -35 {} -30 {} 0 {} -25 {} -15 {} 0 {} -80 {} -80 {} 0 {} -45 {} -45 {} 0 {} -40 {} -50 {} 0 {} -25 {} -30 {} 0 {} -30 {} -35 {} 0 {} -35 {} -40 {} 0 {} -90 {} -85 {} 0 {} -50 {} -45 {} 0 {} -45 {} -50 {} 0 {} 85 {} 80 {} 0 {} 120 {} 15 {} 0 {} 130 {} 125 {} 0 {} -25 {} -25 {} 0 {} -40 {} -45 {} 0 {} -15 {} -25 {} 0 {} -45 {} -35 {} 0 {} -15 {} -10 {} 0 {} -10 {} 0 {} 0 {} -35 {} -45 {} 0 {} -85 {} -85 {} 0 {} -40 {} -35 {} 0 {} -20 {} -25 {} 0 {} -35 {} -35 {} 0 {} -80 {} -75 {} 0 {} -35 {} -25 {} 0 {} 155 {} 150 {} 0 {} 135 {} 125 {} 0 {} 140 {} 30 {} 0 {} -30 {} -30 {} 0 {} -15 {} -15 {} 0 {} 115 {} 110 {} 0 {} 35 {} 25 {} 0 {} -10 {} -10 {} 0 {} -20 {} -10 {} 0 {} -40 {} -30 {} 0 {} -45 {} -40 {} 0 {} 40 {} 0 {} 0 {} 135 {} 30 {} 0 {} 110 {} 105 {} 0 {} 105 {} 100 {} 0 {} -50 {} -60 {} 0 {} -15 {} -30 {} 0 {} -55 {} -60 {} 0 {} -20 {} -30 {} 0 {} 145 {} 35 {} 0 {} 175 {} 120 {} 0 {} -60 {} -60 {} 0 {} 50 {} 0 {} 0 {} 145 {} 85 {} 0 {} -75 {} -75 {} 0 {} -20 {} -20 {} 0 {} -75 {} -70 {} 0 {} -65 {} -60 {} 0 {} -70 {} -70 {} 0 {} -115 {} -125 {} 0 {} -15 {} -20 {} 0 {} 190 {} 180 {} 0 {} 0 {} -10 {} 0 {} 140 {} 135 {} 0 {} 90 {} 85 {} 0 {} 65 {} 55 {} 0 {} -20 {} -15 {} 0 {} -45 {} -55 {} 0 {} 100 {} 95 {} 0 {} 160 {} 150 {} 0 {} 80 {} 75 {} 0 {} 145 {} 140 {} 0 {} 40 {} 15 {} 0 {} -25 {} -20 {} 0 {} -30 {} -20 {}
 KernClass2: 6 72 "'kern' Characters after letters with a mark on the right"
  6 dcaron
  6 lcaron
@@ -460,6 +412,158 @@ KernClass2: 6 72 "'kern' Characters after letters with a mark on the right"
  9 daggerdbl
  4 Euro
  0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 230 {} 110 {} 200 {} 250 {} 30 {} 60 {} 100 {} 170 {} 80 {} 0 {} 90 {} 20 {} 300 {} 120 {} 260 {} 150 {} 290 {} 160 {} 40 {} 250 {} 180 {} 90 {} 190 {} 80 {} 110 {} 140 {} 50 {} 210 {} 150 {} 0 {} 90 {} 20 {} 0 {} 260 {} 240 {} 0 {} 280 {} 260 {} 290 {} 100 {} 220 {} 80 {} 180 {} 120 {} 130 {} 10 {} 90 {} 70 {} 460 {} 190 {} 60 {} 130 {} 230 {} 250 {} 20 {} 340 {} 90 {} 190 {} 60 {} 70 {} 0 {} 10 {} 280 {} 0 {} 280 {} 90 {} 30 {} 0 {} 0 {} 0 {} 0 {} 20 {} 250 {} 130 {} 220 {} 270 {} 50 {} 80 {} 120 {} 190 {} 100 {} 0 {} 110 {} 40 {} 320 {} 140 {} 280 {} 170 {} 310 {} 180 {} 60 {} 270 {} 200 {} 110 {} 210 {} 110 {} 130 {} 160 {} 70 {} 230 {} 170 {} 0 {} 110 {} 40 {} 10 {} 280 {} 260 {} 30 {} 300 {} 280 {} 310 {} 120 {} 240 {} 100 {} 200 {} 140 {} 150 {} 30 {} 110 {} 90 {} 480 {} 210 {} 80 {} 150 {} 250 {} 270 {} 40 {} 360 {} 110 {} 210 {} 90 {} 90 {} 0 {} 30 {} 300 {} 0 {} 300 {} 110 {} 50 {} 0 {} 0 {} 10 {} 0 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 60 {} 0 {} 0 {} 70 {} 0 {} 40 {} 40 {} 70 {} 0 {} 0 {} 20 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 40 {} 110 {} 20 {} 0 {} 120 {} 20 {} 0 {} 60 {} 30 {} 90 {} 100 {} 0 {} 30 {} 40 {} 50 {} 50 {} 0 {} 40 {} 0 {} 240 {} 60 {} 40 {} 0 {} 80 {} 90 {} 20 {} 200 {} 80 {} 50 {} 0 {} 10 {} 90 {} 80 {} 160 {} 70 {} 90 {} 60 {} 40 {} 30 {} 20 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 50 {} 0 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 20 {} 0 {} 0 {} 0 {} 0 {} 0 {} 80 {} 70 {} 150 {} 60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 190 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 10 14 "'kern' Small letters after A, C, K, L, R and X"
+ 212 A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aring Aringacute Atilde uni01CD uni0200 uni0202 uni0226 uni1E00 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6
+ 7 Aogonek
+ 55 C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent uni1E08
+ 1 K
+ 44 Kcommaaccent uni01E8 uni1E30 uni1E32 uni1E34
+ 15 L Lacute Lslash
+ 44 Lcommaaccent uni1E36 uni1E38 uni1E3A uni1E3C
+ 76 R Racute Rcaron Rcommaaccent uni0210 uni0212 uni1E58 uni1E5A uni1E5C uni1E5E
+ 17 X uni1E8A uni1E8C
+ 53 a aacute acircumflex adieresis ae agrave aring atilde
+ 201 abreve aeacute amacron aogonek aringacute uni01CE uni01DF uni01E1 uni01E3 uni0201 uni0203 uni0227 uni1E01 uni1EA1 uni1EA3 uni1EA5 uni1EA7 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7
+ 174 c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron g gbreve gcaron gcircumflex gcommaaccent gdotaccent q uni01F5 uni1E09 uni1E0B uni1E0D uni1E0F uni1E11 uni1E13 uni1E21
+ 92 e eacute ecaron ecircumflex edieresis egrave o oacute ocircumflex odieresis oe ograve otilde
+ 428 ebreve edotaccent emacron eogonek obreve ohorn ohungarumlaut omacron uni01A3 uni01D2 uni01DD uni01EB uni01ED uni0205 uni0207 uni020D uni020F uni0229 uni022B uni022D uni022F uni0231 uni0259 uni025B uni1E15 uni1E17 uni1E19 uni1E1B uni1E1D uni1E4D uni1E4F uni1E51 uni1E53 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3
+ 18 oslash oslashacute
+ 69 t tcaron tcommaaccent uni021B uni1E6B uni1E6D uni1E6F uni1E71 uni1E97
+ 43 u uacute ucircumflex udieresis ugrave uring
+ 201 ubreve uhorn uhungarumlaut umacron uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni0215 uni0217 uni1E73 uni1E75 uni1E77 uni1E79 uni1E7B uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1 uogonek utilde
+ 66 uni0233 uni1E8F uni1E99 uni1EF5 uni1EF7 uni1EF9 ycircumflex ygrave
+ 17 uni1E7D uni1E7F v
+ 61 uni1E87 uni1E89 uni1E98 w wacute wcircumflex wdieresis wgrave
+ 18 y yacute ydieresis
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -100 {} -90 {} -65 {} -100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -5 {} -90 {} -65 {} -5 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -45 {} -45 {} -35 {} -45 {} 0 {} 0 {} -65 {} -60 {} 0 {} -65 {} 0 {} 0 {} 0 {} -50 {} -80 {} -80 {} -60 {} -30 {} 0 {} -65 {} -65 {} -60 {} -65 {} -65 {} 0 {} 0 {} -50 {} -50 {} -80 {} -80 {} -60 {} -80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -45 {} 0 {} 0 {} -115 {} -115 {} -85 {} -49 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -45 {} 0 {} 0 {} -115 {} -115 {} -85 {} -115 {} 0 {} 0 {} 0 {} -70 {} -70 {} -70 {} -70 {} 0 {} 0 {} 0 {} -85 {} -75 {} -55 {} -85 {} 0 {} 0 {} 0 {} -75 {} -75 {} -75 {} -70 {} 0 {} 0 {} 0 {} -70 {} -70 {} -55 {} -70 {}
+KernClass2: 5 13 "'kern' Small letters after V and W"
+ 1 V
+ 1 W
+ 51 Wacute Wcircumflex Wdieresis Wgrave uni1E86 uni1E88
+ 15 uni1E7C uni1E7E
+ 50 a aacute acircumflex adieresis agrave aring atilde
+ 201 abreve aeacute amacron aogonek aringacute uni01CE uni01DF uni01E1 uni01E3 uni0201 uni0203 uni0227 uni1E01 uni1EA1 uni1EA3 uni1EA5 uni1EA7 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7
+ 2 ae
+ 566 c cacute ccaron ccedilla ccircumflex cdotaccent ebreve edotaccent emacron eogonek g gbreve gcaron gcircumflex gcommaaccent gdotaccent obreve ohorn ohungarumlaut omacron oslashacute q uni01A3 uni01D2 uni01DD uni01EB uni01ED uni01F5 uni0205 uni0207 uni020D uni020F uni0229 uni022B uni022D uni022F uni0231 uni0259 uni025B uni1E09 uni1E15 uni1E17 uni1E19 uni1E1B uni1E1D uni1E21 uni1E4D uni1E4F uni1E51 uni1E53 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3
+ 206 dotlessi eng kgreenlandic m n nacute ncaron ncommaaccent ntilde p rcommaaccent uni01F9 uni0211 uni0213 uni1E3F uni1E41 uni1E43 uni1E45 uni1E47 uni1E49 uni1E4B uni1E55 uni1E57 uni1E59 uni1E5B uni1E5D uni1E5F
+ 99 e eacute ecaron ecircumflex edieresis egrave o oacute ocircumflex odieresis oe ograve oslash otilde
+ 15 r racute rcaron
+ 97 s sacute scaron scedilla scircumflex scommaaccent uni0254 uni1E61 uni1E63 uni1E65 uni1E67 uni1E69
+ 43 u uacute ucircumflex udieresis ugrave uring
+ 201 ubreve uhorn uhungarumlaut umacron uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni0215 uni0217 uni1E73 uni1E75 uni1E77 uni1E79 uni1E7B uni1EE5 uni1EE7 uni1EE9 uni1EEB uni1EED uni1EEF uni1EF1 uogonek utilde
+ 183 uni0233 uni1E7D uni1E7F uni1E87 uni1E89 uni1E8B uni1E8D uni1E8F uni1E98 uni1E99 uni1EF5 uni1EF7 uni1EF9 v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ydieresis ygrave
+ 50 uni1E91 uni1E93 uni1E95 z zacute zcaron zdotaccent
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 8 {} -110 {} 24 {} -105 {} -60 {} 3 {} -60 {} -90 {} -18 {} -50 {} -40 {} -75 {} 0 {} 0 {} -80 {} 0 {} -80 {} -30 {} -80 {} 0 {} -70 {} -30 {} -30 {} -30 {} -55 {} 0 {} -80 {} -80 {} -80 {} -80 {} -30 {} -80 {} -30 {} -70 {} -30 {} -30 {} -30 {} -55 {} 0 {} -110 {} -110 {} -110 {} -105 {} -60 {} -105 {} -60 {} -90 {} -50 {} -50 {} -40 {} -75 {}
+KernClass2: 3 3 "'kern' Bars of r, f and t"
+ 9 f uni1E1F
+ 68 r racute rcaron rcommaaccent uni0211 uni0213 uni1E59 uni1E5B uni1E5D
+ 9 f uni1E1F
+ 53 t tcaron tcommaaccent uni021B uni1E6D uni1E6F uni1E71
+ 0 {} 0 {} 0 {} 0 {} 0 {} 65 {} 0 {} 45 {} 45 {}
+KernClass2: 19 33 "'kern' Small letters around Greek capitals"
+ 12 Alpha Lambda
+ 3 Chi
+ 5 Gamma
+ 5 Kappa
+ 3 Tau
+ 23 Upsilon Upsilondieresis
+ 8 Upsilon1
+ 592 alpha alphatonos epsilon epsilontonos omega omega1 omegatonos omicron omicrontonos phi phi1 sigma sigma1 uni03D9 uni03F2 uni03F5 uni1F00 uni1F01 uni1F02 uni1F03 uni1F04 uni1F05 uni1F06 uni1F07 uni1F10 uni1F11 uni1F40 uni1F41 uni1F43 uni1F44 uni1F60 uni1F61 uni1F62 uni1F63 uni1F64 uni1F65 uni1F66 uni1F67 uni1F70 uni1F71 uni1F72 uni1F73 uni1F78 uni1F79 uni1F7C uni1F7D uni1F80 uni1F81 uni1F82 uni1F83 uni1F84 uni1F85 uni1F86 uni1F87 uni1FA0 uni1FA1 uni1FA2 uni1FA3 uni1FA4 uni1FA5 uni1FA6 uni1FA7 uni1FB0 uni1FB1 uni1FB2 uni1FB3 uni1FB4 uni1FB6 uni1FB7 uni1FF2 uni1FF3 uni1FF4 uni1FF6 uni1FF7
+ 3 chi
+ 217 eta etatonos kappa pi tau uni03BC uni1F20 uni1F21 uni1F22 uni1F23 uni1F24 uni1F25 uni1F26 uni1F27 uni1F74 uni1F75 uni1F90 uni1F91 uni1F92 uni1F93 uni1F94 uni1F95 uni1F96 uni1F97 uni1FC2 uni1FC3 uni1FC4 uni1FC6 uni1FC7
+ 8 gamma nu
+ 72 iota rho uni1F30 uni1F31 uni1F36 uni1F37 uni1F76 uni1FBE uni1FE4 uni1FE5
+ 189 psi uni1F50 uni1F51 uni1F52 uni1F53 uni1F54 uni1F55 uni1F56 uni1F57 uni1F7A uni1F7B uni1FE0 uni1FE1 uni1FE2 uni1FE3 uni1FE6 uni1FE7 upsilon upsilondieresis upsilondieresistonos upsilontonos
+ 15 uni1F12 uni1F13
+ 7 uni1F14
+ 7 uni1F15
+ 7 uni1F42
+ 7 uni1F45
+ 3 Tau
+ 23 Upsilon Upsilondieresis
+ 8 Upsilon1
+ 552 alpha alphatonos epsilon epsilontonos omega omega1 omegatonos omicron omicrontonos phi phi1 sigma sigma1 uni03D9 uni03F2 uni03F5 uni1F00 uni1F01 uni1F04 uni1F05 uni1F06 uni1F07 uni1F10 uni1F11 uni1F40 uni1F41 uni1F44 uni1F60 uni1F61 uni1F62 uni1F63 uni1F64 uni1F65 uni1F66 uni1F67 uni1F70 uni1F71 uni1F72 uni1F73 uni1F78 uni1F79 uni1F7C uni1F7D uni1F80 uni1F81 uni1F84 uni1F85 uni1F86 uni1F87 uni1FA0 uni1FA1 uni1FA2 uni1FA3 uni1FA4 uni1FA5 uni1FA6 uni1FA7 uni1FB0 uni1FB1 uni1FB2 uni1FB3 uni1FB4 uni1FB6 uni1FB7 uni1FF2 uni1FF3 uni1FF4 uni1FF6 uni1FF7
+ 3 chi
+ 185 eta etatonos kappa pi tau uni03BC uni1F20 uni1F21 uni1F24 uni1F25 uni1F26 uni1F27 uni1F74 uni1F75 uni1F90 uni1F91 uni1F94 uni1F95 uni1F96 uni1F97 uni1FC2 uni1FC3 uni1FC4 uni1FC6 uni1FC7
+ 5 gamma
+ 50 iota iotatonos rho uni1F77 uni1FBE uni1FE4 uni1FE5
+ 46 iotadieresis iotadieresistonos uni1FD2 uni1FD3
+ 2 nu
+ 157 psi uni1F50 uni1F51 uni1F54 uni1F56 uni1F57 uni1F7A uni1F7B uni1FE0 uni1FE1 uni1FE2 uni1FE3 uni1FE7 upsilon upsilondieresis upsilondieresistonos upsilontonos
+ 15 uni1F02 uni1F82
+ 15 uni1F03 uni1F83
+ 7 uni1F12
+ 7 uni1F13
+ 7 uni1F14
+ 7 uni1F15
+ 15 uni1F22 uni1F92
+ 15 uni1F23 uni1F93
+ 15 uni1F30 uni1F36
+ 7 uni1F31
+ 7 uni1F37
+ 7 uni1F42
+ 7 uni1F43
+ 7 uni1F45
+ 7 uni1F52
+ 7 uni1F53
+ 7 uni1F55
+ 7 uni1F76
+ 7 uni1FD0
+ 7 uni1FD7
+ 7 uni1FE6
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -100 {} 0 {} 0 {} -90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -75 {} 0 {} 0 {} -70 {} 0 {} 0 {} -70 {} 0 {} -75 {} -75 {} -75 {} -75 {} -75 {} -75 {} 0 {} 0 {} 0 {} 0 {} 0 {} -75 {} -75 {} -75 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -190 {} -135 {} -160 {} -120 {} -140 {} 0 {} -120 {} -150 {} -170 {} -150 {} -65 {} -65 {} -145 {} -125 {} -155 {} -130 {} -55 {} -50 {} -55 {} -130 {} -105 {} -185 {} -75 {} -65 {} -130 {} 0 {} 0 {} 0 {} -145 {} 0 {} 0 {} 0 {} 0 {} -65 {} 0 {} 0 {} -80 {} 0 {} 0 {} -80 {} 0 {} -65 {} -65 {} -65 {} -65 {} -65 {} -65 {} 0 {} 0 {} 0 {} 0 {} 0 {} -65 {} -65 {} -65 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -190 {} -135 {} -160 {} -120 {} -140 {} 0 {} -120 {} -150 {} -170 {} -155 {} -65 {} -65 {} -145 {} -130 {} -155 {} -135 {} -55 {} -50 {} -55 {} -130 {} -110 {} -185 {} -75 {} -60 {} -135 {} 0 {} 0 {} 0 {} -145 {} 0 {} 0 {} 0 {} 0 {} -175 {} -120 {} -140 {} -100 {} -125 {} 0 {} -100 {} -130 {} -175 {} -155 {} -80 {} -70 {} -160 {} -130 {} -140 {} -140 {} -60 {} -55 {} -60 {} -140 {} -110 {} -175 {} -80 {} -65 {} -130 {} 0 {} 0 {} 0 {} -130 {} 0 {} 0 {} 0 {} 0 {} -175 {} -120 {} -140 {} -100 {} -125 {} -15 {} -100 {} -130 {} -175 {} -175 {} -120 {} -145 {} -175 {} -175 {} -140 {} -140 {} -108 {} -125 {} -125 {} -175 {} -175 {} -175 {} -130 {} -130 {} -130 {} -90 {} -75 {} -20 {} -130 {} 0 {} -95 {} -90 {} -90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -35 {} -30 {} -30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -85 {} -80 {} -80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -30 {} -25 {} -25 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -15 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -60 {} -55 {} -55 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -15 {} -90 {} -90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -35 {} -40 {} -90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -5 {} -15 {} -90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -85 {} -90 {} -90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -80 {} -90 {} -90 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {}
+KernClass2: 29 23 "'kern' Small letters around Cyrillic capitals"
+ 23 uni0403 uni0413 uni0422
+ 63 uni040C uni0416 uni041A uni049C uni049E uni04A0 uni04C1 uni04DC
+ 39 uni040E uni0423 uni04EE uni04F0 uni04F2
+ 23 uni0410 uni04D0 uni04D2
+ 15 uni0421 uni04AA
+ 23 uni0425 uni04FC uni04FE
+ 191 uni0430 uni0434 uni0435 uni043B uni043E uni0441 uni044D uni0450 uni0451 uni0454 uni0459 uni0461 uni0473 uni04AB uni04D1 uni04D3 uni04D5 uni04D7 uni04D9 uni04DB uni04E7 uni04E9 uni04EB uni04ED
+ 207 uni0432 uni0433 uni0438 uni0439 uni043A uni043C uni043D uni043F uni0440 uni0442 uni0448 uni0449 uni044B uni044C uni044E uni044F uni045C uni045D uni045F uni0499 uni049D uni04A1 uni04A7 uni04E3 uni04E5 uni04F9
+ 47 uni0436 uni0445 uni0497 uni04B3 uni04C2 uni04DD
+ 31 uni0437 uni0455 uni04DF uni04E1
+ 71 uni0443 uni045E uni0475 uni0477 uni04AF uni04B1 uni04EF uni04F1 uni04F3
+ 47 uni0446 uni0447 uni044A uni04B9 uni04CC uni04F5
+ 7 uni0453
+ 7 uni0471
+ 15 uni0474 uni0476
+ 15 uni0490 uni0492
+ 7 uni0491
+ 7 uni0493
+ 7 uni0496
+ 7 uni049A
+ 7 uni04A3
+ 7 uni04A5
+ 7 uni04AC
+ 7 uni04AE
+ 7 uni04B0
+ 7 uni04B2
+ 7 uni04B7
+ 7 uni04F6
+ 39 uni040E uni0423 uni04EE uni04F0 uni04F2
+ 7 uni0422
+ 15 uni0430 uni04D1
+ 239 uni0432 uni0433 uni0438 uni0439 uni043A uni043C uni043D uni043F uni0440 uni0442 uni0448 uni0449 uni044B uni044C uni044E uni044F uni0453 uni045C uni045D uni045F uni0491 uni0493 uni0499 uni049D uni04A3 uni04A5 uni04A7 uni04E3 uni04E5 uni04F9
+ 47 uni0434 uni043B uni0459 uni0461 uni04D5 uni04D9
+ 95 uni0435 uni043E uni0441 uni0450 uni0451 uni0454 uni0473 uni04AB uni04D7 uni04E7 uni04E9 uni04EB
+ 47 uni0436 uni0445 uni0497 uni04B3 uni04C2 uni04DD
+ 23 uni0437 uni0455 uni04E1
+ 39 uni0443 uni045E uni04EF uni04F1 uni04F3
+ 55 uni0446 uni0447 uni044A uni04B7 uni04B9 uni04CC uni04F5
+ 7 uni044D
+ 7 uni0471
+ 31 uni0475 uni0477 uni04AF uni04B1
+ 7 uni04A1
+ 7 uni04AC
+ 7 uni04AE
+ 7 uni04B0
+ 7 uni04D3
+ 7 uni04DB
+ 7 uni04DF
+ 7 uni04ED
+ 7 uni04F6
+ 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -190 {} -160 {} -190 {} -190 {} -135 {} -135 {} -120 {} -150 {} -190 {} -190 {} -120 {} -160 {} 0 {} 0 {} 0 {} -190 {} -190 {} -120 {} -105 {} 0 {} 0 {} 0 {} 0 {} -65 {} 0 {} 0 {} -65 {} 0 {} 0 {} -80 {} 0 {} -65 {} -65 {} -80 {} 0 {} 0 {} 0 {} 0 {} -65 {} 0 {} 0 {} -65 {} 0 {} 0 {} 0 {} 0 {} -175 {} -140 {} -175 {} -175 {} -120 {} -120 {} -100 {} -130 {} -175 {} -140 {} -100 {} -135 {} 0 {} 0 {} 0 {} -175 {} -175 {} -120 {} -130 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -100 {} 0 {} 0 {} 0 {} -100 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -45 {} 0 {} 0 {} 0 {} -45 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -75 {} 0 {} 0 {} -70 {} 0 {} -75 {} -75 {} -70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -75 {} 0 {} 0 {} -90 {} -95 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -95 {} -90 {} -90 {} 0 {} 0 {} 0 {} 0 {} -95 {} 0 {} -80 {} -85 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -85 {} -80 {} -80 {} 0 {} 0 {} 0 {} 0 {} -85 {} 0 {} -30 {} -35 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -35 {} -30 {} -30 {} 0 {} 0 {} 0 {} 0 {} -35 {} 0 {} -15 {} -25 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -25 {} -15 {} -15 {} 0 {} 0 {} 0 {} 0 {} -25 {} 0 {} -25 {} -30 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -30 {} -25 {} -25 {} 0 {} 0 {} 0 {} 0 {} -30 {} 0 {} -55 {} -60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -60 {} -55 {} -55 {} 0 {} 0 {} 0 {} 0 {} -60 {} 0 {} -80 {} -25 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -70 {} -35 {} -45 {} 0 {} 0 {} 0 {} 0 {} -85 {} 0 {} -85 {} -95 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -95 {} -90 {} -90 {} 0 {} 0 {} 0 {} 0 {} -95 {} 0 {} 0 {} 0 {} -105 {} -60 {} -105 {} -105 {} -35 {} -75 {} -35 {} -60 {} -105 {} -105 {} -35 {} -60 {} 0 {} 0 {} 0 {} -105 {} -105 {} -75 {} -105 {} 0 {} 0 {} 0 {} 0 {} -190 {} -160 {} -190 {} -190 {} -135 {} -135 {} -120 {} -150 {} -190 {} -190 {} -120 {} -160 {} 0 {} 0 {} 0 {} -190 {} -190 {} -135 {} -190 {} 0 {} 0 {} -35 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -5 {} 0 {} -10 {} 0 {} 0 {} 0 {} 0 {} -85 {} 0 {} -65 {} -85 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -85 {} -80 {} -80 {} 0 {} 0 {} 0 {} 0 {} -85 {} 0 {} 0 {} 0 {} -65 {} 0 {} 0 {} -65 {} 0 {} 0 {} -40 {} 0 {} -15 {} -65 {} -80 {} 0 {} 0 {} 0 {} 0 {} -65 {} 0 {} 0 {} -15 {} 0 {} 0 {} 0 {} 0 {} -55 {} 0 {} 0 {} -65 {} 0 {} 0 {} -25 {} 0 {} 0 {} -65 {} -80 {} 0 {} 0 {} 0 {} 0 {} -55 {} 0 {} 0 {} 0 {} 0 {} 0 {} -20 {} -85 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -85 {} -80 {} -80 {} 0 {} 0 {} 0 {} 0 {} -60 {} 0 {} -70 {} -85 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -85 {} -80 {} -80 {} 0 {} 0 {} 0 {} 0 {} -85 {} 0 {} 0 {} 0 {} -190 {} -160 {} -190 {} -190 {} -135 {} -135 {} -120 {} -150 {} -190 {} -190 {} -120 {} -160 {} 0 {} 0 {} 0 {} -185 {} -165 {} -80 {} -60 {} 0 {} 0 {} 0 {} 0 {} -175 {} -140 {} -175 {} -175 {} -120 {} -120 {} -100 {} -130 {} -175 {} -175 {} -100 {} -140 {} 0 {} 0 {} 0 {} -175 {} -175 {} -120 {} -110 {} 0 {} 0 {} 0 {} 0 {} -175 {} -140 {} -175 {} -175 {} -120 {} -120 {} -100 {} -130 {} -175 {} -175 {} -100 {} -140 {} 0 {} 0 {} 0 {} -175 {} -175 {} -105 {} -95 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -75 {} 0 {} 0 {} -70 {} 0 {} -65 {} -75 {} -70 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -65 {} 0 {} 0 {} -20 {} -60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -60 {} -55 {} -55 {} 0 {} 0 {} 0 {} 0 {} -50 {} 0 {} 0 {} 0 {} -190 {} -160 {} -190 {} -190 {} -135 {} -135 {} -120 {} -150 {} -190 {} -190 {} -120 {} -160 {} 0 {} 0 {} 0 {} -190 {} -180 {} -90 {} -75 {} 0 {}
 KernClass2: 28 26 "'kern' Characters that touch in Latin"
  1 f
  65 A Aacute Agrave Acircumflex Adieresis Atilde Aring Abreve Amacron

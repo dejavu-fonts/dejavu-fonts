@@ -42,6 +42,17 @@ def scripts(font):
         yield names, [name for name in others if script != "hebr"
                       or unicodedata.bidirectional(chr(font[name].unicode)) == "ON"]
 
+def script_problems(font):
+    """Checks that nothing is only listed under the scripts that Qt 5.6 ignores."""
+    # Qt 5.6, used by Sailfish OS, takes these scripts from DFLT. These features
+    # are always on, unless they are only for some languages.
+    for lookup in font.gsub_lookups + font.gpos_lookups:
+        for tag, scripts in font.getLookupInfo(lookup)[2]:
+            used = {script for script, languages in scripts if "dflt" in languages}
+            if (tag in ("ccmp", "liga", "kern", "mark", "mkmk")
+                    and used & {"latn", "grek", "cyrl"} and "DFLT" not in used):
+                yield "%s is not in the DFLT script" % lookup
+
 def kerning_problems(font, path):
     """Checks pairs that are easy to get wrong."""
     pairs = read_kerning(font)
@@ -95,9 +106,47 @@ def kerning_problems(font, path):
                 if gap(*pair) < 20:
                     yield "%s and %s are too close" % pair
 
-    # To and Tu looked loose when T was further from o, compared to oo.
-    if gap("T", "o") > gap("o", "o") * (2.4 if "Serif" in path else 2):
-        yield "T is too far from o"
+    # V and W are kerned with all small letters of about the same shape.
+    for capital in "VW":
+        for like, letters in ("o", "cegq"), ("r", "mnp"):
+            for letter in letters:
+                if abs(kerning(capital, letter) - kerning(capital, like)) > 30:
+                    yield "%s%s isn't kerned like %s%s" % (capital, letter, capital, like)
+
+    # So are these capitals in Sans. Not all of them are kerned with e and o.
+    if "Sans" in path:
+        for capital in "KRX":
+            for like, letters in ("o", "cdegq"), ("y", "vw"):
+                for letter in letters:
+                    if (not kerning(capital, letter)
+                            or abs(kerning(capital, letter) - kerning(capital, like)) > 100):
+                        yield "%s%s isn't kerned like %s%s" % (capital, letter, capital, like)
+        for pair in "Av", "Aw", "Ay", "Cv", "Cw", "Cy", "Lt", "Lv", "Lw", "Ly":
+            if kerning(*pair) >= 0:
+                yield "%s%s isn't kerned" % tuple(pair)
+        # Ky and Ly looked tighter than Kv and Lv.
+        for capital in "CKL":
+            if abs(kerning(capital, "v") - kerning(capital, "y")) > 10:
+                yield "%sv and %sy aren't kerned alike" % (capital, capital)
+        for like, others in ("A", (0x391, 0x410)), ("K", (0x39A, 0x41A)), ("X", (0x3A7, 0x425)):
+            for other in others:
+                letter = font[0x3BF if other < 0x400 else 0x43E].glyphname
+                other = font[other].glyphname
+                if abs(kerning(other, letter) - kerning(like, "o")) > 30:
+                    yield "%s isn't kerned like %s" % (other, like)
+
+    # Greek and Cyrillic capitals are kerned like Latin ones of the same shape.
+    for capital, others in ("T", (0x3A4, 0x422)), ("Y", (0x3A5, 0x423)):
+        for other in others:
+            letter = font[0x3BF if other < 0x400 else 0x43E].glyphname
+            other = font[other].glyphname
+            if (kerning(other, letter), kerning(letter, other)) != (
+                    kerning(capital, "o"), kerning("o", capital)):
+                yield "%s isn't kerned like %s" % (other, capital)
+
+    # The bars of r and t almost touched in Kart.
+    if gap("r", "t") < 65:
+        yield "r and t are too close"
 
     # The caron of these letters looks like an apostrophe on their right.
     for letter in "dcaron", "lcaron", "tcaron", "Lcaron":
@@ -146,6 +195,8 @@ def problems(path, version):
     # Without ttfautohint's program, FreeType 2.14 changes shapes and widths.
     if not font.getTableData("fpgm"):
         yield "not hinted by ttfautohint"
+
+    yield from script_problems(font)
 
     # FontForge adds .null, a glyph without a width, which is never shown.
     if family == "DensusMono":
